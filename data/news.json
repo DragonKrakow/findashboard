@@ -1,16 +1,88 @@
 {
-  "generated_at": "2026-11-29T08:08:09.179854+00:00",
+  "generated_at": "2026-11-29T12:08:51.959151+00:00",
   "articles": [
     {
+      "id": "6f6d3fede1ef",
+      "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+      "published_at": "2026-11-29T09:43:48+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "OPEC+ has an agreement in principle to keep oil production quotas unchanged in the first quarter, according to two delegates, while the group continues to wrangle a long-term review that is testing it",
+      "tags": []
+    },
+    {
+      "id": "8f1dddacfc41",
+      "title": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
+      "published_at": "2026-11-29T11:24:45+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Benjamin Netanyahu and Gadi Eisenkot met Sunday to discuss a possible unity deal in which Netanyahu would agree to forgo the role of prime minister and serve under Eisenkot, in a final effort by Israe",
+      "tags": []
+    },
+    {
       "id": "27b3e19ab8b6",
-      "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+      "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
       "source": "Bloomberg Markets",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
       "published_at": "2026-11-29T06:41:13+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs increasing its commitments and prepares for talks with financial regulators, loca",
+      "summary": "South Korean President Lee Jae Myung said there is a need to respond to abnormal market volatility as financial firms are reported to consider nearly doubling the country’s stock rescue fund to 20 tri",
+      "tags": []
+    },
+    {
+      "id": "5f15616c298a",
+      "title": "Merz Welcomes EU Delay on Stricter CO2 Rules for Plug-In Hybrids",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/merz-welcomes-eu-delay-on-stricter-co2-rules-for-plug-in-hybrids",
+      "published_at": "2026-11-29T11:06:03+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "German Chancellor Friedrich Merz said the European Union’s move to suspend stricter emissions rules for certain plug-in hybrids gives carmakers more clarity as they rebalance their fleets to comply.",
+      "tags": []
+    },
+    {
+      "id": "c1b04826fbb3",
+      "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
+      "published_at": "2026-11-29T10:53:53+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Niger said it will penalize Chinese oil companies and shift the cost of maintaining and financing its crude export pipeline onto them, escalating a disagreement over the terms of the country’s oil par",
+      "tags": []
+    },
+    {
+      "id": "f583f0aaa288",
+      "title": "Israeli Prosecutors Seek Pause in Netanyahu Trial, Open to Talks",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/israeli-prosecutes-seek-pause-in-netanyahu-trial-open-to-talks",
+      "published_at": "2026-11-29T10:24:45+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "State prosecutors are seeking a week-long pause in Prime Minister Benjamin Netanyahu’s criminal trial, the Israeli Justice Ministry says in a statement, following judges’ comments and proposals regard",
+      "tags": []
+    },
+    {
+      "id": "0323e5d0fdbc",
+      "title": "China’s Military Conducts Patrols Near Scarborough Shoal",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/china-s-military-conducts-patrols-near-scarborough-shoal",
+      "published_at": "2026-11-29T09:32:01+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "China’s People’s Liberation Army Southern Theater Command conducted naval and air readiness patrols in the waters and airspace around Scarborough Shoal on Nov. 29, according to a military statement Su",
       "tags": []
     },
     {
@@ -50,78 +122,6 @@
       "tags": []
     },
     {
-      "id": "e4fc13f85755",
-      "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
-      "published_at": "2026-11-29T04:10:17+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond",
-      "tags": []
-    },
-    {
-      "id": "0cd248a315a9",
-      "title": "Options Show Skepticism in World’s Best Stock Market This Month",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
-      "published_at": "2026-11-29T01:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
-      "tags": []
-    },
-    {
-      "id": "0792f2bf4510",
-      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
-      "tags": []
-    },
-    {
-      "id": "1ab30472db1b",
-      "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-      "published_at": "2026-11-28T23:40:22+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
-      "tags": []
-    },
-    {
-      "id": "f476d00380c4",
-      "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
-      "published_at": "2026-11-28T21:37:26+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat ",
-      "tags": []
-    },
-    {
-      "id": "3da8e1d22cac",
-      "title": "Busiest Weekend For Holiday Shopping",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
-      "published_at": "2026-11-28T16:16:58+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by",
-      "tags": []
-    },
-    {
       "id": "c93130d1caa9",
       "title": "The Russian billionaire with a secret stake in Tether",
       "source": "International homepage",
@@ -158,18 +158,6 @@
       "tags": []
     },
     {
-      "id": "f9b90a461acc",
-      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-      "published_at": "2026-11-29T05:00:11+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
-      "tags": []
-    },
-    {
       "id": "c4edce2c84aa",
       "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
       "source": "International homepage",
@@ -194,6 +182,18 @@
       "tags": []
     },
     {
+      "id": "f9b90a461acc",
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+      "published_at": "2026-11-29T05:00:11+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+      "tags": []
+    },
+    {
       "id": "a45ac9f7cae2",
       "title": "Spain’s far right edges towards power as voters go to the polls",
       "source": "International homepage",
@@ -206,15 +206,39 @@
       "tags": []
     },
     {
-      "id": "1af30e73618d",
-      "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+      "id": "45feddb8ca7e",
+      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
-      "published_at": "2026-11-29T05:00:11+00:00",
+      "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+      "published_at": "2026-11-28T21:17:06+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
+      "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+      "tags": []
+    },
+    {
+      "id": "d4aeb6817326",
+      "title": "AI agents can already move money — who is accountable when they get it wrong?",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-11-29T11:30:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI agents can already move money — who is accountable when they get it wrong?\" class=\"type:primaryImage\" src=\"https://s3-images.",
+      "tags": []
+    },
+    {
+      "id": "a7a354c77938",
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-11-29T10:38:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Pots Money IBS exploit drains $5.71M in USDT on BNB Chain\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/art",
       "tags": []
     },
     {
@@ -311,30 +335,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"China sets March 2027 rollout for blockchain identity regulations\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/m",
-      "tags": []
-    },
-    {
-      "id": "215a3bd4c43a",
-      "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-11-27T16:48:51+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin price drops below $59K as Anthropic joins tech stock rebound\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.i",
-      "tags": []
-    },
-    {
-      "id": "6763bf839cec",
-      "title": "What was Coinbase worth while Nasdaq was closed?",
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-11-27T14:40:54+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"What was Coinbase worth while Nasdaq was closed?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-cove",
       "tags": []
     },
     {
@@ -458,6 +458,102 @@
       "tags": []
     },
     {
+      "id": "08b0b265945d",
+      "title": "Proven 9-10% Yields To Supercharge Your Early Retirement",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972827-proven-9-10-percent-yields-to-supercharge-your-early-retirement?source=feed_all_articles",
+      "published_at": "2026-11-29T12:05:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Proven 9-10% Yields To Supercharge Your Early Retirement",
+      "tags": []
+    },
+    {
+      "id": "cce814a242ec",
+      "title": "Unilever: Strong Emerging Market Growth And A Potential Developed Market Recovery Make It A Buy",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972834-unilever-stock-strong-emerging-market-growth-and-potential-developed-market-recovery-make-it-buy?source=feed_all_articles",
+      "published_at": "2026-11-29T12:04:15+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Unilever: Strong Emerging Market Growth And A Potential Developed Market Recovery Make It A Buy",
+      "tags": []
+    },
+    {
+      "id": "2279b4929feb",
+      "title": "Newmont: Financial Improvement Continues, As Management's Upside Strategy Is Increasingly Credible",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972832-newmont-stock-financial-improvement-continues-as-managements-upside-strategy-iincreasingly-credible?source=feed_all_articles",
+      "published_at": "2026-11-29T11:26:14+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Newmont: Financial Improvement Continues, As Management's Upside Strategy Is Increasingly Credible",
+      "tags": []
+    },
+    {
+      "id": "f44b0ce66db3",
+      "title": "ORIC Pharmaceuticals: Running The Nubeqa Playbook In The PRC2 Race",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972831-oric-pharmaceuticals-stock-running-nubeqa-playbook-in-prc2-race?source=feed_all_articles",
+      "published_at": "2026-11-29T11:14:32+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "ORIC Pharmaceuticals: Running The Nubeqa Playbook In The PRC2 Race",
+      "tags": []
+    },
+    {
+      "id": "b2805b6223c0",
+      "title": "Wall Street Week Ahead",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972835-wall-street-week-ahead?source=feed_all_articles",
+      "published_at": "2026-11-29T11:10:50+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Wall Street Week Ahead",
+      "tags": []
+    },
+    {
+      "id": "f81c19ca5b3a",
+      "title": "December 2026 Monthly",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972833-december-2026-monthly?source=feed_all_articles",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "December 2026 Monthly",
+      "tags": []
+    },
+    {
+      "id": "3d841b176046",
+      "title": "EOG Resources: Still A Solid Growth And Income Idea",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972828-eog-resources-still-solid-growth-income-idea?source=feed_all_articles",
+      "published_at": "2026-11-29T10:15:24+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "EOG Resources: Still A Solid Growth And Income Idea",
+      "tags": []
+    },
+    {
+      "id": "bedad039a9e2",
+      "title": "A Successful Retest Of The Correction Low",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972826-a-successful-retest-of-correction-low?source=feed_all_articles",
+      "published_at": "2026-11-29T10:00:33+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "A Successful Retest Of The Correction Low",
+      "tags": []
+    },
+    {
       "id": "9fb710f27937",
       "title": "Northern Multi-Manager Global Listed Infrastructure Fund Q3 2026 Commentary",
       "source": "All Articles on Seeking Alpha",
@@ -479,102 +575,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Brown Advisory Global Value Select Strategy Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "d681adc58b5a",
-      "title": "BW LPG Is Selling Ships While Freight Rates Are Still Booming",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972821-bw-lpg-stock-selling-ships-while-freight-rates-still-booming?source=feed_all_articles",
-      "published_at": "2026-11-29T05:26:59+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "BW LPG Is Selling Ships While Freight Rates Are Still Booming",
-      "tags": []
-    },
-    {
-      "id": "a8448a454b0e",
-      "title": "Runway Growth Finance: Overall, Hold. Risk Inclined, Buy.",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972820-runway-growth-bdc-overall-hold-risk-inclined-buy?source=feed_all_articles",
-      "published_at": "2026-11-29T05:09:09+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Runway Growth Finance: Overall, Hold. Risk Inclined, Buy.",
-      "tags": []
-    },
-    {
-      "id": "3f111123c61e",
-      "title": "Politics And The Markets 11/29/26",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4960838-politics-and-the-markets-112926?source=feed_all_articles",
-      "published_at": "2026-11-29T05:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Politics And The Markets 11/29/26",
-      "tags": []
-    },
-    {
-      "id": "ee7543eed05c",
-      "title": "Honeywell Aerospace: Healthy Backlog, Easing Supply Constraints And An Attractive Valuation",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972819-honeywell-aerospace-stock-healthy-backlog-easing-supply-constraints-and-attractive-valuation?source=feed_all_articles",
-      "published_at": "2026-11-29T04:58:20+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Honeywell Aerospace: Healthy Backlog, Easing Supply Constraints And An Attractive Valuation",
-      "tags": []
-    },
-    {
-      "id": "779ad34d285b",
-      "title": "Impax Core Bond Fund Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972818-impax-core-bond-fund-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-11-29T04:56:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Impax Core Bond Fund Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "73b43fb9940c",
-      "title": "Johnson & Johnson: Here's How High The P/E Has Climbed",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972817-johnson-and-johnson-heres-how-high-the-pe-has-climbed?source=feed_all_articles",
-      "published_at": "2026-11-29T04:54:49+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Johnson & Johnson: Here's How High The P/E Has Climbed",
-      "tags": []
-    },
-    {
-      "id": "27f88e35559e",
-      "title": "Kestra Medical: A Rental Annuity Hiding Inside A Device Company",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972816-kestra-medical-a-rental-annuity-hiding-inside-a-device-company?source=feed_all_articles",
-      "published_at": "2026-11-29T04:42:32+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Kestra Medical: A Rental Annuity Hiding Inside A Device Company",
-      "tags": []
-    },
-    {
-      "id": "b69fd6172e2b",
-      "title": "Easterly Government Properties: An 8.2% Yield With Refinancing Risks Appearing Priced In",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972815-easterly-government-properties-reit-8-2-percent-yield-with-refinancing-risks-appearing-priced-in?source=feed_all_articles",
-      "published_at": "2026-11-29T04:35:26+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Easterly Government Properties: An 8.2% Yield With Refinancing Risks Appearing Priced In",
       "tags": []
     }
   ]
