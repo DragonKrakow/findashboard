@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-28T05:33:34Z",
-  "snapshot_date": "2026-11-28",
+  "generated_at": "2026-11-29T05:33:29Z",
+  "snapshot_date": "2026-11-29",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-11-27T23:30:00+00:00",
-      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6652,
+      "published_at": "2026-11-28T22:30:00+00:00",
+      "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6124,
       "tags": [
         "AI"
       ],
@@ -23,10 +23,40 @@
       "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
       "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-11-27T15:30:00+00:00",
+      "published_at": "2026-11-28T14:01:00+00:00",
       "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
       "sentiment": "bearish",
       "sentiment_score": -0.5927,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-11-28T13:30:00+00:00",
+      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6652,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
+      "source": "The Guardian Economics",
+      "published_at": "2026-11-27T22:10:08+00:00",
+      "summary": "<p>At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and corrupt ruling class</p><p>We are at a pivotal moment in history. Never before in human history have so few people held so much wealth and so much power. And never before have we seen such an unprecedented level of greed, arrogance and irresponsibility on the part of the world’s ruling class.</p><p>Here is the good news: leaders from around the world are finally starting to wake up. This week, elected officials and economists from around the world – including four Nobel prize winners – came together in Paris for a “Summit Against International Oligarchy”. As the summit’s proclamation stated, “The explosion of extreme wealth is the major social fact of our time … We are sounding the alarm: billionaires are a threat to our democracies.”</p> <a href=\"https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.5222,
       "tags": [
         "AI"
       ],
@@ -428,36 +458,6 @@
       "summary": "Analysts note few concrete outcomes from the high-profile trilateral and other meetings for APEC in Shenzhen this week.",
       "sentiment": "bearish",
       "sentiment_score": -0.4019,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Household rush to stockpile emergency supplies sends British retail sales soaring",
-      "url": "https://www.theguardian.com/world/2026/nov/20/rush-stockpile-emergency-supplies-sends-british-retail-sales-soaring",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-20T12:28:12+00:00",
-      "summary": "<p>Surge fuelled by ‘preppers’ heeding Be Ready campaign’s call for households to have three days of food and water for emergencies</p><p>Retail sales in Great Britain surged last month as the public rushed to buy products including tinned food and long-life milk, after the government <a href=\"https://www.theguardian.com/politics/2026/oct/22/britain-prepare-infrastructure-attacks-hostile-states-wes-streeting\">issued a warning to stock up in case of a disaster.</a></p><p>The Office for National Statistics (ONS) said the volume of goods sold jumped by 0.7% month on month in October, defying economists’ consensus expectations of flat sales, as “preppers” took heed of the <a href=\"https://beready.campaign.gov.uk/\">government’s Be Ready campaign</a> to hold supplies to last 72 hours to survive a possible extreme weather event, cyber incident or another serious emergency.</p> <a href=\"https://www.theguardian.com/world/2026/nov/20/rush-stockpile-emergency-supplies-sends-british-retail-sales-soaring\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.5859,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "UK government borrowing rises less than forecast in surprise boost for chancellor John Healey",
-      "url": "https://www.theguardian.com/business/2026/nov/20/uk-government-borrowing-rises-less-than-forecast-in-surprise-boost-for-chancellor-john-healey",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-20T07:25:31+00:00",
-      "summary": "<p>UK economy defies City predictions and Iran war fallout, with gap between spending and income about £1bn lower than expected in October, at £17bn</p><p>The UK government borrowed less than expected in October despite a rise in debt interest costs, in a boost for chancellor John Healey amid the pressure on Britain’s economy from the Middle East war.</p><p>The <a href=\"https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026\">Office for National Statistics</a> (ONS) said public sector net borrowing – the difference between government spending and income – was £17bn in October, about £800m higher than the same month a year ago. City economists had forecast borrowing would increase by more, to £18bn.</p> <a href=\"https://www.theguardian.com/business/2026/nov/20/uk-government-borrowing-rises-less-than-forecast-in-surprise-boost-for-chancellor-john-healey\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.25,
       "tags": [
         "AI"
       ],
