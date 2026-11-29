@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-11-28T20:06:21.601618+00:00",
+  "generated_at": "2026-11-29T00:18:54.550818+00:00",
   "articles": [
+    {
+      "id": "0792f2bf4510",
+      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+      "published_at": "2026-11-29T00:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
+      "tags": []
+    },
+    {
+      "id": "1ab30472db1b",
+      "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+      "published_at": "2026-11-28T23:40:22+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
+      "tags": []
+    },
+    {
+      "id": "f476d00380c4",
+      "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+      "published_at": "2026-11-28T21:37:26+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat ",
+      "tags": []
+    },
     {
       "id": "3da8e1d22cac",
       "title": "Busiest Weekend For Holiday Shopping",
@@ -86,42 +122,6 @@
       "tags": []
     },
     {
-      "id": "549929971955",
-      "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-      "published_at": "2026-11-28T10:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "In a few short weeks, global fuel markets have lurched out of crisis, for now at least.",
-      "tags": []
-    },
-    {
-      "id": "ee9e63a977d0",
-      "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-      "published_at": "2026-11-28T09:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "With just over a week to go, Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority and loosen Benjamin Netanyahu’s three-decade grip on I",
-      "tags": []
-    },
-    {
-      "id": "0a907d2a5ddc",
-      "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-      "published_at": "2026-11-28T06:39:08+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "India’s banking regulator is stepping up scrutiny of the nation’s $247 billion gold-loan sector as a sharp drop in bullion prices erodes the collateral that lenders demand from borrowers, according to",
-      "tags": []
-    },
-    {
       "id": "c93130d1caa9",
       "title": "The Russian billionaire with a secret stake in Tether",
       "source": "International homepage",
@@ -198,7 +198,7 @@
       "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
       "source": "International homepage",
       "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-      "published_at": "2026-11-28T18:05:51+00:00",
+      "published_at": "2026-11-28T21:17:06+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
@@ -470,6 +470,78 @@
       "tags": []
     },
     {
+      "id": "d2c997312a60",
+      "title": "Lazard International Equity Portfolio Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972783-lazard-international-equity-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-11-29T00:10:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Lazard International Equity Portfolio Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "64e2bf0d8949",
+      "title": "Daiichikosho Co., Ltd. 2027 Q2 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972782-daiichikosho-co-ltd-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-11-28T23:14:36+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Daiichikosho Co., Ltd. 2027 Q2 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "a1280c2a7bd8",
+      "title": "Sangetsu Corporation 2027 Q2 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972781-sangetsu-corporation-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-11-28T23:12:03+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Sangetsu Corporation 2027 Q2 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "91d0c6e29ea4",
+      "title": "Agora, Inc. 2026 Q3 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972780-agora-inc-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-11-28T23:01:27+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Agora, Inc. 2026 Q3 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "91fe4685fc04",
+      "title": "AT&T: 9.67 Times Earnings And A Debt Load The FCF Can Handle",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972758-att-9_67-times-earnings-debt-load-fcf-can-handle?source=feed_all_articles",
+      "published_at": "2026-11-28T22:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "AT&T: 9.67 Times Earnings And A Debt Load The FCF Can Handle",
+      "tags": []
+    },
+    {
+      "id": "2738481461b9",
+      "title": "AVLV Vs. VTV: I Like Active For Large-Cap Value",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4972779-avlv-vs-vtv-i-like-active-for-large-cap-value?source=feed_all_articles",
+      "published_at": "2026-11-28T21:45:28+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "AVLV Vs. VTV: I Like Active For Large-Cap Value",
+      "tags": []
+    },
+    {
       "id": "d6c293513dd9",
       "title": "Rumors Are That Targa Will Acquire Kinetik",
       "source": "All Articles on Seeking Alpha",
@@ -515,78 +587,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "TCW MetWest Sustainable Securitized Fund Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "454f9aecb7c8",
-      "title": "Voya Solution Portfolios (Target Date) Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972776-voya-solution-portfolios-target-date-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-11-28T15:20:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Voya Solution Portfolios (Target Date) Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "d0504cb3145d",
-      "title": "BNY Mellon Global Equity Income Fund Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972775-bny-mellon-global-equity-income-fund-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-11-28T15:10:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "BNY Mellon Global Equity Income Fund Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "85285ff9b12d",
-      "title": "The Chefs' Warehouse: The Best K-Shaped Distributor Isn't Always The Best Stock",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972772-the-chefs-warehouse-the-best-k-shaped-distributor-isnt-always-the-best-stock?source=feed_all_articles",
-      "published_at": "2026-11-28T15:03:49+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "The Chefs' Warehouse: The Best K-Shaped Distributor Isn't Always The Best Stock",
-      "tags": []
-    },
-    {
-      "id": "1c55621106e1",
-      "title": "Goldman Sachs Mid Cap Value Fund VIT Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972774-goldman-sachs-mid-cap-value-fund-vit-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-11-28T15:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Goldman Sachs Mid Cap Value Fund VIT Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "e1bb078ab066",
-      "title": "Société Générale: French Political Risk Overshadows Improving Fundamentals",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972771-societe-generale-french-political-risk-overshadows-improving-fundamentals?source=feed_all_articles",
-      "published_at": "2026-11-28T14:57:18+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Société Générale: French Political Risk Overshadows Improving Fundamentals",
-      "tags": []
-    },
-    {
-      "id": "91598d27ec0d",
-      "title": "Owens Corning: A Recovery Story That Requires Patience",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972770-owens-corning-a-recovery-story-that-requires-patience?source=feed_all_articles",
-      "published_at": "2026-11-28T14:51:22+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Owens Corning: A Recovery Story That Requires Patience",
       "tags": []
     }
   ]
