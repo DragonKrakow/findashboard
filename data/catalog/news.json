@@ -1,32 +1,17 @@
 {
-  "generated_at": "2026-12-01T05:40:42Z",
-  "snapshot_date": "2026-12-01",
+  "generated_at": "2026-12-02T05:40:00Z",
+  "snapshot_date": "2026-12-02",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-11-30T22:30:00+00:00",
-      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-11-30T22:29:00+00:00",
-      "summary": "December is typically a good month for stocks, but the S&amp;P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-02T00:04:27+00:00",
+      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
       "sentiment": "bullish",
-      "sentiment_score": 0.7154,
+      "sentiment_score": 0.7778,
       "tags": [
         "AI"
       ],
@@ -35,13 +20,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-11-30T22:08:00+00:00",
-      "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
       "sentiment": "bullish",
-      "sentiment_score": 0.8232,
+      "sentiment_score": 0.5106,
       "tags": [
         "AI"
       ],
@@ -50,13 +35,59 @@
       "source_repo": "financenews"
     },
     {
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+      "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-11-30T22:00:00+00:00",
-      "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+      "published_at": "2026-12-01T23:37:00+00:00",
+      "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.7346,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-01T22:22:00+00:00",
+      "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.8126,
+      "tags": [
+        "Oil",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+      "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-01T22:03:00+00:00",
+      "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
       "sentiment": "bearish",
-      "sentiment_score": -0.5927,
+      "sentiment_score": -0.5994,
+      "tags": [
+        "Chips"
+      ],
+      "signal": "watch",
+      "category": "markets",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+      "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-01T21:58:00+00:00",
+      "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.8442,
       "tags": [
         "AI"
       ],
@@ -65,13 +96,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "These were the worst-performing stocks during a November marked by market mood swings",
-      "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "title": "Cerebras’s stock posts big gains following Nvidia partnership",
+      "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-11-30T21:56:00+00:00",
-      "summary": "The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 79% gain.",
+      "published_at": "2026-12-01T21:44:00+00:00",
+      "summary": "Shares of the chip maker remain well below their IPO price.",
       "sentiment": "bullish",
-      "sentiment_score": 0.8271,
+      "sentiment_score": 0.6908,
       "tags": [
         "AI"
       ],
@@ -80,13 +111,43 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-      "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-11-30T21:50:00+00:00",
-      "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
+      "published_at": "2026-12-01T21:30:00+00:00",
+      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
       "sentiment": "bullish",
-      "sentiment_score": 0.6756,
+      "sentiment_score": 0.8074,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-01T15:37:08+00:00",
+      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.204,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
+      "url": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-01T09:42:05+00:00",
+      "summary": "<p>Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding</p><p>UK defence spending has already exceeded its cold war peak after Labour <a href=\"https://www.theguardian.com/politics/2025/feb/25/starmer-slashes-aid-to-fund-major-increase-in-defence-spending\">slashed</a> aid to expand military funding, <a href=\"https://transitionsecurity.org/the-raid/\">according to a report</a>.</p><p>The defence budget increased to £70.5bn last year, well above the £60.6bn it reached in 1984, according to analysis that adjusted historical spending to 2025 to account for inflation.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank\">Continue reading...</a>",
+      "sentiment": "neutral",
+      "sentiment_score": -0.0772,
       "tags": [
         "AI"
       ],
@@ -399,67 +460,6 @@
       "sentiment_score": -0.8652,
       "tags": [
         "Chips",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-      "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-11-24T13:33:26+00:00",
-      "summary": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.8481,
-      "tags": [
-        "Interest Rates",
-        "Fed"
-      ],
-      "signal": "watch",
-      "category": "macro",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "A slash-and-burn budget update could push Australia into a recession. Jim Chalmers has a fine line to tread | Patrick Commins",
-      "url": "https://www.theguardian.com/business/2026/nov/24/mid-year-budget-cuts-recession-inflation-unemployment-australia-jim-chalmers",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-24T01:51:56+00:00",
-      "summary": "<p>Labor has been complacent. But deep cuts designed to kill inflation would come at least six months too late</p><p>A pivot towards austerity in next month’s mid-year budget would come far too late in the battle against inflation and risk pushing Australia into a recession we don’t need to have.</p><p>This is a truth that Jim Chalmers came halfway to articulating in <a href=\"https://www.theguardian.com/australia-news/2026/nov/23/unemployment-to-surpass-5-and-things-will-get-a-bit-harder-treasurer-jim-chalmers-warns\">Monday’s special economic statement</a>, delivered during question time.</p> <a href=\"https://www.theguardian.com/business/2026/nov/24/mid-year-budget-cuts-recession-inflation-unemployment-australia-jim-chalmers\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.9354,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
-      "url": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-11-23T23:28:19+00:00",
-      "summary": "Foundation is pursuing an emergency bridge loan and has been in talks with VC firms as it waits for a $150 million investment from South Korea's Base Group.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.4019,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-11-23T18:00:47+00:00",
-      "summary": "Wall Street strategists say Jensen Huang’s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.5106,
-      "tags": [
         "AI"
       ],
       "signal": "watch",
