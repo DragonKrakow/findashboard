@@ -1,78 +1,92 @@
 {
-  "generated_at": "2026-12-02T05:40:00Z",
-  "snapshot_date": "2026-12-02",
+  "generated_at": "2026-12-03T05:41:23Z",
+  "snapshot_date": "2026-12-03",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-02T00:04:27+00:00",
-      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7778,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-      "sentiment": "bullish",
-      "sentiment_score": 0.5106,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-      "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-01T23:37:00+00:00",
-      "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7346,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-01T22:22:00+00:00",
-      "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.8126,
-      "tags": [
-        "Oil",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-      "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-01T22:03:00+00:00",
-      "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
+      "published_at": "2026-12-02T23:03:00+00:00",
+      "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
       "sentiment": "bearish",
-      "sentiment_score": -0.5994,
+      "sentiment_score": -0.6249,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-02T22:21:00+00:00",
+      "summary": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6059,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-02T22:18:00+00:00",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "sentiment": "neutral",
+      "sentiment_score": -0.1779,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-02T21:53:00+00:00",
+      "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6712,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-02T21:49:00+00:00",
+      "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+      "sentiment": "neutral",
+      "sentiment_score": -0.0258,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+      "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-02T20:33:00+00:00",
+      "summary": "Rules around access to advanced U.S. chips have been debated for years, and Huang’s testimony could drive momentum to implement more, experts say.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.25,
       "tags": [
         "Chips"
       ],
@@ -81,13 +95,28 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-      "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-01T21:58:00+00:00",
-      "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
+      "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-02T20:16:04+00:00",
+      "summary": "<p>At the end of each year, the Grattan Institute compiles a list of must-reads for the prime minister. Here are the titles it recommends in 2026</p><p>For the summer holidays, many of us – the prime minister included – will be looking for some good reads to help us make sense of the world we are living in, and there is no doubt we are living through turbulent times.</p><p>This year’s list invites readers to take a broader view, outwards from Australia and back over the long course of human history. The books grapple with the big forces that are buffeting Australia: fractured global relationships, populism, information overload, and the rise and rise of artificial intelligence. But the list also keeps its focus on the human: our capacity to care for each other and our continual ingenuity.</p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb\">Continue reading...</a>",
       "sentiment": "bullish",
-      "sentiment_score": 0.8442,
+      "sentiment_score": 0.8808,
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "signal": "watch",
+      "category": "markets",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Warren Buffett’s stockpicking skills were matched by his killer zingers",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-02T16:48:36+00:00",
+      "summary": "<p>Berkshire Hathaway boss’s annual shareholder letters contained gems that would be quoted for years</p><p>When Warren Buffett’s annual letter to Berkshire Hathaway’s shareholders dropped each February, the first journalistic job was to find the zinger – the often earthy, but always crafted, gem that would be quoted for years. There was always a zinger.</p><p>“You only find out who is swimming naked when the tide goes out,” was Buffett’s famous verdict, in <a href=\"https://www.berkshirehathaway.com/letters/2001pdf.pdf\">his letter covering 2001</a>, on the dotcom crash and the exposure of the undercapitalised and overhyped losers.</p> <a href=\"https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6486,
       "tags": [
         "AI"
       ],
@@ -96,14 +125,16 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Cerebras’s stock posts big gains following Nvidia partnership",
-      "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-01T21:44:00+00:00",
-      "summary": "Shares of the chip maker remain well below their IPO price.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6908,
+      "title": "Australia is not in a recession, but there truly is no reason to wish for things to be any worse | Greg Jericho",
+      "url": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-02T14:00:36+00:00",
+      "summary": "<p>A slower economy with higher unemployment will only lead to more pain for no gain</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The <a href=\"https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending\">September quarter GDP figures</a> released on Wednesday showed the Australian economy barely grew as households cut back on non-essential spending. And yet at the end of September the Reserve Bank caused more pain and hiked interest rates. The figures suggest the pain for workers is set to continue even as profits from AI grow.</p><p>The latest figures were not good. Growth of 0.3% is, to be clear, pathetic. And yet on Tuesday night, the governor of the RBA, Michele Bullock, <a href=\"https://www.rba.gov.au/speeches/2026/sp-gov-2026-12-01.html\">told her audience</a> at the Australian Business Economists annual dinner that “we’re going to observe slow growth in demand. We can’t have anything else.”</p> <a href=\"https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.9691,
       "tags": [
+        "Interest Rates",
+        "Oil",
         "AI"
       ],
       "signal": "watch",
@@ -111,15 +142,18 @@
       "source_repo": "financenews"
     },
     {
-      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-01T21:30:00+00:00",
-      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-02T13:21:54+00:00",
+      "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
       "sentiment": "bullish",
-      "sentiment_score": 0.8074,
+      "sentiment_score": 0.6956,
       "tags": [
-        "AI"
+        "Semiconductors",
+        "Chips",
+        "AI",
+        "Artificial Intelligence"
       ],
       "signal": "watch",
       "category": "technology",
@@ -129,10 +163,25 @@
       "title": "China restricts exports of humanoid robots — and underlying tech",
       "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
       "source": "CNBC Finance",
-      "published_at": "2026-12-01T15:37:08+00:00",
+      "published_at": "2026-12-02T13:11:42+00:00",
       "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
       "sentiment": "bearish",
       "sentiment_score": -0.204,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-02T01:10:27+00:00",
+      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.7778,
       "tags": [
         "AI"
       ],
@@ -388,24 +437,6 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-11-25T14:29:00+00:00",
-      "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6956,
-      "tags": [
-        "Semiconductors",
-        "Chips",
-        "AI",
-        "Artificial Intelligence"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
       "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
       "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
       "source": "CNBC Finance",
@@ -429,37 +460,6 @@
       "sentiment": "bearish",
       "sentiment_score": -0.8225,
       "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Fact-checking the '£750m a week' cost to rejoin the EU – video",
-      "url": "https://www.theguardian.com/politics/video/2026/nov/24/fact-checking-750m-a-week-cost-to-rejoin-eu-video",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-24T15:49:10+00:00",
-      "summary": "<p>In response to Andy Burnham wanting to forge closer ties with the European Union, a campaign group called Stay Out has launched, made up of Brexit supporters who claim it will cost the UK £750m a week to rejoin the bloc. Some of their assumptions are questionable, however, and their sums do not factor in what Brexit continues to cost us. The Guardian's Brussels correspondent, Jennifer Rankin, fact-checks the claim</p><p></p><ul><li><p><a href=\"https://www.theguardian.com/politics/2026/nov/17/cost-of-rejoining-eu-vote-leave-brexit-bus-myth-again\">Is £750m a week the real cost of rejoining the EU – or the Brexit bus myth all over again?</a></p></li></ul> <a href=\"https://www.theguardian.com/politics/video/2026/nov/24/fact-checking-750m-a-week-cost-to-rejoin-eu-video\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.296,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Tech sell-off resumes as Nvidia shares drop 5% and Anthropic tumbles below IPO price – as it happened",
-      "url": "https://www.theguardian.com/business/live/2026/nov/24/jensen-huang-nvidia-stock-markets-ai-trade-us-political-backlash-donald-trump-latest-news-updates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-24T15:36:28+00:00",
-      "summary": "<p>Republicans and Democrats object over Trump’s role in Jensen Huang’s return as Nvidia CEO, following an affair with an alleged Chinese spy</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/nov/24/donald-trump-nvidia-jensen-huang-republicans-democrats-china-latest-news-updates\"><strong>Democrats hit out at Nvidia and Trump over Huang’s return – US politics live</strong></a></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/nov/24/have-you-downloaded-metas-ai-assistant-muse-or-do-you-plan-to\"><strong>Have you downloaded Meta’s AI assistant Muse or do you plan to?</strong></a></p></li><li><p><a href=\"https://www.theguardian.com/guardian-live-events/2026/sep/30/the-ai-doomsday-threat-distinguishing-facts-from-fear\"><strong>The AI doomsday threat: Distinguishing facts from fear</strong></a></p></li></ul><p><strong>Jensen Huang’s return to Nvidia, despite concerns over his conduct and the supply of AI chips to China, may show that AI – and Huang himself – are ‘too big to fail’.</strong></p><p>That phrase was on everyone’s lips almost 20 years ago when the Global Financial Crisis struck, and several major banks were bailed out.</p><p>Given Nvidia’s pivotal role in the AI capex rollout, the implications of Huang’s reinstatement could be profound. Borrowing from the GFC, are some technology CEOs now so systemically important to the future of AI and US leadership in the latest technology revolution that they cannot be fired?</p><p>Questions around the scale of financing required and future monetisation remain, and the dependence on Huang for the future success of AI may paradoxically heighten those concerns especially given Anthropic fell despite yesterday’s broad market rally.</p><p>“We must investigate these actions. No president who has invested in a private company should be involved in their board decisions. Congress must come together in swift bipartisan action and demand answers immediately.”</p> <a href=\"https://www.theguardian.com/business/live/2026/nov/24/jensen-huang-nvidia-stock-markets-ai-trade-us-political-backlash-donald-trump-latest-news-updates\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.8652,
-      "tags": [
-        "Chips",
         "AI"
       ],
       "signal": "watch",
