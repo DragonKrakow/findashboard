@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-05T16:06:21.484966+00:00",
+  "generated_at": "2026-12-05T20:05:53.581820+00:00",
   "articles": [
+    {
+      "id": "3b9e8205d562",
+      "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+      "published_at": "2026-12-05T16:26:55+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and",
+      "tags": []
+    },
+    {
+      "id": "b3fd71d0c209",
+      "title": "By The Way: Headlines You May Have Missed",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
+      "published_at": "2026-12-05T16:23:17+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have m",
+      "tags": []
+    },
+    {
+      "id": "c7ce6da5e13b",
+      "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+      "published_at": "2026-12-05T16:00:06+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threat",
+      "tags": []
+    },
     {
       "id": "71eae3ba3b2e",
       "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
@@ -86,87 +122,27 @@
       "tags": []
     },
     {
-      "id": "a656a7972e21",
-      "title": "Midwest Steel Hub Gets More Pollution Under Trump",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
-      "published_at": "2026-12-05T13:43:31+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "In Gary, Indiana, the city’s industrial base is a source of pride, but also of contamination. Tougher US pollution controls for steel and iron plants were set to help, but Trump officials in 2025 post",
-      "tags": []
-    },
-    {
-      "id": "38a61cdbf4ad",
-      "title": "Trump’s Defense Vision Meets a Divided Congress",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
-      "published_at": "2026-12-05T13:15:27+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with C",
-      "tags": []
-    },
-    {
-      "id": "6bc3e32acdf4",
-      "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
-      "published_at": "2026-12-05T13:03:02+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for",
-      "tags": []
-    },
-    {
-      "id": "6172de69afb5",
-      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "id": "70bbb3d75c08",
+      "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-      "published_at": "2026-12-04T23:08:10+00:00",
+      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "published_at": "2026-12-05T19:33:59+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+      "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
       "tags": []
     },
     {
-      "id": "38d57c97ec26",
-      "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+      "id": "7d83d2e2088a",
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-      "published_at": "2026-12-05T04:18:42+00:00",
+      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "published_at": "2026-12-04T21:53:10+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
-      "tags": []
-    },
-    {
-      "id": "28d8f338e44a",
-      "title": "Nvidia filing delay raises new questions for chip group",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-      "published_at": "2026-12-05T02:50:21+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Improper ‘tone at the top’ casts doubt over quality of financial reporting",
-      "tags": []
-    },
-    {
-      "id": "1a66e93e686b",
-      "title": "Warren Buffett and the triumph of the casino",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-      "published_at": "2026-12-05T05:00:56+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Value still matters in an era of frothy technology stocks and social media hype",
+      "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
       "tags": []
     },
     {
@@ -179,6 +155,18 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+      "tags": []
+    },
+    {
+      "id": "1a66e93e686b",
+      "title": "Warren Buffett and the triumph of the casino",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+      "published_at": "2026-12-05T05:00:56+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Value still matters in an era of frothy technology stocks and social media hype",
       "tags": []
     },
     {
@@ -206,15 +194,27 @@
       "tags": []
     },
     {
-      "id": "88b24e89af4e",
-      "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
+      "id": "6172de69afb5",
+      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1",
-      "published_at": "2026-12-04T17:04:25+00:00",
+      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+      "published_at": "2026-12-04T23:08:10+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Fake text of leaders discussing ‘seizing Russian territory’ has circulated on social media and in state media. Moscow has threatened retaliatory action",
+      "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+      "tags": []
+    },
+    {
+      "id": "38d57c97ec26",
+      "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+      "published_at": "2026-12-05T04:18:42+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
       "tags": []
     },
     {
@@ -230,15 +230,15 @@
       "tags": []
     },
     {
-      "id": "7d83d2e2088a",
-      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "id": "4ccf74f8e2e0",
+      "title": "Fans delay Manchester United match by blocking team in at training ground",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-      "published_at": "2026-12-04T21:53:10+00:00",
+      "url": "https://www.ft.com/content/60b8aa40-7036-4abc-bd79-b48ecc771b01?syn-25a6b1a6=1",
+      "published_at": "2026-12-05T19:38:18+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+      "summary": "Team says game delayed due to ‘unforeseen circumstances’ after police disperse masked protesters",
       "tags": []
     },
     {
@@ -362,6 +362,30 @@
       "tags": []
     },
     {
+      "id": "f9dc75bfe90e",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "published_at": "2026-12-05T17:56:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "tags": []
+    },
+    {
+      "id": "2498589cfaf4",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "published_at": "2026-12-05T16:10:48+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "tags": []
+    },
+    {
       "id": "6d023c339c03",
       "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -458,27 +482,39 @@
       "tags": []
     },
     {
-      "id": "de3daa612821",
-      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-      "published_at": "2026-12-04T20:22:40+00:00",
+      "id": "4c87814454ac",
+      "title": "Diversified Royalty: After 2026's Drawdown, This High-Yielder Provides A Good Risk-Reward",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975142-diversified-royalty-after-2026-drawdown-high-yielder-provides-good-risk-reward?source=feed_all_articles",
+      "published_at": "2026-12-05T18:40:57+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "summary": "Diversified Royalty: After 2026's Drawdown, This High-Yielder Provides A Good Risk-Reward",
       "tags": []
     },
     {
-      "id": "e0ce522fde40",
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-      "published_at": "2026-12-04T17:11:04+00:00",
+      "id": "ad613227822c",
+      "title": "S&P 500 Snapshot: Early Week Gains Erased",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975127-sp-500-snapshot-early-week-gains-erased?source=feed_all_articles",
+      "published_at": "2026-12-05T17:00:00+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "summary": "S&P 500 Snapshot: Early Week Gains Erased",
+      "tags": []
+    },
+    {
+      "id": "1ccf5b42087e",
+      "title": "JPMorgan: Adding Preferred Shares To My Christmas Stocking",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4974639-jpmorgan-adding-preferred-shares-to-my-christmas-stocking?source=feed_all_articles",
+      "published_at": "2026-12-05T16:35:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "JPMorgan: Adding Preferred Shares To My Christmas Stocking",
       "tags": []
     },
     {
@@ -563,42 +599,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Trex: A Stronger Business Needs A Better Entry Price",
-      "tags": []
-    },
-    {
-      "id": "ed4e871af499",
-      "title": "Nuveen Quality Municipal Income Fund: High-Yield Opportunity At A Steep Historical Discount",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975137-nuveen-quality-municipal-income-fund-high-yield-opportunity-at-steep-historical?source=feed_all_articles",
-      "published_at": "2026-12-05T15:05:27+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Nuveen Quality Municipal Income Fund: High-Yield Opportunity At A Steep Historical Discount",
-      "tags": []
-    },
-    {
-      "id": "e24245d16ec1",
-      "title": "Howmet Aerospace: Growth Is Impressive, But The Premium Is Hard To Justify",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975136-howmet-aerospace-growth-is-impressive-but-the-premium-is-hard-to-justify?source=feed_all_articles",
-      "published_at": "2026-12-05T14:58:11+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Howmet Aerospace: Growth Is Impressive, But The Premium Is Hard To Justify",
-      "tags": []
-    },
-    {
-      "id": "4f845f495863",
-      "title": "CoreWeave: Why I Can No Longer Stay Bearish",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975135-coreweave-why-i-can-no-longer-stay-bearish?source=feed_all_articles",
-      "published_at": "2026-12-05T14:29:41+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "CoreWeave: Why I Can No Longer Stay Bearish",
       "tags": []
     }
   ]
