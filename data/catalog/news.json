@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04T05:32:57Z",
-  "snapshot_date": "2026-12-04",
+  "generated_at": "2026-12-05T05:33:33Z",
+  "snapshot_date": "2026-12-05",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-04T00:17:00+00:00",
-      "summary": "Roughly $4 out of every $10 in the S&amp;P 500 is riding directly on the AI buildout, according to one estimate",
+      "published_at": "2026-12-04T23:08:00+00:00",
+      "summary": "The company says senior leaders “failed to set an appropriate tone.”",
       "sentiment": "bearish",
-      "sentiment_score": -0.4019,
+      "sentiment_score": -0.2263,
       "tags": [
         "AI"
       ],
@@ -20,28 +20,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-      "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-03T23:23:00+00:00",
-      "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7717,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-      "sentiment": "bullish",
-      "sentiment_score": 0.5106,
+      "published_at": "2026-12-04T23:01:00+00:00",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "sentiment": "neutral",
+      "sentiment_score": -0.1779,
       "tags": [
         "AI"
       ],
@@ -53,7 +38,7 @@
       "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
       "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-03T22:46:00+00:00",
+      "published_at": "2026-12-04T23:00:00+00:00",
       "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
       "sentiment": "neutral",
       "sentiment_score": 0.0,
@@ -65,13 +50,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
-      "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-03T22:26:00+00:00",
-      "summary": "AI is coming for encryption, and the fix will be costly.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.5574,
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-04T22:49:18+00:00",
+      "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+      "sentiment": "neutral",
+      "sentiment_score": -0.128,
       "tags": [
         "AI"
       ],
@@ -80,15 +65,61 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
-      "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-03T21:33:00+00:00",
-      "summary": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
-      "sentiment": "neutral",
-      "sentiment_score": -0.036,
+      "published_at": "2026-12-04T22:00:00+00:00",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "sentiment": "bearish",
+      "sentiment_score": -0.5346,
       "tags": [
-        "Gold",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "AI and the power to transform society",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-04T17:30:44+00:00",
+      "summary": "<p><strong>Phil Godsiff and Cathy Mulligan </strong>say<strong> </strong>solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from <strong>Lewis M Lewin </strong>and <strong>Charles Walker</strong></p><p>Your editorial on artificial intelligence and the Riemann hypothesis (<a href=\"https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy\">27 November</a>) rightly raises questions about democracy and the concentration of power. Yet the problem may lie less in the growing intelligence of machines than in a fundamental transformation of our&nbsp;economic system.</p><p>We are witnessing the emergence of an economy in which human knowledge, creativity, relationships and everyday experiences increasingly constitute the raw materials of production. Unlike conventional labour, much of this contribution goes unrecognised and uncompensated. We may be witnessing the transition from a purely capitalist economy to one driven as much by data.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.7605,
+      "tags": [
+        "Mining",
+        "AI",
+        "Artificial Intelligence"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-04T16:43:55+00:00",
+      "summary": "<p>London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks </p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time\"><strong>London’s FTSE 100 breaks through 11,000-point barrier for first time</strong></a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd\"><strong>World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns</strong></a></p></li></ul><p><strong>Carmakers sold a record share of electric vehicles in November, with overall new car sales passing the two million mark for the first time at this point in the year since 2019, </strong><em><strong>my colleague Jasper Jolly reports</strong></em><strong>.</strong></p><p>Battery electric vehicles (BEV) accounted for 34.3% of all sales during the month, just shy of the share of petrol cars, according to the <strong>Society</strong> <strong>of</strong> <strong>Motor</strong> <strong>Manufacturers</strong> <strong>and</strong> <strong>Traders</strong> <strong>(SMMT)</strong>.</p><p>“A strong November is welcome but the headlines belie a ‘push’ market with deep discounts and subsidised finance, showing how much pressure manufacturers are under. Those deals are good news for buyers, but no industry can sustain a year-round Black Friday.</p><p>Government must reset the targets to reflect market reality and make buying an electric car the natural choice for drivers.”</p><p>“Switching to an electric car is one of the most effective ways to save money on energy costs, and the ZEV mandate is making that a realistic option for households in every nation and region of the UK.</p><p>As ministers weigh changes to EV sales targets they should remember that the bill for changes to the ZEV mandate will land on the doorstep of voters who are already grappling with the problem of too much month at the end of their money.”</p><p>Construction companies widely noted softer demand for new residential projects, alongside headwinds from weak consumer confidence and elevated cost pressures.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.9381,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+      "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-04T10:00:42+00:00",
+      "summary": "<p>Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth</p><p>The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation<em><strong> </strong></em>and Development has warned.</p><p>Against a febrile backdrop in markets, the Paris-based group of leading industrialised nations said the world economy had defied predictions for a slowdown this year despite the energy price shock from the Iran war.</p> <a href=\"https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.9834,
+      "tags": [
         "AI"
       ],
       "signal": "watch",
@@ -392,52 +423,6 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
-      "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-26T17:50:54+00:00",
-      "summary": "<p>Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU’s biggest countries</p><p>Spain’s Pablo Hernández de Cos has been chosen as the next president of the European Central Bank, to succeed Christine Lagarde, after winning support from the EU’s biggest countries.</p><p>The economist and monetary policymaker will become the first Spaniard to lead the ECB, defeating his rival candidate Klaas Knot, the former head of the Dutch central bank.</p> <a href=\"https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.9623,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "430,000 UK homeowners face £500-plus jump in monthly mortgage payments",
-      "url": "https://www.theguardian.com/money/2026/nov/26/430000-uk-homeowners-500-jump-monthly-mortgage-payments-bank-of-england-interest-rates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-26T12:44:46+00:00",
-      "summary": "<p>Bank of England warns of increases for millions coming off fixed deals over next three years as interest rates rise</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/nov/26/nvidia-chip-shipments-south-east-asia-stock-dentists-live-updates\">Business live – latest updates</a></p></li></ul><p>More than 400,000 UK homeowners will face a £500-a-month increase in their mortgage payments over the next three years, as rising interest rates heap extra pressure on households, the Bank of England has said.</p><p>The Bank’s financial policy committee said on Thursday that out of the 7 million borrowers coming off fixed-rate deals before December 2029, about 6.5 million would have to cough up extra funds to cover their home loan payments.</p> <a href=\"https://www.theguardian.com/money/2026/nov/26/430000-uk-homeowners-500-jump-monthly-mortgage-payments-bank-of-england-interest-rates\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6908,
-      "tags": [
-        "Interest Rates",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-26T12:00:22+00:00",
-      "summary": "<p>Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe\">Trump proposing new tariffs on 14 partners including China and EU</a></p></li></ul><p>Beijing has said it reserves the right to take “necessary measures” after Donald Trump’s administration proposed new tariffs on goods from China and other major trading partners, triggering a global backlash.</p><p>Among the suggested levies on 14 major trading partners announced on Wednesday, China is potentially facing one of the biggest hits. It would face the highest capped rate of 20%, which in some cases will be stacked on top of other import taxes for a total rate of 45%.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.2023,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
       "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
       "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
       "source": "CNBC Finance",
@@ -453,13 +438,28 @@
       "source_repo": "financenews"
     },
     {
-      "title": "UK food inflation could hit 5% next year, Bank of England says",
-      "url": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-25T19:25:57+00:00",
-      "summary": "<p>Sharp rise expected as cost pressures mount, with experts factoring in energy price cap hike and potential impact of El Niño</p><p>Food price inflation in the UK could hit 5% next year, the Bank of England has said, despite rising less sharply than feared since the onset of the Iran war.</p><p>The deputy governor Clare Lombardelli told MPs on the cross-party Treasury select committee: “Food price inflation is coming in under what we expected [it] to be, and in fact under what the industry expected it to be.”</p> <a href=\"https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england\">Continue reading...</a>",
+      "title": "Prediction markets push OpenAI IPO expectations later into 2027",
+      "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-11-25T17:08:03+00:00",
+      "summary": "Kalshi traders have cut the odds of OpenAI confirming an IPO before June 2027, as AI stocks and related markets have weakened.",
       "sentiment": "bearish",
-      "sentiment_score": -0.3262,
+      "sentiment_score": -0.5267,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
+      "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-11-24T23:03:24+00:00",
+      "summary": "The product, the first one beyond event contracts, was introduced in May.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.2023,
       "tags": [
         "AI"
       ],
