@@ -1,16 +1,40 @@
 {
-  "generated_at": "2026-12-06T00:18:13.860683+00:00",
+  "generated_at": "2026-12-06T04:07:20.680543+00:00",
   "articles": [
     {
-      "id": "df07fdd13bd3",
-      "title": "Philippine Central Bank Chief Keeps Door Open to Further Hike",
+      "id": "88f76fb07cb0",
+      "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
-      "published_at": "2026-12-05T09:45:02+00:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+      "published_at": "2026-12-06T01:00:00+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Philippines Central Bank Governor Eli Remolona signaled that another interest-rate increase remains possible this month, saying policymakers are more concerned about the outlook for inflation than a r",
+      "summary": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s c",
+      "tags": []
+    },
+    {
+      "id": "10f5b430ec6d",
+      "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+      "published_at": "2026-12-06T00:13:07+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s le",
+      "tags": []
+    },
+    {
+      "id": "9801921393a4",
+      "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
       "tags": []
     },
     {
@@ -62,18 +86,6 @@
       "tags": []
     },
     {
-      "id": "c7ce6da5e13b",
-      "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
-      "published_at": "2026-12-05T16:00:06+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threat",
-      "tags": []
-    },
-    {
       "id": "71eae3ba3b2e",
       "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
       "source": "Bloomberg Markets",
@@ -107,18 +119,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotia",
-      "tags": []
-    },
-    {
-      "id": "857d103ecdd5",
-      "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
-      "published_at": "2026-12-05T15:03:56+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $",
       "tags": []
     },
     {
@@ -182,15 +182,15 @@
       "tags": []
     },
     {
-      "id": "aca66deb556d",
-      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+      "id": "d61a0e1b1163",
+      "title": "Reunite with North Korea? The ministry with an impossible job",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-      "published_at": "2026-12-05T21:31:08+00:00",
+      "url": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
+      "published_at": "2026-12-06T03:53:24+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+      "summary": "As ties with its historic foe remain frozen, Seoul is being forced to confront the idea of a permanently divided peninsula",
       "tags": []
     },
     {
@@ -206,15 +206,27 @@
       "tags": []
     },
     {
-      "id": "99db2f69665f",
-      "title": "US military executes Fort Hood murderer by firing squad",
+      "id": "aca66deb556d",
+      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-      "published_at": "2026-12-05T21:07:45+00:00",
+      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+      "published_at": "2026-12-05T21:31:08+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+      "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+      "tags": []
+    },
+    {
+      "id": "ec31d19698db",
+      "title": "Singapore on the hunt for energy security deals",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+      "published_at": "2026-12-06T03:55:19+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
       "tags": []
     },
     {
@@ -458,6 +470,102 @@
       "tags": []
     },
     {
+      "id": "c9ff2e6af390",
+      "title": "VIXY: Market-Based Indicators Say Sell Volatility Into Year-End",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975154-vixy-market-based-indicators-say-sell-volatility-into-year-end?source=feed_all_articles",
+      "published_at": "2026-12-06T03:46:33+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "VIXY: Market-Based Indicators Say Sell Volatility Into Year-End",
+      "tags": []
+    },
+    {
+      "id": "6e766fa76f84",
+      "title": "MPRO: Allocation ETF With Macro-Informed Strategy, A Hold",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975153-mpro-allocation-etf-with-macro-informed-strategy-a-hold?source=feed_all_articles",
+      "published_at": "2026-12-06T03:41:52+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "MPRO: Allocation ETF With Macro-Informed Strategy, A Hold",
+      "tags": []
+    },
+    {
+      "id": "541b019bd8df",
+      "title": "HQH: Dipping Into The VC Pool As Biotech And Pharma M&A Heats Up",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975152-hqh-dipping-into-the-vc-pool-as-biotech-and-pharma-m-and-a-heats-up?source=feed_all_articles",
+      "published_at": "2026-12-06T03:37:17+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "HQH: Dipping Into The VC Pool As Biotech And Pharma M&A Heats Up",
+      "tags": []
+    },
+    {
+      "id": "c8688b9538ec",
+      "title": "BDC Weekly Review: Non-Traded BDC Redemptions Are Easing",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975151-bdc-weekly-review-non-traded-bdc-redemptions-are-easing?source=feed_all_articles",
+      "published_at": "2026-12-06T03:29:29+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "BDC Weekly Review: Non-Traded BDC Redemptions Are Easing",
+      "tags": []
+    },
+    {
+      "id": "7bc138d6aab2",
+      "title": "A10 Networks: Better Execution Leaves Little Room For Disappointment",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975150-a10-networks-stock-better-execution-leaves-little-room-for-disappointment?source=feed_all_articles",
+      "published_at": "2026-12-06T03:23:08+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "A10 Networks: Better Execution Leaves Little Room For Disappointment",
+      "tags": []
+    },
+    {
+      "id": "e920b9e0738f",
+      "title": "Oracle: The OpenAI Panic Is A Huge Opportunity",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975149-oracle-the-openai-panic-is-a-huge-opportunity?source=feed_all_articles",
+      "published_at": "2026-12-06T03:15:33+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Oracle: The OpenAI Panic Is A Huge Opportunity",
+      "tags": []
+    },
+    {
+      "id": "b630f5f6bc3a",
+      "title": "Datadog: A Great Time To Buy As Its Premium Crumbles",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975148-datadog-a-great-time-to-buy-as-its-premium-crumbles?source=feed_all_articles",
+      "published_at": "2026-12-06T03:02:15+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Datadog: A Great Time To Buy As Its Premium Crumbles",
+      "tags": []
+    },
+    {
+      "id": "ba24263cac57",
+      "title": "United Therapeutics: Building A Cardiopulmonary Fortress - Buy",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975147-united-therapeutics-stock-building-cardiopulmonary-fortress-buy?source=feed_all_articles",
+      "published_at": "2026-12-06T03:02:02+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "United Therapeutics: Building A Cardiopulmonary Fortress - Buy",
+      "tags": []
+    },
+    {
       "id": "981c615fb22d",
       "title": "Arika Resources Limited (ARIKF) Presents at RRS Summer Series Conference - Melbourne - Slideshow",
       "source": "All Articles on Seeking Alpha",
@@ -479,102 +587,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "MediWound Ltd. (MDWD) EscharEx Phase III VALUE Study and Commercial Opportunity - Slideshow",
-      "tags": []
-    },
-    {
-      "id": "ba4af30a5077",
-      "title": "American Outdoor Brands, Inc. 2027 Q2 - Results - Earnings Call Presentation",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975144-american-outdoor-brands-inc-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
-      "published_at": "2026-12-05T23:04:59+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "American Outdoor Brands, Inc. 2027 Q2 - Results - Earnings Call Presentation",
-      "tags": []
-    },
-    {
-      "id": "4c87814454ac",
-      "title": "Diversified Royalty: After 2026's Drawdown, This High-Yielder Provides A Good Risk-Reward",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975142-diversified-royalty-after-2026-drawdown-high-yielder-provides-good-risk-reward?source=feed_all_articles",
-      "published_at": "2026-12-05T18:40:57+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Diversified Royalty: After 2026's Drawdown, This High-Yielder Provides A Good Risk-Reward",
-      "tags": []
-    },
-    {
-      "id": "ad613227822c",
-      "title": "S&P 500 Snapshot: Early Week Gains Erased",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975127-sp-500-snapshot-early-week-gains-erased?source=feed_all_articles",
-      "published_at": "2026-12-05T17:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "S&P 500 Snapshot: Early Week Gains Erased",
-      "tags": []
-    },
-    {
-      "id": "1ccf5b42087e",
-      "title": "JPMorgan: Adding Preferred Shares To My Christmas Stocking",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4974639-jpmorgan-adding-preferred-shares-to-my-christmas-stocking?source=feed_all_articles",
-      "published_at": "2026-12-05T16:35:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "JPMorgan: Adding Preferred Shares To My Christmas Stocking",
-      "tags": []
-    },
-    {
-      "id": "c59ba327a83e",
-      "title": "Fed's Rate Decision In Focus Following Weak Jobs Data",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4974987-feds-rate-decision-in-focus-following-weak-jobs-data?source=feed_all_articles",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Fed's Rate Decision In Focus Following Weak Jobs Data",
-      "tags": []
-    },
-    {
-      "id": "85e141ed053b",
-      "title": "Natural Grocers by Vitamin Cottage Is Worth A Premium",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975141-natural-grocers-by-vitamin-cottage-worth-premium?source=feed_all_articles",
-      "published_at": "2026-12-05T15:35:37+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Natural Grocers by Vitamin Cottage Is Worth A Premium",
-      "tags": []
-    },
-    {
-      "id": "da53a87597bf",
-      "title": "Patterson-UTI: Better Equipment Still Has To Earn Its Replacement Cost",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975140-patterson-uti-better-equipment-still-has-to-earn-its-replacement-cost?source=feed_all_articles",
-      "published_at": "2026-12-05T15:31:11+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Patterson-UTI: Better Equipment Still Has To Earn Its Replacement Cost",
-      "tags": []
-    },
-    {
-      "id": "3dd4b8eee523",
-      "title": "A CEO A Day Keeps The Bear Away",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4974709-a-ceo-a-day-keeps-the-bear-away?source=feed_all_articles",
-      "published_at": "2026-12-05T15:30:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "A CEO A Day Keeps The Bear Away",
       "tags": []
     }
   ]
