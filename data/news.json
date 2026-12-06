@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-06T16:06:15.195729+00:00",
+  "generated_at": "2026-12-06T20:06:20.382264+00:00",
   "articles": [
+    {
+      "id": "585d9574f1ad",
+      "title": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
+      "published_at": "2026-12-06T19:26:14+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
+      "tags": []
+    },
+    {
+      "id": "6ad9406f5220",
+      "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
+      "published_at": "2026-12-06T16:43:45+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by",
+      "tags": []
+    },
     {
       "id": "d33041ded6cd",
       "title": "Wall Street Moves to 23-Hour Trading",
@@ -98,30 +122,6 @@
       "tags": []
     },
     {
-      "id": "ca7dd694e784",
-      "title": "Navy Chief Says China Is Watching US Iran Operations",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
-      "published_at": "2026-12-06T14:11:56+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec tha",
-      "tags": []
-    },
-    {
-      "id": "7025d3051061",
-      "title": "CIA Says It Flagged Nvidia Security Concerns",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
-      "published_at": "2026-12-06T14:00:50+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Wall Street Journal national security reporter Vera Bergengruen joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA Director John Ratcliffe’s acknowledgment that in",
-      "tags": []
-    },
-    {
       "id": "e6bb5dea62f9",
       "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
       "source": "International homepage",
@@ -158,18 +158,6 @@
       "tags": []
     },
     {
-      "id": "adcdabc9c7c4",
-      "title": "The US Fed should hold its nerve on inflation",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
-      "published_at": "2026-12-06T12:00:07+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "But rate-setters need to be increasingly wary of aggravating market ructions",
-      "tags": []
-    },
-    {
       "id": "90d841175730",
       "title": "The mighty dollar is back",
       "source": "International homepage",
@@ -182,27 +170,51 @@
       "tags": []
     },
     {
-      "id": "5b06842f975c",
-      "title": "Senate Democratic leader Schumer to step down in 2028",
+      "id": "21ceaf1a554e",
+      "title": "How Poland caught up with Japan and Britain",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
-      "published_at": "2026-12-06T14:41:20+00:00",
+      "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+      "published_at": "2026-12-06T12:00:07+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
+      "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
+      "tags": []
+    },
+    {
+      "id": "88d44709f7f9",
+      "title": "StanChart suffers digital outage while upgrading security systems",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+      "published_at": "2026-12-06T15:39:40+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
       "tags": []
     },
     {
       "id": "39d4ec6df884",
-      "title": "Man City leaders attacked in full misconduct ruling",
+      "title": "Man City leaders rebuked in full misconduct ruling",
       "source": "International homepage",
       "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
-      "published_at": "2026-12-06T14:46:44+00:00",
+      "published_at": "2026-12-06T17:28:28+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Independent commission finds chair ‘sanctioned and approved’ scheme to disguise owner funding",
+      "summary": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+      "tags": []
+    },
+    {
+      "id": "5b06842f975c",
+      "title": "Senate Democratic leader Schumer to step down in 2028",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+      "published_at": "2026-12-06T17:10:06+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
       "tags": []
     },
     {
@@ -215,18 +227,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
-      "tags": []
-    },
-    {
-      "id": "6d29b3657939",
-      "title": "Wall Street prepares to pull an all-nighter on stock trading",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-      "published_at": "2026-12-06T05:00:15+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "NYSE and Nasdaq extend their opening hours to cater to global investors",
       "tags": []
     },
     {
@@ -350,15 +350,39 @@
       "tags": []
     },
     {
+      "id": "b5abfee1a731",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "published_at": "2026-12-06T19:30:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "tags": []
+    },
+    {
+      "id": "fd8d99601e22",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "published_at": "2026-12-06T16:31:23+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "tags": []
+    },
+    {
       "id": "f9dc75bfe90e",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "published_at": "2026-12-05T17:56:00+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "summary": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "tags": []
     },
     {
@@ -446,27 +470,99 @@
       "tags": []
     },
     {
-      "id": "ecf0d5be69b9",
-      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "published_at": "2026-12-04T23:51:40+00:00",
+      "id": "d22350e0e74f",
+      "title": "Janus Henderson International Dividend Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975228-janus-henderson-international-dividend-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-06T19:29:00+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "summary": "Janus Henderson International Dividend Fund Q3 2026 Commentary",
       "tags": []
     },
     {
-      "id": "6d6ea03c0bae",
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-      "published_at": "2026-12-04T23:08:22+00:00",
+      "id": "e57bcb25cebc",
+      "title": "Hartford Checks And Balances Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975227-hartford-checks-and-balances-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-06T19:20:00+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "summary": "Hartford Checks And Balances Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "fa5676fd04b2",
+      "title": "Columbia Emerging Markets Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975226-columbia-emerging-markets-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-06T19:13:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Columbia Emerging Markets Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "40b25748f910",
+      "title": "Virtus Silvant Mid-Cap Growth Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975224-virtus-silvant-mid-cap-growth-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-06T18:52:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Virtus Silvant Mid-Cap Growth Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "327740765ef0",
+      "title": "DIVB: The Buyback Advantage Isn't Enough To Beat Indexes If They Rebound",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975223-divb-the-buyback-advantage-isnt-enough-to-beat-indexes-if-they-rebound?source=feed_all_articles",
+      "published_at": "2026-12-06T18:41:48+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "DIVB: The Buyback Advantage Isn't Enough To Beat Indexes If They Rebound",
+      "tags": []
+    },
+    {
+      "id": "6ce7fb96b452",
+      "title": "Invesco Value Opportunities Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975222-invesco-value-opportunities-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-06T18:38:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Invesco Value Opportunities Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "dfa873fa7ceb",
+      "title": "Selling ETH Over The \"Quantum Crash\", But Few Have Seen This Idea",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975221-selling-eth-over-the-quantum-crash-but-few-have-seen-this-idea?source=feed_all_articles",
+      "published_at": "2026-12-06T17:06:14+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Selling ETH Over The \"Quantum Crash\", But Few Have Seen This Idea",
+      "tags": []
+    },
+    {
+      "id": "b8cbf002401c",
+      "title": "JAAA: A Nearly 5% Yield Without The Traditional Bond Market Headaches",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975220-jaaa-a-nearly-5-percent-yield-without-the-traditional-bond-market-headaches?source=feed_all_articles",
+      "published_at": "2026-12-06T16:44:18+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "JAAA: A Nearly 5% Yield Without The Traditional Bond Market Headaches",
       "tags": []
     },
     {
@@ -491,102 +587,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "THRO: Theme Rotation, Beaten By Factor Rotation",
-      "tags": []
-    },
-    {
-      "id": "7e37b2cdd137",
-      "title": "Capital One Financial: It's Time To Go Long The High-Yield Preferred Stock",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4974614-capital-one-financial-time-to-go-long-high-yield-preferred-stock?source=feed_all_articles",
-      "published_at": "2026-12-06T15:35:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Capital One Financial: It's Time To Go Long The High-Yield Preferred Stock",
-      "tags": []
-    },
-    {
-      "id": "48ba7b7a2be3",
-      "title": "Tyra Biosciences: Maintaining 'Hold' On Registrational Strategy Change For Dabogratinib",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975217-tyra-biosciences-maintaining-hold-on-registrational-strategy-change-for-dabogratinib?source=feed_all_articles",
-      "published_at": "2026-12-06T15:30:59+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Tyra Biosciences: Maintaining 'Hold' On Registrational Strategy Change For Dabogratinib",
-      "tags": []
-    },
-    {
-      "id": "43ea6b55ddd3",
-      "title": "West Fraser Timber: Operating Leverage In Place, But Needs Recovery",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975216-west-fraser-timber-operating-leverage-in-place-but-needs-recovery?source=feed_all_articles",
-      "published_at": "2026-12-06T15:21:22+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "West Fraser Timber: Operating Leverage In Place, But Needs Recovery",
-      "tags": []
-    },
-    {
-      "id": "eb06e7f29ccf",
-      "title": "Give Yourself A Raise With These Variable Payers",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975020-give-yourself-a-raise-with-these-variable-payers?source=feed_all_articles",
-      "published_at": "2026-12-06T15:15:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Give Yourself A Raise With These Variable Payers",
-      "tags": []
-    },
-    {
-      "id": "1c081468a295",
-      "title": "Vox Royalty: A High-Quality Growth Story Trading At Half The Peer Multiple",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975214-vox-royalty-high-quality-growth-story-trading-at-half-peer-multiple?source=feed_all_articles",
-      "published_at": "2026-12-06T15:04:36+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Vox Royalty: A High-Quality Growth Story Trading At Half The Peer Multiple",
-      "tags": []
-    },
-    {
-      "id": "8af0e0fecf28",
-      "title": "Nvidia Drama And A Hawkish Fed May Hit Stocks Hard This Week",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975166-nvidia-drama-and-hawkish-fed-may-hit-stocks-hard-this-week?source=feed_all_articles",
-      "published_at": "2026-12-06T15:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Nvidia Drama And A Hawkish Fed May Hit Stocks Hard This Week",
-      "tags": []
-    },
-    {
-      "id": "7ff454df9201",
-      "title": "Moderna: Take The Money And Run (Rating Downgrade)",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975167-moderna-take-the-money-and-run-rating-downgrade?source=feed_all_articles",
-      "published_at": "2026-12-06T15:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Moderna: Take The Money And Run (Rating Downgrade)",
-      "tags": []
-    },
-    {
-      "id": "e5962200d157",
-      "title": "2026 In Review - Mr. Market 'I'll Stay With You'",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975078-2026-in-review-mr-market-ill-stay-with-you?source=feed_all_articles",
-      "published_at": "2026-12-06T15:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "2026 In Review - Mr. Market 'I'll Stay With You'",
       "tags": []
     }
   ]
