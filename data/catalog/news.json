@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T05:33:33Z",
-  "snapshot_date": "2026-12-05",
+  "generated_at": "2026-12-06T05:33:14Z",
+  "snapshot_date": "2026-12-06",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-04T23:08:00+00:00",
-      "summary": "The company says senior leaders “failed to set an appropriate tone.”",
-      "sentiment": "bearish",
-      "sentiment_score": -0.2263,
+      "published_at": "2026-12-05T22:00:00+00:00",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
       "tags": [
         "AI"
       ],
@@ -20,10 +20,40 @@
       "source_repo": "financenews"
     },
     {
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-05T19:00:00+00:00",
+      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-05T16:58:33+00:00",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6249,
+      "tags": [
+        "Fed"
+      ],
+      "signal": "watch",
+      "category": "energy",
+      "source_repo": "financenews"
+    },
+    {
       "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
       "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-04T23:01:00+00:00",
+      "published_at": "2026-12-05T16:30:00+00:00",
       "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
       "sentiment": "neutral",
       "sentiment_score": -0.1779,
@@ -35,13 +65,44 @@
       "source_repo": "financenews"
     },
     {
-      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-04T23:00:00+00:00",
-      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "published_at": "2026-12-05T16:01:00+00:00",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "sentiment": "bearish",
+      "sentiment_score": -0.5346,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+      "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-05T13:31:00+00:00",
+      "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.2732,
+      "tags": [
+        "AI",
+        "Robotics"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-05T11:00:24+00:00",
+      "summary": "<p>Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs</p><p>New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand.</p><p>Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”.</p> <a href=\"https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.8261,
       "tags": [
         "AI"
       ],
@@ -57,21 +118,6 @@
       "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
       "sentiment": "neutral",
       "sentiment_score": -0.128,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-04T22:00:00+00:00",
-      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-      "sentiment": "bearish",
-      "sentiment_score": -0.5346,
       "tags": [
         "AI"
       ],
@@ -391,21 +437,6 @@
       "source_repo": "financenews"
     },
     {
-      "title": "David Collard obituary",
-      "url": "https://www.theguardian.com/education/2026/nov/26/david-collard-obituary",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-26T17:59:13+00:00",
-      "summary": "<p>My friend and colleague David Collard, who has died aged 89, was an economist of unusual breadth: a theorist steeped in the history of ideas who never accepted that people act from self-interest alone.</p><p>Based at the University of Bath for nearly 25 years, he joined as professor of economics in 1978, becoming emeritus in 2002. He led the political economy group for 16 years (which later evolved into the economics department), headed the school of social sciences, and served as pro-vice-chancellor from 1989 to 1992. In those roles, he did much to raise the standing of the social sciences in a university built on science and engineering.</p> <a href=\"https://www.theguardian.com/education/2026/nov/26/david-collard-obituary\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.2991,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
       "title": "Semiconductor chips are the new oil. Here's why",
       "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
       "source": "CNBC Finance",
@@ -430,36 +461,6 @@
       "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
       "sentiment": "bullish",
       "sentiment_score": 0.8047,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-      "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-11-25T17:08:03+00:00",
-      "summary": "Kalshi traders have cut the odds of OpenAI confirming an IPO before June 2027, as AI stocks and related markets have weakened.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.5267,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
-      "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-11-24T23:03:24+00:00",
-      "summary": "The product, the first one beyond event contracts, was introduced in May.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.2023,
       "tags": [
         "AI"
       ],
