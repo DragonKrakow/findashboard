@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-05T20:05:53.581820+00:00",
+  "generated_at": "2026-12-06T00:18:13.860683+00:00",
   "articles": [
+    {
+      "id": "df07fdd13bd3",
+      "title": "Philippine Central Bank Chief Keeps Door Open to Further Hike",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+      "published_at": "2026-12-05T09:45:02+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Philippines Central Bank Governor Eli Remolona signaled that another interest-rate increase remains possible this month, saying policymakers are more concerned about the outlook for inflation than a r",
+      "tags": []
+    },
+    {
+      "id": "f26aaf12154f",
+      "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+      "published_at": "2026-12-05T20:22:24+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in ",
+      "tags": []
+    },
+    {
+      "id": "30b4b51ce4d9",
+      "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+      "published_at": "2026-12-05T20:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+      "tags": []
+    },
     {
       "id": "3b9e8205d562",
       "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
@@ -86,42 +122,6 @@
       "tags": []
     },
     {
-      "id": "7d8ca910ee33",
-      "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
-      "published_at": "2026-12-05T14:57:41+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that ",
-      "tags": []
-    },
-    {
-      "id": "2be7ad278a70",
-      "title": "Americans Are Stacking Buy Now, Pay Later Loans",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
-      "published_at": "2026-12-05T14:43:32+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover eve",
-      "tags": []
-    },
-    {
-      "id": "86ac50c6dcb3",
-      "title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
-      "published_at": "2026-12-05T14:14:24+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
-      "tags": []
-    },
-    {
       "id": "70bbb3d75c08",
       "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
       "source": "International homepage",
@@ -131,18 +131,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
-      "tags": []
-    },
-    {
-      "id": "7d83d2e2088a",
-      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-      "published_at": "2026-12-04T21:53:10+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
       "tags": []
     },
     {
@@ -194,27 +182,15 @@
       "tags": []
     },
     {
-      "id": "6172de69afb5",
-      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "id": "aca66deb556d",
+      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-      "published_at": "2026-12-04T23:08:10+00:00",
+      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+      "published_at": "2026-12-05T21:31:08+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-      "tags": []
-    },
-    {
-      "id": "38d57c97ec26",
-      "title": "Jensen Huang’s closed-door House testimony: five takeaways",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-      "published_at": "2026-12-05T04:18:42+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
+      "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
       "tags": []
     },
     {
@@ -230,15 +206,15 @@
       "tags": []
     },
     {
-      "id": "4ccf74f8e2e0",
-      "title": "Fans delay Manchester United match by blocking team in at training ground",
+      "id": "99db2f69665f",
+      "title": "US military executes Fort Hood murderer by firing squad",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/60b8aa40-7036-4abc-bd79-b48ecc771b01?syn-25a6b1a6=1",
-      "published_at": "2026-12-05T19:38:18+00:00",
+      "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+      "published_at": "2026-12-05T21:07:45+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Team says game delayed due to ‘unforeseen circumstances’ after police disperse masked protesters",
+      "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
       "tags": []
     },
     {
@@ -482,6 +458,42 @@
       "tags": []
     },
     {
+      "id": "981c615fb22d",
+      "title": "Arika Resources Limited (ARIKF) Presents at RRS Summer Series Conference - Melbourne - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975146-arika-resources-limited-arikf-presents-at-rrs-summer-series-conference-melbourne-slideshow?source=feed_all_articles",
+      "published_at": "2026-12-05T23:10:12+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Arika Resources Limited (ARIKF) Presents at RRS Summer Series Conference - Melbourne - Slideshow",
+      "tags": []
+    },
+    {
+      "id": "b4480c8d78bb",
+      "title": "MediWound Ltd. (MDWD) EscharEx Phase III VALUE Study and Commercial Opportunity - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975145-mediwound-ltd-mdwd-escharex-phase-iii-value-study-and-commercial-opportunity-slideshow?source=feed_all_articles",
+      "published_at": "2026-12-05T23:09:46+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "MediWound Ltd. (MDWD) EscharEx Phase III VALUE Study and Commercial Opportunity - Slideshow",
+      "tags": []
+    },
+    {
+      "id": "ba4af30a5077",
+      "title": "American Outdoor Brands, Inc. 2027 Q2 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4975144-american-outdoor-brands-inc-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-05T23:04:59+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "American Outdoor Brands, Inc. 2027 Q2 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
       "id": "4c87814454ac",
       "title": "Diversified Royalty: After 2026's Drawdown, This High-Yielder Provides A Good Risk-Reward",
       "source": "All Articles on Seeking Alpha",
@@ -563,42 +575,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "A CEO A Day Keeps The Bear Away",
-      "tags": []
-    },
-    {
-      "id": "df6705073608",
-      "title": "Ionis Pharmaceuticals: The Price Already Bakes In Tryngolza's Rebuild",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild?source=feed_all_articles",
-      "published_at": "2026-12-05T15:22:06+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Ionis Pharmaceuticals: The Price Already Bakes In Tryngolza's Rebuild",
-      "tags": []
-    },
-    {
-      "id": "10a2a2461eb0",
-      "title": "Credo: Why I'm Buying The Crash",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975122-credo-why-im-buying-the-crash?source=feed_all_articles",
-      "published_at": "2026-12-05T15:19:33+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Credo: Why I'm Buying The Crash",
-      "tags": []
-    },
-    {
-      "id": "cae92787138a",
-      "title": "Trex: A Stronger Business Needs A Better Entry Price",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975138-trex-stronger-business-needs-better-entry-price?source=feed_all_articles",
-      "published_at": "2026-12-05T15:13:04+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Trex: A Stronger Business Needs A Better Entry Price",
       "tags": []
     }
   ]
