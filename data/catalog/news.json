@@ -1,14 +1,29 @@
 {
-  "generated_at": "2026-12-06T05:33:14Z",
-  "snapshot_date": "2026-12-06",
+  "generated_at": "2026-12-07T05:34:25Z",
+  "snapshot_date": "2026-12-07",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-06T23:15:00+00:00",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "sentiment": "bearish",
+      "sentiment_score": -0.5346,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-05T22:00:00+00:00",
+      "published_at": "2026-12-06T22:46:00+00:00",
       "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
       "sentiment": "neutral",
       "sentiment_score": 0.0,
@@ -20,11 +35,56 @@
       "source_repo": "financenews"
     },
     {
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+      "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-05T19:00:00+00:00",
-      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "published_at": "2026-12-06T18:39:00+00:00",
+      "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+      "sentiment": "bullish",
+      "sentiment_score": 0.2457,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-06T18:30:00+00:00",
+      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+      "sentiment": "bullish",
+      "sentiment_score": 0.8074,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+      "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-06T17:32:00+00:00",
+      "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.3612,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-06T16:45:00+00:00",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "tags": [
@@ -47,52 +107,6 @@
       ],
       "signal": "watch",
       "category": "energy",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-05T16:30:00+00:00",
-      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-      "sentiment": "neutral",
-      "sentiment_score": -0.1779,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-05T16:01:00+00:00",
-      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-      "sentiment": "bearish",
-      "sentiment_score": -0.5346,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-      "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-05T13:31:00+00:00",
-      "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.2732,
-      "tags": [
-        "AI",
-        "Robotics"
-      ],
-      "signal": "watch",
-      "category": "technology",
       "source_repo": "financenews"
     },
     {
@@ -447,21 +461,6 @@
       "tags": [
         "Oil",
         "Chips",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-      "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-11-26T05:36:01+00:00",
-      "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.8047,
-      "tags": [
         "AI"
       ],
       "signal": "watch",
