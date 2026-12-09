@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:16:34.049063+00:00",
+  "generated_at": "2026-12-09T04:09:08.391564+00:00",
   "portfolio_summary": {
     "total_assets": 10,
     "buy_count": 3,
@@ -65,8 +65,8 @@
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "type": "stock",
-      "price": 477.395,
-      "change_pct": 4.1051,
+      "price": 476.88,
+      "change_pct": 3.9928,
       "signal": "buy",
       "note": "Azure AI growth accelerating; Copilot adoption exceeding estimates",
       "sparkline": [
@@ -83,7 +83,7 @@
         467.11,
         450.0,
         458.57,
-        477.395
+        476.88
       ]
     },
     {
@@ -117,8 +117,8 @@
       "name": "Bitcoin",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 47387.6719,
-      "change_pct": -0.0333,
+      "price": 47402.4688,
+      "change_pct": -0.002,
       "signal": "watch",
       "note": "Above $90k resistance; ETF inflows strong",
       "sparkline": [
@@ -135,7 +135,7 @@
         43018.3359,
         46408.9492,
         47403.4336,
-        47387.6719
+        47402.4688
       ]
     },
     {
@@ -143,8 +143,8 @@
       "name": "Ethereum",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 1431.87,
-      "change_pct": -0.7094,
+      "price": 1420.25,
+      "change_pct": -1.5152,
       "signal": "hold",
       "note": "ETF decision in Q3; staking yield at 4.2%",
       "sparkline": [
@@ -161,7 +161,7 @@
         1327.8859,
         1431.2723,
         1442.1001,
-        1431.87
+        1420.25
       ]
     },
     {
