@@ -1,32 +1,17 @@
 {
-  "generated_at": "2026-12-09T05:37:07Z",
-  "snapshot_date": "2026-12-09",
+  "generated_at": "2026-12-10T05:37:56Z",
+  "snapshot_date": "2026-12-10",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-08T22:20:00+00:00",
-      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.8807,
-      "tags": [
-        "Chips"
-      ],
-      "signal": "watch",
-      "category": "markets",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-08T22:16:00+00:00",
-      "summary": "S&amp;P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-      "sentiment": "bearish",
-      "sentiment_score": -0.6249,
+      "published_at": "2026-12-09T23:41:00+00:00",
+      "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.3818,
       "tags": [
         "AI"
       ],
@@ -35,13 +20,91 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-      "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+      "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+      "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-08T22:06:00+00:00",
-      "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+      "published_at": "2026-12-09T23:24:00+00:00",
+      "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6326,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+      "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-09T22:38:00+00:00",
+      "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6249,
+      "tags": [
+        "Regulation"
+      ],
+      "signal": "watch",
+      "category": "markets",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-09T22:31:06+00:00",
+      "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
       "sentiment": "neutral",
-      "sentiment_score": -0.128,
+      "sentiment_score": -0.0772,
+      "tags": [
+        "Fed",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+      "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-09T22:27:00+00:00",
+      "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6322,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-09T22:27:00+00:00",
+      "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.4404,
+      "tags": [
+        "Interest Rates",
+        "Fed",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-09T22:10:57+00:00",
+      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "sentiment": "bullish",
+      "sentiment_score": 0.3182,
       "tags": [
         "Fed"
       ],
@@ -50,15 +113,66 @@
       "source_repo": "financenews"
     },
     {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+      "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-08T21:15:00+00:00",
-      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "sentiment": "neutral",
-      "sentiment_score": 0.1655,
+      "published_at": "2026-12-09T22:10:00+00:00",
+      "summary": "The S&amp;P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6133,
       "tags": [
+        "Interest Rates",
+        "Fed",
         "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-09T14:35:28+00:00",
+      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.7184,
+      "tags": [
+        "Gold",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+      "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-09T11:06:49+00:00",
+      "summary": "<p>Reports say Harp contacted members of central bank’s board days before vote that is expected to raise rates</p><p>An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the central bank was due to vote on borrowing costs, according to reports.</p><p>Natalie Harp, <a href=\"https://www.theguardian.com/us-news/2026/aug/19/natalie-harp-trump-aide\">the US president’s executive assistant</a>, emailed members of the Federal Reserve’s board over the weekend, according to CNBC.</p> <a href=\"https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.4215,
+      "tags": [
+        "Interest Rates",
+        "Fed",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-09T06:00:05+00:00",
+      "summary": "<p>Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040</p><p>Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates.</p><p>The analysis of a previously unseen Scottish Enterprise impact evaluation from 2025 raises fresh questions about the direct local benefit from artificial intelligence infrastructure, as the Scottish government launched a 26-week consultation on its proposed definition of <a href=\"https://www.gov.scot/publications/scotlands-national-data-centre-framework/\">a green datacentre</a>.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.9274,
+      "tags": [
+        "AI",
+        "Artificial Intelligence"
       ],
       "signal": "watch",
       "category": "technology",
@@ -351,114 +465,6 @@
       "tags": [
         "Interest Rates",
         "Oil",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-02T13:21:54+00:00",
-      "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6956,
-      "tags": [
-        "Semiconductors",
-        "Chips",
-        "AI",
-        "Artificial Intelligence"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-02T13:11:42+00:00",
-      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.204,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-02T01:10:27+00:00",
-      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7778,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
-      "url": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-01T09:42:05+00:00",
-      "summary": "<p>Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding</p><p>UK defence spending has already exceeded its cold war peak after Labour <a href=\"https://www.theguardian.com/politics/2025/feb/25/starmer-slashes-aid-to-fund-major-increase-in-defence-spending\">slashed</a> aid to expand military funding, <a href=\"https://transitionsecurity.org/the-raid/\">according to a report</a>.</p><p>The defence budget increased to £70.5bn last year, well above the £60.6bn it reached in 1984, according to analysis that adjusted historical spending to 2025 to account for inflation.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank\">Continue reading...</a>",
-      "sentiment": "neutral",
-      "sentiment_score": -0.0772,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
-      "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-30T16:13:36+00:00",
-      "summary": "<p>Rolling coverage of the latest economic and financial news</p><p>Now here’s a thing,</p><p><strong>Scottish Mortgage,</strong> the <strong>FTSE-100</strong> listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market.</p><p>The Company notes two fraudulent announcements published today, 30 November 2026, purporting to relate to its compulsory liquidation, suspension of listing and an asset sale.</p><p>These announcements were not issued by, or on behalf of, or in the knowledge of, the Company, are entirely false and should be disregarded in their entirety. You should take no action in respect of the Company by virtue of any matter or matters contained within these fraudulent announcements.</p><p>Our Early Warning Signal for US equity has strengthened +2.4stdev [standard deviations], and the net probability of a 5% rise rather than a 5% fall in the next month has increased from 18% to 39.7%.</p><p>Historically, readings above +1stdev have been followed by one-month SPX returns of roughly 4%. Looking across a range of volatility and positioning indicators suggest the tactical low is likely in, though volatility remains above levels that would be consistent with systematic re-risking.</p> <a href=\"https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.4767,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Labour must go further in tackling child poverty, UK voters say",
-      "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-29T15:16:13+00:00",
-      "summary": "<p>Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll finds</p><p>Most voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan.</p><p>Polling of more than 2,000 people commissioned by the Child Poverty Action Group (CPAG), found that almost 80% wanted child poverty to feature in the plan, which is <a href=\"https://www.theguardian.com/politics/2026/nov/28/andy-holds-the-pen-will-burnhams-10-year-plan-live-up-to-the-hype\">expected to be published before Christmas</a>.</p> <a href=\"https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.8176,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
-      "url": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
-      "source": "The Guardian Economics",
-      "published_at": "2026-11-29T11:26:44+00:00",
-      "summary": "<p>Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change</p><p>Last week’s bleak news of a <a href=\"https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap\">26% rise in the energy price cap</a> in January, announced as a cold snap swept Britain, will have sparked anxiety in many households.</p><p>Even with John Healey’s £100 rebate, many consumers will fret about the costs of the chilly months ahead – particularly with mortgage rates set to rise.</p> <a href=\"https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.8516,
-      "tags": [
         "AI"
       ],
       "signal": "watch",
