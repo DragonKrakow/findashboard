@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:06:58.524892+00:00",
+  "generated_at": "2026-12-11T00:20:03.605071+00:00",
   "portfolio_summary": {
     "total_assets": 10,
     "buy_count": 3,
@@ -13,8 +13,8 @@
       "name": "NVIDIA Corporation",
       "sector": "Technology",
       "type": "stock",
-      "price": 126.31,
-      "change_pct": -4.9014,
+      "price": 125.57,
+      "change_pct": -5.4585,
       "signal": "buy",
       "note": "Record earnings beat; data-centre momentum intact",
       "sparkline": [
@@ -31,7 +31,7 @@
         130.87,
         129.86,
         132.82,
-        126.31
+        125.57
       ]
     },
     {
@@ -39,8 +39,8 @@
       "name": "Apple Inc.",
       "sector": "Technology",
       "type": "stock",
-      "price": 342.49,
-      "change_pct": -2.7763,
+      "price": 341.43,
+      "change_pct": -3.0772,
       "signal": "hold",
       "note": "WWDC catalyst expected in June; AI Siri could re-rate",
       "sparkline": [
@@ -57,7 +57,7 @@
         349.46,
         354.05,
         352.27,
-        342.49
+        341.43
       ]
     },
     {
@@ -65,8 +65,8 @@
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "type": "stock",
-      "price": 441.7632,
-      "change_pct": -3.522,
+      "price": 441.6,
+      "change_pct": -3.5576,
       "signal": "buy",
       "note": "Azure AI growth accelerating; Copilot adoption exceeding estimates",
       "sparkline": [
@@ -83,7 +83,7 @@
         458.57,
         476.88,
         457.89,
-        441.7632
+        441.6
       ]
     },
     {
@@ -91,8 +91,8 @@
       "name": "S&P 500 ETF",
       "sector": "Broad Market",
       "type": "etf",
-      "price": 705.56,
-      "change_pct": -2.6478,
+      "price": 703.5,
+      "change_pct": -2.932,
       "signal": "hold",
       "note": "Breadth improving; watch 530 resistance",
       "sparkline": [
@@ -109,7 +109,7 @@
         721.14,
         724.36,
         724.75,
-        705.56
+        703.5
       ]
     },
     {
@@ -117,8 +117,8 @@
       "name": "Bitcoin",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 47594.9883,
-      "change_pct": -5.6032,
+      "price": 46937.6094,
+      "change_pct": -6.907,
       "signal": "watch",
       "note": "Above $90k resistance; ETF inflows strong",
       "sparkline": [
@@ -135,7 +135,7 @@
         47403.4336,
         47297.5195,
         50420.1289,
-        47594.9883
+        46937.6094
       ]
     },
     {
@@ -143,8 +143,8 @@
       "name": "Ethereum",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 1476.0699,
-      "change_pct": -2.2216,
+      "price": 1450.09,
+      "change_pct": -3.9426,
       "signal": "hold",
       "note": "ETF decision in Q3; staking yield at 4.2%",
       "sparkline": [
@@ -161,7 +161,7 @@
         1442.1001,
         1428.8314,
         1509.6072,
-        1476.0699
+        1450.09
       ]
     },
     {
@@ -169,8 +169,8 @@
       "name": "Gold ETF",
       "sector": "Commodities",
       "type": "etf",
-      "price": 338.7779,
-      "change_pct": -3.95,
+      "price": 338.14,
+      "change_pct": -4.1309,
       "signal": "buy",
       "note": "Safe-haven demand rising on macro uncertainty",
       "sparkline": [
@@ -187,7 +187,7 @@
         346.38,
         344.61,
         352.71,
-        338.7779
+        338.14
       ]
     },
     {
@@ -195,8 +195,8 @@
       "name": "20yr+ Treasury ETF",
       "sector": "Fixed Income",
       "type": "etf",
-      "price": 81.36,
-      "change_pct": 0.3577,
+      "price": 81.55,
+      "change_pct": 0.5921,
       "signal": "watch",
       "note": "Rate cut expectations lifting long bonds",
       "sparkline": [
@@ -213,7 +213,7 @@
         80.63,
         80.38,
         81.07,
-        81.36
+        81.55
       ]
     },
     {
@@ -221,8 +221,8 @@
       "name": "Exxon Mobil",
       "sector": "Energy",
       "type": "stock",
-      "price": 160.73,
-      "change_pct": -1.5798,
+      "price": 161.01,
+      "change_pct": -1.4084,
       "signal": "sell",
       "note": "OPEC+ supply boost pressures energy names",
       "sparkline": [
@@ -239,7 +239,7 @@
         162.15,
         162.74,
         163.31,
-        160.73
+        161.01
       ]
     },
     {
@@ -247,8 +247,8 @@
       "name": "ASML Holding",
       "sector": "Technology",
       "type": "stock",
-      "price": 1260.12,
-      "change_pct": -3.7518,
+      "price": 1247.01,
+      "change_pct": -4.7531,
       "signal": "watch",
       "note": "EUV lithography demand strong; export-control risk from US policy",
       "sparkline": [
@@ -265,7 +265,7 @@
         1333.5699,
         1329.5699,
         1309.24,
-        1260.12
+        1247.01
       ]
     }
   ]
