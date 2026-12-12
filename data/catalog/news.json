@@ -1,9 +1,152 @@
 {
-  "generated_at": "2026-12-11T05:37:25Z",
-  "snapshot_date": "2026-12-11",
+  "generated_at": "2026-12-12T05:35:49Z",
+  "snapshot_date": "2026-12-12",
   "source": "financenews",
   "count": 30,
   "articles": [
+    {
+      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-11T22:27:00+00:00",
+      "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "tags": [
+        "Chips",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-11T22:00:00+00:00",
+      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+      "sentiment": "neutral",
+      "sentiment_score": 0.1655,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-11T21:41:00+00:00",
+      "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+      "sentiment": "bullish",
+      "sentiment_score": 0.2263,
+      "tags": [
+        "Fed",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-11T19:52:02+00:00",
+      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6369,
+      "tags": [
+        "Fed",
+        "Artificial Intelligence"
+      ],
+      "signal": "watch",
+      "category": "macro",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – as it happened",
+      "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-11T15:17:55+00:00",
+      "summary": "<p>UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel</p><ul><li><p><strong>Full story: </strong><a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\"><strong>UK economy stalled in October as consumers faced higher energy costs</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise\">US stocks tumble amid fears over AI overspending and higher interest rates</a></p></li></ul><p><br /></p><p><strong>The oil price has dropped to its lowest level since late August, as hopes of de-escalation in the Iran conflict rise.</strong></p><p>Two factors have pushed down the cost of oil – the ousting of <strong>Benjamin Netanyahu </strong>as Israel’s prime minister, and a new push by US politicians to end the war.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.8481,
+      "tags": [
+        "Interest Rates",
+        "Oil",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "AI is about to bestow income inequality we’ve never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-11T11:00:04+00:00",
+      "summary": "<p>It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines</p><p>Are Americans ready for the wave of inequality that is about to overcome them?</p><p>The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com/\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.562,
+      "tags": [
+        "AI",
+        "Artificial Intelligence"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+      "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-11T10:10:35+00:00",
+      "summary": "<p>Global stock markets fall over fears US will continue to raise interest rates</p><p>Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.</p><p>The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">for a fourth time</a> seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.875,
+      "tags": [
+        "Interest Rates",
+        "Oil",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "UK economy stalled in October as consumers faced higher energy costs",
+      "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-11T07:01:21+00:00",
+      "summary": "<p>ONS figures show Britain’s GDP remained flat after modest increase in previous month</p><p>Britain’s economy unexpectedly stalled in October despite a boom in AI-related activity, as households come under pressure amid the fallout from the war in the Middle East.</p><p>Figures from the <a href=\"https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026\">Office for National Statistics (ONS)</a> showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.5859,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-11T01:35:49+00:00",
+      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+      "sentiment": "neutral",
+      "sentiment_score": -0.128,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
     {
       "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
       "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
@@ -58,21 +201,6 @@
       "summary": "<p>Nationwide predicts average house prices will rise by 1% as higher energy and mortgage costs dampen demand</p><p>The UK housing market will stage only a modest recovery in 2027, with average prices rising by 1%, as higher energy and mortgage costs weigh on prospective buyers, according to Nationwide.</p><p>The UK’s largest building society said it expected a subdued market in the first few months of the year before a “gradual recovery” later on.</p> <a href=\"https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide\">Continue reading...</a>",
       "sentiment": "bullish",
       "sentiment_score": 0.4939,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-10T07:24:51+00:00",
-      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-      "sentiment": "neutral",
-      "sentiment_score": -0.128,
       "tags": [
         "AI"
       ],
@@ -332,21 +460,6 @@
       "source_repo": "financenews"
     },
     {
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-      "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-04T10:00:42+00:00",
-      "summary": "<p>Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth</p><p>The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation<em><strong> </strong></em>and Development has warned.</p><p>Against a febrile backdrop in markets, the Paris-based group of leading industrialised nations said the world economy had defied predictions for a slowdown this year despite the energy price shock from the Iran war.</p> <a href=\"https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.9834,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
       "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
       "source": "CNBC Finance",
@@ -359,114 +472,6 @@
       ],
       "signal": "watch",
       "category": "crypto",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-03T16:13:18+00:00",
-      "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-      "sentiment": "neutral",
-      "sentiment_score": 0.1027,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-03T12:00:01+00:00",
-      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.3818,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-02T20:16:04+00:00",
-      "summary": "<p>At the end of each year, the Grattan Institute compiles a list of must-reads for the prime minister. Here are the titles it recommends in 2026</p><p>For the summer holidays, many of us – the prime minister included – will be looking for some good reads to help us make sense of the world we are living in, and there is no doubt we are living through turbulent times.</p><p>This year’s list invites readers to take a broader view, outwards from Australia and back over the long course of human history. The books grapple with the big forces that are buffeting Australia: fractured global relationships, populism, information overload, and the rise and rise of artificial intelligence. But the list also keeps its focus on the human: our capacity to care for each other and our continual ingenuity.</p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.8808,
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "signal": "watch",
-      "category": "markets",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Warren Buffett’s stockpicking skills were matched by his killer zingers",
-      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-02T16:48:36+00:00",
-      "summary": "<p>Berkshire Hathaway boss’s annual shareholder letters contained gems that would be quoted for years</p><p>When Warren Buffett’s annual letter to Berkshire Hathaway’s shareholders dropped each February, the first journalistic job was to find the zinger – the often earthy, but always crafted, gem that would be quoted for years. There was always a zinger.</p><p>“You only find out who is swimming naked when the tide goes out,” was Buffett’s famous verdict, in <a href=\"https://www.berkshirehathaway.com/letters/2001pdf.pdf\">his letter covering 2001</a>, on the dotcom crash and the exposure of the undercapitalised and overhyped losers.</p> <a href=\"https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.6486,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-02T13:21:54+00:00",
-      "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6956,
-      "tags": [
-        "Semiconductors",
-        "Chips",
-        "AI",
-        "Artificial Intelligence"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-02T13:11:42+00:00",
-      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.204,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-02T01:10:27+00:00",
-      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7778,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
       "source_repo": "financenews"
     }
   ]
