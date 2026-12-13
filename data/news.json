@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-12T20:07:27.157686+00:00",
+  "generated_at": "2026-12-13T00:21:42.978865+00:00",
   "articles": [
+    {
+      "id": "6e7aa349d0f2",
+      "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer",
+      "tags": []
+    },
+    {
+      "id": "d65d62cc96ae",
+      "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+      "published_at": "2026-12-12T20:45:47+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal orga",
+      "tags": []
+    },
+    {
+      "id": "560d0c847e01",
+      "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+      "published_at": "2026-12-12T20:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.",
+      "tags": []
+    },
     {
       "id": "e0aebc6fcfa2",
       "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
@@ -86,42 +122,6 @@
       "tags": []
     },
     {
-      "id": "db5205455da3",
-      "title": "AI Boom Spurs ‘Revenge of the Physical World’",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/ai-boom-spurs-revenge-of-the-physical-world-video",
-      "published_at": "2026-12-12T14:48:12+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "I Squared Capital founder and Chairman Sadek Wahba joins Bloomberg This Weekend from Miami with host Christina Ruffini to discuss the long-term investment opportunities in AI and the growing demand fo",
-      "tags": []
-    },
-    {
-      "id": "025018e358b1",
-      "title": "Netflix’s Greek Hit Highlights Global Streaming Appeal",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/netflix-s-greek-hit-highlights-global-streaming-appeal-video",
-      "published_at": "2026-12-12T14:33:47+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Christopher Papakaliatis, creator, director and star of Netflix’s Maestro in Blue, joins Bloomberg This Weekend host Lisa Mateo to discuss the Greek television series’ international success ahead of i",
-      "tags": []
-    },
-    {
-      "id": "4200756d3763",
-      "title": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/nasdaq-ceo-pushes-for-global-effort-to-fight-fraud-video",
-      "published_at": "2026-12-12T14:28:42+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Nasdaq Chair and CEO Adena Friedman tells Bloomberg This Weekend host Christina Ruffini how artificial intelligence and data sharing across 2,800 banks are helping combat financial crime, calling for ",
-      "tags": []
-    },
-    {
       "id": "5365fa74a233",
       "title": "Iran expands attacks to throttle Gulf oil exports",
       "source": "International homepage",
@@ -174,11 +174,35 @@
       "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
       "source": "International homepage",
       "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
-      "published_at": "2026-12-12T17:11:14+00:00",
+      "published_at": "2026-12-12T20:40:15+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+      "tags": []
+    },
+    {
+      "id": "37e7d1668f79",
+      "title": "Vance declares end of globalism as he hones populist pitch",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
+      "published_at": "2026-12-12T23:24:37+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success",
+      "tags": []
+    },
+    {
+      "id": "f3bf55267ac3",
+      "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+      "published_at": "2026-12-12T11:00:08+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
       "tags": []
     },
     {
@@ -194,27 +218,27 @@
       "tags": []
     },
     {
-      "id": "a4f3bb64decf",
-      "title": "11 dead and over 1,700 injured in Serbian arms factory explosions",
+      "id": "41075b62d466",
+      "title": "Canada and India sign deal to cut or lower 95% of tariffs",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
-      "published_at": "2026-12-12T19:31:01+00:00",
+      "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
+      "published_at": "2026-12-12T23:21:34+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+      "summary": "Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nations",
       "tags": []
     },
     {
-      "id": "204400b4c8cd",
-      "title": "Meloni scuppers extension of EU carbon trading system",
+      "id": "85dfb92e94f4",
+      "title": "Modi hosts rally in Toronto as India and Canada seek trade deal",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
-      "published_at": "2026-12-12T11:14:31+00:00",
+      "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1",
+      "published_at": "2026-12-12T02:16:51+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Italian prime minister among opponents of extending the cap-and-trade system",
+      "summary": "Prime minister’s visit to country is first since relations were scarred by murder of a Sikh separatist in British Columbia",
       "tags": []
     },
     {
@@ -458,6 +482,66 @@
       "tags": []
     },
     {
+      "id": "3c2396f66e69",
+      "title": "RTL Group S.A. (RGLXY) TF1 SA, Métropole Télévision S.A., - M&A Call - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977406-rtl-group-s-a-rglxy-tf1-sa-metropole-television-s-a-m-and-a-call-slideshow?source=feed_all_articles",
+      "published_at": "2026-12-12T23:13:49+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "RTL Group S.A. (RGLXY) TF1 SA, Métropole Télévision S.A., - M&A Call - Slideshow",
+      "tags": []
+    },
+    {
+      "id": "2ec5a880daf5",
+      "title": "DLH Holdings Corp. 2026 Q4 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977405-dlh-holdings-corp-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-12T23:08:49+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "DLH Holdings Corp. 2026 Q4 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "e9514398660d",
+      "title": "Sekisui House, Ltd. 2027 Q3 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977404-sekisui-house-ltd-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-12T23:08:39+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Sekisui House, Ltd. 2027 Q3 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "ce9878e9911c",
+      "title": "Puuilo Oyj 2027 Q3 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977403-puuilo-oyj-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-12T23:08:18+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Puuilo Oyj 2027 Q3 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "cab014a4fbfc",
+      "title": "Transcontinental Inc. 2026 Q4 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977402-transcontinental-inc-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-12T23:07:56+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Transcontinental Inc. 2026 Q4 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
       "id": "1638b24d254d",
       "title": "Alaska Air: Falling Oil Prices Trigger A Risky Buy Upgrade",
       "source": "All Articles on Seeking Alpha",
@@ -515,66 +599,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "CVS Health: Excellent Valuation, Exceptional Risks",
-      "tags": []
-    },
-    {
-      "id": "6171ea8f38e7",
-      "title": "PDO: The Anchor Held, But The Ship Is Rocking",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977373-pdo-the-anchor-held-but-the-ship-is-rocking?source=feed_all_articles",
-      "published_at": "2026-12-12T17:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "PDO: The Anchor Held, But The Ship Is Rocking",
-      "tags": []
-    },
-    {
-      "id": "4350688b81f0",
-      "title": "Broadcom: Brace For A Bigger 2027",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977382-broadcom-brace-for-bigger-2027?source=feed_all_articles",
-      "published_at": "2026-12-12T17:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Broadcom: Brace For A Bigger 2027",
-      "tags": []
-    },
-    {
-      "id": "7458569f4d73",
-      "title": "Morgan Stanley: Capital Gains Could Spike Return On High-Yielding Preferred Stock (Upgrade)",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977211-morgan-stanley-capital-gains-could-spike-return-on-high-yielding-preferred-stock?source=feed_all_articles",
-      "published_at": "2026-12-12T16:35:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Morgan Stanley: Capital Gains Could Spike Return On High-Yielding Preferred Stock (Upgrade)",
-      "tags": []
-    },
-    {
-      "id": "456b3fc62194",
-      "title": "TTEQ: Diversification Is A Differentiator, But Not An Apparent Advantage",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977375-tteq-diversification-is-a-differentiator-but-not-an-apparent-advantage?source=feed_all_articles",
-      "published_at": "2026-12-12T16:20:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "TTEQ: Diversification Is A Differentiator, But Not An Apparent Advantage",
-      "tags": []
-    },
-    {
-      "id": "5d013e0560ee",
-      "title": "Air Canada: Looking At The Upside",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977395-air-canada-looking-at-the-upside?source=feed_all_articles",
-      "published_at": "2026-12-12T16:18:31+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Air Canada: Looking At The Upside",
       "tags": []
     }
   ]
