@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-13T00:21:42.978865+00:00",
+  "generated_at": "2026-12-13T04:08:48.539988+00:00",
   "articles": [
+    {
+      "id": "e522ef4d312a",
+      "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelines Zelenskyy",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+      "published_at": "2026-12-13T02:54:44+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit, while Ukraine’s leader has been sidelined from the gathering.",
+      "tags": []
+    },
+    {
+      "id": "e8262d89e2d2",
+      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+      "published_at": "2026-12-13T02:46:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television rep",
+      "tags": []
+    },
+    {
+      "id": "0389ce0265a6",
+      "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+      "published_at": "2026-12-13T02:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests.",
+      "tags": []
+    },
+    {
+      "id": "78edef69d12b",
+      "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
+      "published_at": "2026-12-13T01:30:07+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years.",
+      "tags": []
+    },
     {
       "id": "6e7aa349d0f2",
       "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
@@ -71,54 +119,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 1",
-      "tags": []
-    },
-    {
-      "id": "ae9a3e7f4293",
-      "title": "Anduril CEO Says US Must Scale Up Weapons Production",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
-      "published_at": "2026-12-12T15:50:16+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and ",
-      "tags": []
-    },
-    {
-      "id": "1ef5e2917666",
-      "title": "Rubio and Vance Navigate Political Paths Beyond Trump",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/rubio-and-vance-navigate-political-paths-beyond-trump-video",
-      "published_at": "2026-12-12T15:42:56+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Bloomberg News White House correspondent Jeff Mason joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to discuss Vice President JD Vance’s business ro",
-      "tags": []
-    },
-    {
-      "id": "7967acc6ed7f",
-      "title": "Trump-Xi Meeting Set to Dominate Miami G-20 Summit",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/trump-xi-meeting-set-to-dominate-miami-g-20-summit-video",
-      "published_at": "2026-12-12T15:38:32+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Bloomberg News’ Mario Parker joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to preview the G-20 summit and discuss how Nvidia, chip export controls",
-      "tags": []
-    },
-    {
-      "id": "402ab732de26",
-      "title": "Ritholtz Sees Cybersecurity as a Major Market Risk",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/ritholtz-sees-cybersecurity-as-a-major-market-risk-video",
-      "published_at": "2026-12-12T15:36:46+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Barry Ritholtz, co-founder and chief investment officer of Ritholtz Wealth Management, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss market resilience amid Nvidia-related vol",
       "tags": []
     },
     {
@@ -227,18 +227,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nations",
-      "tags": []
-    },
-    {
-      "id": "85dfb92e94f4",
-      "title": "Modi hosts rally in Toronto as India and Canada seek trade deal",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1",
-      "published_at": "2026-12-12T02:16:51+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Prime minister’s visit to country is first since relations were scarred by murder of a Sikh separatist in British Columbia",
       "tags": []
     },
     {
@@ -482,6 +470,78 @@
       "tags": []
     },
     {
+      "id": "410e2d258ab3",
+      "title": "Capital Southwest: Insufficient Dividend Coverage And Huge Premium (Downgrade)",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977414-capital-southwest-insufficient-dividend-coverage-and-huge-premium?source=feed_all_articles",
+      "published_at": "2026-12-13T03:45:40+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Capital Southwest: Insufficient Dividend Coverage And Huge Premium (Downgrade)",
+      "tags": []
+    },
+    {
+      "id": "202762d1e0a3",
+      "title": "Air Canada: Lower Oil Prices Strengthen The Strong Buy Case",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977413-air-canada-lower-oil-prices-strengthen-the-strong-buy-case?source=feed_all_articles",
+      "published_at": "2026-12-13T03:38:48+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Air Canada: Lower Oil Prices Strengthen The Strong Buy Case",
+      "tags": []
+    },
+    {
+      "id": "6b80e39f6d85",
+      "title": "Docusign: An Undervalued AI-Driven Software Stock",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977411-docusign-an-undervalued-ai-driven-software-stock?source=feed_all_articles",
+      "published_at": "2026-12-13T03:21:03+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Docusign: An Undervalued AI-Driven Software Stock",
+      "tags": []
+    },
+    {
+      "id": "c820c15f37a8",
+      "title": "Molson Coors: Not Turning The Corner Yet - Remains A Sell",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977410-molson-coors-stock-not-turning-corner-yet-remains-sell?source=feed_all_articles",
+      "published_at": "2026-12-13T03:15:07+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Molson Coors: Not Turning The Corner Yet - Remains A Sell",
+      "tags": []
+    },
+    {
+      "id": "f17dd4bae4f2",
+      "title": "FRP Holdings: The Land Is Valuable, But The Wait Still Costs Money",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977408-frp-holdings-the-land-is-valuable-but-the-wait-still-costs-money?source=feed_all_articles",
+      "published_at": "2026-12-13T02:59:30+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "FRP Holdings: The Land Is Valuable, But The Wait Still Costs Money",
+      "tags": []
+    },
+    {
+      "id": "4f255bfa2a37",
+      "title": "Fair Isaac Corporation's Plunge Makes It Time For An Upgrade",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4977407-fair-isaac-corporations-plunge-makes-it-time-for-an-upgrade?source=feed_all_articles",
+      "published_at": "2026-12-13T02:53:29+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Fair Isaac Corporation's Plunge Makes It Time For An Upgrade",
+      "tags": []
+    },
+    {
       "id": "3c2396f66e69",
       "title": "RTL Group S.A. (RGLXY) TF1 SA, Métropole Télévision S.A., - M&A Call - Slideshow",
       "source": "All Articles on Seeking Alpha",
@@ -527,78 +587,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Puuilo Oyj 2027 Q3 - Results - Earnings Call Presentation",
-      "tags": []
-    },
-    {
-      "id": "cab014a4fbfc",
-      "title": "Transcontinental Inc. 2026 Q4 - Results - Earnings Call Presentation",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977402-transcontinental-inc-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
-      "published_at": "2026-12-12T23:07:56+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Transcontinental Inc. 2026 Q4 - Results - Earnings Call Presentation",
-      "tags": []
-    },
-    {
-      "id": "1638b24d254d",
-      "title": "Alaska Air: Falling Oil Prices Trigger A Risky Buy Upgrade",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977401-alaska-air-falling-oil-prices-trigger-risky-buy-upgrade?source=feed_all_articles",
-      "published_at": "2026-12-12T20:01:22+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Alaska Air: Falling Oil Prices Trigger A Risky Buy Upgrade",
-      "tags": []
-    },
-    {
-      "id": "3ba65b374c3a",
-      "title": "NXG: The Market Sees 16%, I See Trouble Ahead",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977394-nxg-the-market-sees-16-percent-i-see-trouble-ahead?source=feed_all_articles",
-      "published_at": "2026-12-12T19:04:47+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "NXG: The Market Sees 16%, I See Trouble Ahead",
-      "tags": []
-    },
-    {
-      "id": "54e90a5c7293",
-      "title": "SoFi: Indiscriminate Selling VS Fintech Growth Flywheel - Strong Buy Reiterated",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977377-sofi-indiscriminate-selling-vs-fintech-growth-flywheel-strong-buy-reiterated?source=feed_all_articles",
-      "published_at": "2026-12-12T18:26:23+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "SoFi: Indiscriminate Selling VS Fintech Growth Flywheel - Strong Buy Reiterated",
-      "tags": []
-    },
-    {
-      "id": "79db977c32ee",
-      "title": "Forget Realty Income: Essential Properties Trust Is The Better Buy",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977241-forget-realty-income-essential-properties-trust-is-the-better-buy?source=feed_all_articles",
-      "published_at": "2026-12-12T18:05:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Forget Realty Income: Essential Properties Trust Is The Better Buy",
-      "tags": []
-    },
-    {
-      "id": "87bf1a99dfae",
-      "title": "CVS Health: Excellent Valuation, Exceptional Risks",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977372-cvs-health-excellent-valuation-exceptional-risks?source=feed_all_articles",
-      "published_at": "2026-12-12T17:18:10+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "CVS Health: Excellent Valuation, Exceptional Risks",
       "tags": []
     }
   ]
