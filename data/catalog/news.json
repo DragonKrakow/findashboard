@@ -1,19 +1,33 @@
 {
-  "generated_at": "2026-12-12T05:35:49Z",
-  "snapshot_date": "2026-12-12",
+  "generated_at": "2026-12-13T05:34:48Z",
+  "snapshot_date": "2026-12-13",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-11T22:27:00+00:00",
-      "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "published_at": "2026-12-12T19:50:00+00:00",
+      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.8979,
       "tags": [
-        "Chips",
+        "Fed"
+      ],
+      "signal": "watch",
+      "category": "macro",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-12T19:16:00+00:00",
+      "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+      "sentiment": "bearish",
+      "sentiment_score": -0.34,
+      "tags": [
         "AI"
       ],
       "signal": "watch",
@@ -21,13 +35,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+      "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-11T22:00:00+00:00",
-      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "sentiment": "neutral",
-      "sentiment_score": 0.1655,
+      "published_at": "2026-12-12T18:28:00+00:00",
+      "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.5859,
       "tags": [
         "AI"
       ],
@@ -36,16 +50,31 @@
       "source_repo": "financenews"
     },
     {
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-11T21:41:00+00:00",
-      "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-12T18:00:01+00:00",
+      "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.7684,
+      "tags": [
+        "Fed"
+      ],
+      "signal": "watch",
+      "category": "macro",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+      "url": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-12T16:00:38+00:00",
+      "summary": "<p>Only joint action from the government and Bank of England can ease the squeeze of variable rate finance</p><p>Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every throw of the dice.</p><p>Across parts of the economy – from fixed energy tariffs to home loans – industries have been built around consumers’ desire to bet on a deal coming good. Consumers look to price comparison websites and artificial intelligence as they attempt to make informed decisions on deals staked on future market moves.</p> <a href=\"https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england\">Continue reading...</a>",
       "sentiment": "bullish",
-      "sentiment_score": 0.2263,
+      "sentiment_score": 0.9349,
       "tags": [
-        "Fed",
-        "AI"
+        "AI",
+        "Artificial Intelligence"
       ],
       "signal": "watch",
       "category": "technology",
@@ -442,36 +471,6 @@
       ],
       "signal": "watch",
       "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-04T16:43:55+00:00",
-      "summary": "<p>London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks </p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time\"><strong>London’s FTSE 100 breaks through 11,000-point barrier for first time</strong></a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd\"><strong>World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns</strong></a></p></li></ul><p><strong>Carmakers sold a record share of electric vehicles in November, with overall new car sales passing the two million mark for the first time at this point in the year since 2019, </strong><em><strong>my colleague Jasper Jolly reports</strong></em><strong>.</strong></p><p>Battery electric vehicles (BEV) accounted for 34.3% of all sales during the month, just shy of the share of petrol cars, according to the <strong>Society</strong> <strong>of</strong> <strong>Motor</strong> <strong>Manufacturers</strong> <strong>and</strong> <strong>Traders</strong> <strong>(SMMT)</strong>.</p><p>“A strong November is welcome but the headlines belie a ‘push’ market with deep discounts and subsidised finance, showing how much pressure manufacturers are under. Those deals are good news for buyers, but no industry can sustain a year-round Black Friday.</p><p>Government must reset the targets to reflect market reality and make buying an electric car the natural choice for drivers.”</p><p>“Switching to an electric car is one of the most effective ways to save money on energy costs, and the ZEV mandate is making that a realistic option for households in every nation and region of the UK.</p><p>As ministers weigh changes to EV sales targets they should remember that the bill for changes to the ZEV mandate will land on the doorstep of voters who are already grappling with the problem of too much month at the end of their money.”</p><p>Construction companies widely noted softer demand for new residential projects, alongside headwinds from weak consumer confidence and elevated cost pressures.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.9381,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-03T20:04:53+00:00",
-      "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.4404,
-      "tags": [
-        "Gold"
-      ],
-      "signal": "watch",
-      "category": "crypto",
       "source_repo": "financenews"
     }
   ]
