@@ -1,9 +1,87 @@
 {
-  "generated_at": "2026-12-13T05:34:48Z",
-  "snapshot_date": "2026-12-13",
+  "generated_at": "2026-12-14T05:39:40Z",
+  "snapshot_date": "2026-12-14",
   "source": "financenews",
   "count": 30,
   "articles": [
+    {
+      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-13T15:56:00+00:00",
+      "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.7088,
+      "tags": [
+        "Fed",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Bank of England expected to raise interest rates for second month in row",
+      "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-13T15:00:07+00:00",
+      "summary": "<p>Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills</p><p>The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for fear that inflation triggered by the war in the Middle East could become entrenched.</p><p>In the run-up to a critical week for the UK economy, City traders predict the Bank will raise its base rate by a quarter of a percentage point to 4.25% in an effort to dampen growing inflationary pressures.</p> <a href=\"https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row\">Continue reading...</a>",
+      "sentiment": "neutral",
+      "sentiment_score": -0.1531,
+      "tags": [
+        "Interest Rates",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+      "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-13T14:00:00+00:00",
+      "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.7579,
+      "tags": [
+        "Fed"
+      ],
+      "signal": "watch",
+      "category": "macro",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "‘Vitamin Valley’: the European firm taking a stand against Chinese dominance",
+      "url": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-13T13:00:07+00:00",
+      "summary": "<p>China dominates global vitamin production squeezing our European producers</p><p>Are you buying vitamins in London, Paris or Berlin? Chances are what you will bring home is a product from China.</p><p>“Made in China” will not be on the label because the raw ingredients of those tablets, capsules, drinks or fortified cereals are assembled in Europe.</p> <a href=\"https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6124,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Can we afford to stop growing?",
+      "url": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-13T12:00:03+00:00",
+      "summary": "<p>Whether to embrace economic growth is a question that’s divided the left since the industrial revolution. But without it progressive politics becomes much harder</p><p>This winter, 80% of English house­holds&nbsp;will get £100 off their energy bills. Andy Burnham has promised to prioritise the cost of living, giving ordinary people “breathing space” after the spikes in food, energy and housing costs of the past decade.</p><p>But why is breathing space needed at all? The immediate causes are, of course, oil and gas prices responding to the combined impacts of Russia’s full-scale invasion of Ukraine, and Trump’s Iran war. Zoom out a bit, however, and Britain’s cost of living crisis looks more like a growth crisis: people’s incomes have simply failed to keep pace with inflation, largely stagnating in real terms since the financial crisis.</p> <a href=\"https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6279,
+      "tags": [
+        "Oil",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
     {
       "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
       "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
@@ -27,21 +105,6 @@
       "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
       "sentiment": "bearish",
       "sentiment_score": -0.34,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-      "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-12T18:28:00+00:00",
-      "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.5859,
       "tags": [
         "AI"
       ],
@@ -405,69 +468,6 @@
       "tags": [
         "Regulation",
         "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
-      "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-07T05:00:16+00:00",
-      "summary": "<p>Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring</p><p>Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the economy.</p><p>Against a volatile backdrop amid fears over AI and the Iran war, the Recruitment and Employment Confederation (REC) and the accountancy firm KPMG said hiring activity fell in November and wage growth slowed.</p> <a href=\"https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.8074,
-      "tags": [
-        "Fed",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-05T11:00:24+00:00",
-      "summary": "<p>Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs</p><p>New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand.</p><p>Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”.</p> <a href=\"https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.8261,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-04T22:49:18+00:00",
-      "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-      "sentiment": "neutral",
-      "sentiment_score": -0.128,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "AI and the power to transform society",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-04T17:30:44+00:00",
-      "summary": "<p><strong>Phil Godsiff and Cathy Mulligan </strong>say<strong> </strong>solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from <strong>Lewis M Lewin </strong>and <strong>Charles Walker</strong></p><p>Your editorial on artificial intelligence and the Riemann hypothesis (<a href=\"https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy\">27 November</a>) rightly raises questions about democracy and the concentration of power. Yet the problem may lie less in the growing intelligence of machines than in a fundamental transformation of our&nbsp;economic system.</p><p>We are witnessing the emergence of an economy in which human knowledge, creativity, relationships and everyday experiences increasingly constitute the raw materials of production. Unlike conventional labour, much of this contribution goes unrecognised and uncompensated. We may be witnessing the transition from a purely capitalist economy to one driven as much by data.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7605,
-      "tags": [
-        "Mining",
-        "AI",
-        "Artificial Intelligence"
       ],
       "signal": "watch",
       "category": "technology",
