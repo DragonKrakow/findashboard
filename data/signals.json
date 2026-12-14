@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:08:49.030313+00:00",
+  "generated_at": "2026-12-14T20:07:57.740203+00:00",
   "portfolio_summary": {
     "total_assets": 10,
     "buy_count": 3,
@@ -13,8 +13,8 @@
       "name": "NVIDIA Corporation",
       "sector": "Technology",
       "type": "stock",
-      "price": 127.9725,
-      "change_pct": 0.347,
+      "price": 125.825,
+      "change_pct": -1.3369,
       "signal": "buy",
       "note": "Record earnings beat; data-centre momentum intact",
       "sparkline": [
@@ -31,7 +31,7 @@
         132.82,
         125.57,
         127.53,
-        127.9725
+        125.825
       ]
     },
     {
@@ -39,8 +39,8 @@
       "name": "Apple Inc.",
       "sector": "Technology",
       "type": "stock",
-      "price": 336.87,
-      "change_pct": -0.5256,
+      "price": 332.06,
+      "change_pct": -1.946,
       "signal": "hold",
       "note": "WWDC catalyst expected in June; AI Siri could re-rate",
       "sparkline": [
@@ -57,7 +57,7 @@
         352.27,
         341.43,
         338.65,
-        336.87
+        332.06
       ]
     },
     {
@@ -65,8 +65,8 @@
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "type": "stock",
-      "price": 436.965,
-      "change_pct": -0.6695,
+      "price": 429.5618,
+      "change_pct": -2.3523,
       "signal": "buy",
       "note": "Azure AI growth accelerating; Copilot adoption exceeding estimates",
       "sparkline": [
@@ -83,7 +83,7 @@
         457.89,
         441.6,
         439.91,
-        436.965
+        429.5618
       ]
     },
     {
@@ -91,8 +91,8 @@
       "name": "S&P 500 ETF",
       "sector": "Broad Market",
       "type": "etf",
-      "price": 708.405,
-      "change_pct": 0.4417,
+      "price": 701.22,
+      "change_pct": -0.5771,
       "signal": "hold",
       "note": "Breadth improving; watch 530 resistance",
       "sparkline": [
@@ -109,7 +109,7 @@
         724.75,
         703.5,
         705.29,
-        708.405
+        701.22
       ]
     },
     {
@@ -117,8 +117,8 @@
       "name": "Bitcoin",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 47085.6602,
-      "change_pct": -1.051,
+      "price": 46657.9297,
+      "change_pct": -1.9498,
       "signal": "watch",
       "note": "Above $90k resistance; ETF inflows strong",
       "sparkline": [
@@ -135,7 +135,7 @@
         46930.4453,
         47602.0625,
         47585.7734,
-        47085.6602
+        46657.9297
       ]
     },
     {
@@ -143,8 +143,8 @@
       "name": "Ethereum",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 1461.89,
-      "change_pct": -0.5197,
+      "price": 1443.14,
+      "change_pct": -1.7957,
       "signal": "hold",
       "note": "ETF decision in Q3; staking yield at 4.2%",
       "sparkline": [
@@ -161,7 +161,7 @@
         1448.6273,
         1457.7064,
         1469.5276,
-        1461.89
+        1443.14
       ]
     },
     {
@@ -169,8 +169,8 @@
       "name": "Gold ETF",
       "sector": "Commodities",
       "type": "etf",
-      "price": 336.49,
-      "change_pct": -1.2618,
+      "price": 335.7995,
+      "change_pct": -1.4644,
       "signal": "buy",
       "note": "Safe-haven demand rising on macro uncertainty",
       "sparkline": [
@@ -187,7 +187,7 @@
         352.71,
         338.14,
         340.79,
-        336.49
+        335.7995
       ]
     },
     {
@@ -195,8 +195,8 @@
       "name": "20yr+ Treasury ETF",
       "sector": "Fixed Income",
       "type": "etf",
-      "price": 81.98,
-      "change_pct": 0.2446,
+      "price": 82.24,
+      "change_pct": 0.5625,
       "signal": "watch",
       "note": "Rate cut expectations lifting long bonds",
       "sparkline": [
@@ -213,7 +213,7 @@
         81.07,
         81.55,
         81.78,
-        81.98
+        82.24
       ]
     },
     {
@@ -221,8 +221,8 @@
       "name": "Exxon Mobil",
       "sector": "Energy",
       "type": "stock",
-      "price": 151.57,
-      "change_pct": -0.6359,
+      "price": 151.145,
+      "change_pct": -0.9145,
       "signal": "sell",
       "note": "OPEC+ supply boost pressures energy names",
       "sparkline": [
@@ -239,7 +239,7 @@
         163.31,
         161.01,
         152.54,
-        151.57
+        151.145
       ]
     },
     {
