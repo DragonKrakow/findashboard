@@ -1,19 +1,184 @@
 {
-  "generated_at": "2026-12-14T05:39:40Z",
-  "snapshot_date": "2026-12-14",
+  "generated_at": "2026-12-15T05:38:11Z",
+  "snapshot_date": "2026-12-15",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-13T15:56:00+00:00",
-      "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+      "published_at": "2026-12-15T00:07:00+00:00",
+      "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+      "sentiment": "bullish",
+      "sentiment_score": 0.4404,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+      "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-15T00:06:26+00:00",
+      "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "tags": [
+        "Fed"
+      ],
+      "signal": "watch",
+      "category": "energy",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-14T23:30:04+00:00",
+      "summary": "<p>By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say</p><p>Lea Tamberg was 19 when she read The Limits to Growth, a seminal 1972 report by the Club of Rome thinktank that found the Earth could not sustain present rates of economic and population growth past 2100.</p><p>It set her off on an intellectual quest. How could we guarantee a good standard of living for all, without trashing the environment?</p> <a href=\"https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.9667,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+      "url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-14T22:12:00+00:00",
+      "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6652,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+      "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-14T21:39:00+00:00",
+      "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
+      "sentiment": "neutral",
+      "sentiment_score": -0.0772,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+      "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-14T21:30:00+00:00",
+      "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
+      "sentiment": "bullish",
+      "sentiment_score": 0.7845,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-14T18:13:02+00:00",
+      "summary": "<p>Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031</p><p>White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank.</p><p>The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the “overwhelming choice” of the almost 10 million people who took part in a survey, the ECB’s president, Christine Lagarde, said on Monday.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.8934,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-14T17:21:14+00:00",
+      "summary": "<p>White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal</p><p>Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination.</p><p>Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, leveling allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time.</p> <a href=\"https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing\">Continue reading...</a>",
       "sentiment": "bearish",
-      "sentiment_score": -0.7088,
+      "sentiment_score": -0.9495,
       "tags": [
         "Fed",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Investment platform AJ Bell hit by cyber-attack – as it happened",
+      "url": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-14T15:28:57+00:00",
+      "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown\"><strong>AJ Bell investment platform says customers’ data accessed in cyber-attack</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia</a></p></li></ul><p><br /></p><p><strong>Britain’s Co-op, the member-owned group that runs food retail to funerals, has a new chief executive.</strong></p><p>Co-op has appointed Carol Welch as its new CEO. She’s the former UK and Ireland managing director of <strong>Odeon</strong> <strong>Cinemas</strong>, and has also held senior roles at <strong>Costa</strong> <strong>Coffee</strong>, <strong>Associated</strong> <strong>British</strong> <strong>Foods</strong>, <strong>Cadbury</strong> <strong>Schweppes</strong> and <strong>PepsiCo</strong>, as well as CEO of distribution firm <strong>A.F. Blakemore &amp; Son.</strong></p><p>“Carol is an outstanding leader with a proven track record of transforming and growing complex consumer-facing businesses. She combines strong commercial acumen with a deep understanding of the importance of customers, colleagues and communities. Her experience, values and leadership style make her the ideal person to lead the Co-op into its next chapter.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.9442,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-14T14:35:08+00:00",
+      "summary": "JPMorgan global M&amp;A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-14T14:31:33+00:00",
+      "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "tags": [
+        "Fed"
+      ],
+      "signal": "watch",
+      "category": "macro",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Can Andy Burnham’s 10-year plan fix the cost of living crisis? | Politics Weekly",
+      "url": "https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-14T13:09:11+00:00",
+      "summary": "<p>This week Andy Burnham is setting out his 10-year plan, which he hopes can put the country back on track and 'end 40 years of neoliberalism'. What does that really mean, and is it the right thing to do?</p><p></p><p>Kiran Stacey speaks to the economist and journalist Liam Halligan, and the political strategist and director of the Progressive Policy Institute, Claire Ainsley</p> <a href=\"https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.3939,
+      "tags": [
         "AI"
       ],
       "signal": "watch",
@@ -34,21 +199,6 @@
       ],
       "signal": "watch",
       "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-      "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-13T14:00:00+00:00",
-      "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.7579,
-      "tags": [
-        "Fed"
-      ],
-      "signal": "watch",
-      "category": "macro",
       "source_repo": "financenews"
     },
     {
@@ -76,36 +226,6 @@
       "sentiment_score": -0.6279,
       "tags": [
         "Oil",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-12T19:50:00+00:00",
-      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.8979,
-      "tags": [
-        "Fed"
-      ],
-      "signal": "watch",
-      "category": "macro",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-      "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-12T19:16:00+00:00",
-      "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-      "sentiment": "bearish",
-      "sentiment_score": -0.34,
-      "tags": [
         "AI"
       ],
       "signal": "watch",
@@ -341,132 +461,6 @@
       "sentiment_score": 0.7184,
       "tags": [
         "Gold",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-      "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-09T11:06:49+00:00",
-      "summary": "<p>Reports say Harp contacted members of central bank’s board days before vote that is expected to raise rates</p><p>An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the central bank was due to vote on borrowing costs, according to reports.</p><p>Natalie Harp, <a href=\"https://www.theguardian.com/us-news/2026/aug/19/natalie-harp-trump-aide\">the US president’s executive assistant</a>, emailed members of the Federal Reserve’s board over the weekend, according to CNBC.</p> <a href=\"https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.4215,
-      "tags": [
-        "Interest Rates",
-        "Fed",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-09T06:00:05+00:00",
-      "summary": "<p>Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040</p><p>Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates.</p><p>The analysis of a previously unseen Scottish Enterprise impact evaluation from 2025 raises fresh questions about the direct local benefit from artificial intelligence infrastructure, as the Scottish government launched a 26-week consultation on its proposed definition of <a href=\"https://www.gov.scot/publications/scotlands-national-data-centre-framework/\">a green datacentre</a>.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.9274,
-      "tags": [
-        "AI",
-        "Artificial Intelligence"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-08T17:01:51+00:00",
-      "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.34,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-08T16:48:19+00:00",
-      "summary": "Kalshi and S&amp;P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
-      "sentiment": "neutral",
-      "sentiment_score": 0.128,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
-      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-08T15:45:53+00:00",
-      "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding\">AI is raising concerns over digital security: tell us how you are responding</a></p></li></ul><p><strong>Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%.</strong></p><p><strong>Dan Coatsworth, </strong>head of markets at<strong> AJ Bell</strong>, says European and Asian markets have a spring in their step:</p><p>“This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street.</p><p>“The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fell after Worldpanel data implied sluggish sales volumes in the lead up to Christmas. The prospect of a sharp rise in energy prices next month is likely to be weighing on consumers’ minds and they might be tightening their purse strings in advance.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7783,
-      "tags": [
-        "Oil",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Grand Theft Auto VI helps drive UK card spending to next level",
-      "url": "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-08T06:00:51+00:00",
-      "summary": "<p>Barclays figures show transactions rose 2.6% year on year in November to reach highest level since April last year</p><p>Britain’s retailers have reported a sales increase driven by <a href=\"https://www.theguardian.com/games/2026/nov/18/grand-theft-auto-vi-gta-6-review-playstation-rockstar\">Grand Theft Auto VI</a> after card spending rose to the highest level for more than a year and a half in November.</p><p>In a snapshot of the Black Friday promotional period, figures from Barclays showed card transactions rose 2.6% year on year, up from 2.3% in October, to reach the highest level since April 2025.</p> <a href=\"https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7964,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-07T20:42:19+00:00",
-      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.8591,
-      "tags": [
-        "Fed",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Tesla and SpaceX’s shares both fall after Elon Musk’s planned mega-merger collapses – as it happened",
-      "url": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-07T15:04:32+00:00",
-      "summary": "<p>Car manufacturer and Space/AI company drop talks about a business combination</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding\"><strong>AI is raising concerns over digital security: tell us how you are responding</strong></a></p></li></ul><p><strong>The new 23-hour trading window for US stocks is proving painful for Nvidia.</strong></p><p>Shares in the chipmaking giant are down 1.3% at $136.98, as the initial rally following the reappointment of CEO <strong>Jensen</strong> <strong>Huang</strong> continues to unwind</p><p>“We have taken urgent security measures to prevent further damage and, in accordance with applicable laws and regulations, have reported the incident to the Korea Internet &amp; Security Agency (KISA). We are also separately notifying affected customers of the data exposure.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates\">Continue reading...</a>",
-      "sentiment": "neutral",
-      "sentiment_score": -0.1779,
-      "tags": [
-        "Regulation",
         "AI"
       ],
       "signal": "watch",
