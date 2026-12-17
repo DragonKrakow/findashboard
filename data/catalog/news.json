@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T05:33:37Z",
-  "snapshot_date": "2026-12-16",
+  "generated_at": "2026-12-17T05:33:37Z",
+  "snapshot_date": "2026-12-17",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-      "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+      "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-15T21:44:00+00:00",
-      "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
-      "sentiment": "neutral",
-      "sentiment_score": 0.1935,
+      "published_at": "2026-12-16T23:27:00+00:00",
+      "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+      "sentiment": "bullish",
+      "sentiment_score": 0.4588,
       "tags": [
         "AI"
       ],
@@ -20,14 +20,124 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-      "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-15T21:24:00+00:00",
-      "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6166,
+      "published_at": "2026-12-16T22:48:00+00:00",
+      "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6486,
       "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-16T22:44:02+00:00",
+      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.624,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-16T21:13:00+00:00",
+      "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6597,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
+      "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-16T17:28:12+00:00",
+      "summary": "<p>NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ </p><p>US homebuilder sentiment reached a 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home ‌Builders/Wells Fargo Housing Market Index released on Wednesday showed builder confidence falling one point to 24 this month, the lowest level since December 2011.</p><p>Analysts had forecast the index would remain unchanged ​at 25. The scale runs from 0 to 100, with 50 as the neutral threshold that signals negative conditions. A year ago, in December 2025, the index stood at 39.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.4588,
+      "tags": [
+        "Interest Rates",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
+      "url": "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-16T14:00:42+00:00",
+      "summary": "<p>The past 12 months were prosperous and highly profitable – if you’re a fossil fuel company</p><p>As we leave 2026 behind us, let us look back at the economic stories of the year.</p><p>Aside from causing human destruction and tragedy, the Israel and US attack on Iran sent oil prices soaring 60% in less than a month:</p> <a href=\"https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.9393,
+      "tags": [
+        "Oil",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
+      "url": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-16T10:06:32+00:00",
+      "summary": "<p>Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending</p><p>Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion.</p><p>As the prime minister prepares to set out his 10-year plan on Thursday, <a href=\"https://www.theguardian.com/business/2022/may/21/natwests-sir-howard-davies-im-quite-pessimistic-brexit-was-a-significant-mistake\">Sir Howard Davies</a> urged him to back the construction of a third runway at the UK’s biggest airport.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee\">Continue reading...</a>",
+      "sentiment": "neutral",
+      "sentiment_score": -0.0258,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-16T08:27:48+00:00",
+      "summary": "<p>Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates</p><p>Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year.</p><p>The annual rate of prices growth as measured by the consumer prices index (CPI) was in line with <a href=\"https://www.theguardian.com/business/2026/nov/18/uk-inflation-rises-energy-prices-iran-war-oil\">October’s reading</a>, and was below the expectations of City economists, who had forecast a rise to 3.7%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.8904,
+      "tags": [
+        "Interest Rates",
+        "Oil",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-16T03:48:29+00:00",
+      "summary": "<p>While dozens of Australian companies have suffered cyber-attacks, developing threats to encryption technology could pose an even bigger risk</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The unprecedented scale of cyber breaches in the last fortnight has left the data of millions of people exposed, with Woolworths’ online services still down a week after its second reported hack this month.</p><p>As disruptive as the incidents have been, industry and experts are warning the current outages may pale in comparison with the security turmoil posed by developing threats to encryption technology, which could unlock previously inaccessible data, such as credit card details.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.9654,
+      "tags": [
+        "Oil",
         "AI"
       ],
       "signal": "watch",
@@ -356,115 +466,6 @@
       ],
       "signal": "watch",
       "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "AI is about to bestow income inequality we’ve never seen before",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-11T11:00:04+00:00",
-      "summary": "<p>It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines</p><p>Are Americans ready for the wave of inequality that is about to overcome them?</p><p>The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com/\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.562,
-      "tags": [
-        "AI",
-        "Artificial Intelligence"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-      "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-11T10:10:35+00:00",
-      "summary": "<p>Global stock markets fall over fears US will continue to raise interest rates</p><p>Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.</p><p>The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">for a fourth time</a> seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.875,
-      "tags": [
-        "Interest Rates",
-        "Oil",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "UK economy stalled in October as consumers faced higher energy costs",
-      "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-11T07:01:21+00:00",
-      "summary": "<p>ONS figures show Britain’s GDP remained flat after modest increase in previous month</p><p>Britain’s economy unexpectedly stalled in October despite a boom in AI-related activity, as households come under pressure amid the fallout from the war in the Middle East.</p><p>Figures from the <a href=\"https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026\">Office for National Statistics (ONS)</a> showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.5859,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-11T01:35:49+00:00",
-      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-      "sentiment": "neutral",
-      "sentiment_score": -0.128,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-10T23:21:48+00:00",
-      "summary": "<p>Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments</p><p>John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make tough choices about what to prioritise.</p><p>The chancellor said he was confident of beating growth forecasts but also confirmed the Treasury would not be providing any more money to departments before next year’s spending review.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year\">Continue reading...</a>",
-      "sentiment": "neutral",
-      "sentiment_score": 0.09,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
-      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-10T22:02:47+00:00",
-      "summary": "<p>New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7%</p><p>US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November.</p><p>The S&amp;P fell 2.9% Thursday, while the Dow closed at 3.1%, or over 1,500 points, and the tech-heavy Nasdaq index was down 3.03%. Investors seemed particularly spooked by news that Nscale, an Nvidia-backed datacenter construction company, <a href=\"https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing\">halted work</a> at a key US site for Anthropic, citing trouble with financing. It was among the worst days for the stock market in the past six months.</p> <a href=\"https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.8442,
-      "tags": [
-        "Interest Rates",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-10T15:04:52+00:00",
-      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6249,
-      "tags": [
-        "Fed"
-      ],
-      "signal": "watch",
-      "category": "energy",
       "source_repo": "financenews"
     }
   ]
