@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:14:52.805805+00:00",
+  "generated_at": "2026-12-19T04:06:48.184477+00:00",
   "portfolio_summary": {
     "total_assets": 10,
     "buy_count": 3,
@@ -91,25 +91,25 @@
       "name": "S&P 500 ETF",
       "sector": "Broad Market",
       "type": "etf",
-      "price": 726.88,
-      "change_pct": 1.0763,
+      "price": 727.39,
+      "change_pct": 1.477,
       "signal": "hold",
       "note": "Breadth improving; watch 530 resistance",
       "sparkline": [
-        739.05,
-        738.86,
-        739.18,
-        728.08,
-        721.14,
-        724.36,
-        724.75,
-        703.5,
-        705.29,
-        697.43,
-        688.57,
-        696.15,
-        719.14,
-        726.88
+        736.6483,
+        736.4589,
+        736.7779,
+        725.714,
+        718.7965,
+        722.006,
+        722.3948,
+        701.2138,
+        702.998,
+        695.1636,
+        686.3323,
+        693.8878,
+        716.803,
+        727.39
       ]
     },
     {
@@ -117,8 +117,8 @@
       "name": "Bitcoin",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 45788.9805,
-      "change_pct": 2.2702,
+      "price": 46931.1484,
+      "change_pct": 4.8213,
       "signal": "watch",
       "note": "Above $90k resistance; ETF inflows strong",
       "sparkline": [
@@ -135,7 +135,7 @@
         44234.3945,
         43988.5391,
         44772.5352,
-        45788.9805
+        46931.1484
       ]
     },
     {
@@ -143,8 +143,8 @@
       "name": "Ethereum",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 1522.4,
-      "change_pct": 6.0729,
+      "price": 1554.66,
+      "change_pct": 8.3206,
       "signal": "hold",
       "note": "ETF decision in Q3; staking yield at 4.2%",
       "sparkline": [
@@ -161,7 +161,7 @@
         1379.5851,
         1358.8394,
         1435.2389,
-        1522.4
+        1554.66
       ]
     },
     {
@@ -196,23 +196,23 @@
       "sector": "Fixed Income",
       "type": "etf",
       "price": 80.34,
-      "change_pct": -0.2978,
+      "change_pct": 0.1071,
       "signal": "watch",
       "note": "Rate cut expectations lifting long bonds",
       "sparkline": [
-        79.88,
-        79.8,
-        79.87,
-        80.51,
-        80.63,
-        80.38,
-        81.07,
-        81.55,
-        81.78,
-        82.34,
-        82.33,
-        81.64,
-        80.58,
+        79.5568,
+        79.4772,
+        79.5469,
+        80.1843,
+        80.3038,
+        80.0548,
+        80.742,
+        81.2201,
+        81.4491,
+        82.0069,
+        81.9969,
+        81.3097,
+        80.254,
         80.34
       ]
     },
