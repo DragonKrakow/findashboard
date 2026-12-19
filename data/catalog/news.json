@@ -1,47 +1,49 @@
 {
-  "generated_at": "2026-12-18T05:33:18Z",
-  "snapshot_date": "2026-12-18",
+  "generated_at": "2026-12-19T05:33:08Z",
+  "snapshot_date": "2026-12-19",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-      "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+      "title": "Here’s the setup for tech stocks to rally through the end of the year",
+      "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-17T23:11:00+00:00",
-      "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.3976,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-17T22:27:00+00:00",
-      "summary": "Revenue drops again, with particular weakness in Greater China.",
+      "published_at": "2026-12-18T17:44:00+00:00",
+      "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
       "sentiment": "neutral",
-      "sentiment_score": -0.0772,
+      "sentiment_score": 0.0,
       "tags": [
-        "AI"
+        "Gold"
       ],
       "signal": "watch",
       "category": "technology",
       "source_repo": "financenews"
     },
     {
-      "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-17T21:44:00+00:00",
-      "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-18T17:11:02+00:00",
+      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
       "sentiment": "bullish",
-      "sentiment_score": 0.8176,
+      "sentiment_score": 0.2023,
+      "tags": [
+        "Interest Rates",
+        "Fed",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-18T17:09:50+00:00",
+      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.1779,
       "tags": [
         "AI"
       ],
@@ -50,14 +52,95 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-17T21:28:00+00:00",
-      "summary": "Shares of Moderna and Merck both jumped Thursday after the companies said they are moving forward with an “encouraging” Phase 2 clinical trial evaluating their experimental vaccine in a type of bladder cancer.",
+      "published_at": "2026-12-18T16:56:00+00:00",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
       "sentiment": "bearish",
-      "sentiment_score": -0.8225,
+      "sentiment_score": -0.5859,
       "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
+      "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-18T16:42:48+00:00",
+      "summary": "<p>Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and November</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work\">Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free</a></p></li></ul><p><br /></p><p><strong>UK fixed-rate mortgage costs have dipped a little today, after the Bank of England surprised the City by not raising interest rates yesterday.</strong></p><p><strong>MoneyFacts</strong> reports:</p><p>The average 2-year fixed residential mortgage rate today is 5.93%. This is down from 5.95% the previous working day.</p><p>The average 5-year fixed residential mortgage rate today is 5.92%. This is down from 5.94% the previous working day.</p><p>“The rise in retail sales in November provides much needed momentum for retailers as the Golden Quarter enters its final stretch.</p><p>A sustained period of heavy discounting around Black Friday appears to have encouraged consumers to loosen their purse strings, especially across discretionary categories, with shoppers taking advantage of promotional offers to make their money go further and tick presents off their Christmas wish lists.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.2778,
+      "tags": [
+        "Interest Rates",
+        "Gold",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-18T16:38:00+00:00",
+      "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.296,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-18T15:51:00+00:00",
+      "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.7269,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-18T14:48:16+00:00",
+      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.5719,
+      "tags": [
+        "Interest Rates",
+        "Fed",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-18T11:00:05+00:00",
+      "summary": "<p>The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US</p><p>Ever since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking for her advice.</p><p>Her <a href=\"https://www.theguardian.com/us-news/2025/jan/19/lina-khan-ftc-legacy-trump\">tenure</a> as chair of the Federal Trade Commission (FTC) during the Biden administration honed Khan’s reputation as a dogged corporate and antitrust regulator. CEOs called her a “bully” (and much worse) as the agency pursued companies like Meta and Epic Games, blocked a huge merger between the grocers Krogers and Albertsons and banned junk fees.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.5267,
+      "tags": [
+        "Election",
+        "Fed",
         "AI"
       ],
       "signal": "watch",
@@ -383,82 +466,6 @@
       "summary": "<p>NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety\">Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’</a></p></li></ul><p>AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade.</p><p>The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school pupils.</p> <a href=\"https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology\">Continue reading...</a>",
       "sentiment": "bearish",
       "sentiment_score": -0.4118,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-      "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-15T00:06:26+00:00",
-      "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "tags": [
-        "Fed"
-      ],
-      "signal": "watch",
-      "category": "energy",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-14T23:30:04+00:00",
-      "summary": "<p>By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say</p><p>Lea Tamberg was 19 when she read The Limits to Growth, a seminal 1972 report by the Club of Rome thinktank that found the Earth could not sustain present rates of economic and population growth past 2100.</p><p>It set her off on an intellectual quest. How could we guarantee a good standard of living for all, without trashing the environment?</p> <a href=\"https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.9667,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-14T18:13:02+00:00",
-      "summary": "<p>Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031</p><p>White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank.</p><p>The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the “overwhelming choice” of the almost 10 million people who took part in a survey, the ECB’s president, Christine Lagarde, said on Monday.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.8934,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-14T17:21:14+00:00",
-      "summary": "<p>White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal</p><p>Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination.</p><p>Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, leveling allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time.</p> <a href=\"https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.9495,
-      "tags": [
-        "Fed",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Investment platform AJ Bell hit by cyber-attack – as it happened",
-      "url": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-14T15:28:57+00:00",
-      "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown\"><strong>AJ Bell investment platform says customers’ data accessed in cyber-attack</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia</a></p></li></ul><p><br /></p><p><strong>Britain’s Co-op, the member-owned group that runs food retail to funerals, has a new chief executive.</strong></p><p>Co-op has appointed Carol Welch as its new CEO. She’s the former UK and Ireland managing director of <strong>Odeon</strong> <strong>Cinemas</strong>, and has also held senior roles at <strong>Costa</strong> <strong>Coffee</strong>, <strong>Associated</strong> <strong>British</strong> <strong>Foods</strong>, <strong>Cadbury</strong> <strong>Schweppes</strong> and <strong>PepsiCo</strong>, as well as CEO of distribution firm <strong>A.F. Blakemore &amp; Son.</strong></p><p>“Carol is an outstanding leader with a proven track record of transforming and growing complex consumer-facing businesses. She combines strong commercial acumen with a deep understanding of the importance of customers, colleagues and communities. Her experience, values and leadership style make her the ideal person to lead the Co-op into its next chapter.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.9442,
       "tags": [
         "AI"
       ],
