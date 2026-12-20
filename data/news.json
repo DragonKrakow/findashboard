@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-19T20:05:47.436476+00:00",
+  "generated_at": "2026-12-20T00:15:43.493512+00:00",
   "articles": [
+    {
+      "id": "000b90ffa5ef",
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+      "published_at": "2026-12-19T20:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+      "tags": []
+    },
     {
       "id": "2ebac7a11da4",
       "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
@@ -110,27 +122,15 @@
       "tags": []
     },
     {
-      "id": "0d333b90fac4",
-      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-      "published_at": "2026-12-19T14:56:56+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It co",
-      "tags": []
-    },
-    {
       "id": "eb533ee49293",
-      "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+      "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
       "source": "International homepage",
       "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-      "published_at": "2026-12-19T14:00:00+00:00",
+      "published_at": "2026-12-19T22:08:57+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+      "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
       "tags": []
     },
     {
@@ -203,30 +203,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
-      "tags": []
-    },
-    {
-      "id": "9c7bdc41c5dc",
-      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-      "published_at": "2026-12-19T14:25:15+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-      "tags": []
-    },
-    {
-      "id": "b30fb17e3f0e",
-      "title": "How cyber hackers stole Australia’s Christmas",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-      "published_at": "2026-12-18T21:00:09+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
       "tags": []
     },
     {
@@ -470,6 +446,90 @@
       "tags": []
     },
     {
+      "id": "854c06e7809a",
+      "title": "Sapporo Breweries Limited (SOOBF) Shareholder/Analyst Call - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979220-sapporo-breweries-limited-soobf-shareholder-analyst-call-slideshow?source=feed_all_articles",
+      "published_at": "2026-12-19T23:16:29+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Sapporo Breweries Limited (SOOBF) Shareholder/Analyst Call - Slideshow",
+      "tags": []
+    },
+    {
+      "id": "cbc2864fdbfd",
+      "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979219-krystal-biotech-inc-krys-discusses-haliteminus-1-results-and-next-steps-for-kb111-in-hailey?source=feed_all_articles",
+      "published_at": "2026-12-19T23:15:58+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
+      "tags": []
+    },
+    {
+      "id": "46d92c4eb7e2",
+      "title": "Disc Medicine, Inc. (IRON) Reviews Pipeline Data and Development Plans for Bitopertin, Selcodabart and DISC-3405 - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979218-disc-medicine-inc-iron-reviews-pipeline-data-and-development-plans-for-bitopertin-selcodabart?source=feed_all_articles",
+      "published_at": "2026-12-19T23:15:35+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Disc Medicine, Inc. (IRON) Reviews Pipeline Data and Development Plans for Bitopertin, Selcodabart and DISC-3405 - Slideshow",
+      "tags": []
+    },
+    {
+      "id": "bc1588e16466",
+      "title": "Metro AG 2026 Q4 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979217-metro-ag-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-19T23:13:31+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Metro AG 2026 Q4 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "a6bbc467aba3",
+      "title": "Filana Therapeutics, Inc. (FLNA) Discusses Simufilam Phase 2 Trial for TSC-Related Epilepsy - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979216-filana-therapeutics-inc-flna-discusses-simufilam-phase-2-trial-for-tsc-related-epilepsy?source=feed_all_articles",
+      "published_at": "2026-12-19T23:11:07+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Filana Therapeutics, Inc. (FLNA) Discusses Simufilam Phase 2 Trial for TSC-Related Epilepsy - Slideshow",
+      "tags": []
+    },
+    {
+      "id": "f6cfa2985e2e",
+      "title": "Arrowhead Pharmaceuticals, Inc. (ARWR) ARO-ALK7 Combination Study Data and ARO-INHBE Obesity Trial Design - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979215-arrowhead-pharmaceuticals-inc-arwr-aro-alk7-combination-study-data-and-aro-inhbe-obesity?source=feed_all_articles",
+      "published_at": "2026-12-19T23:10:35+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Arrowhead Pharmaceuticals, Inc. (ARWR) ARO-ALK7 Combination Study Data and ARO-INHBE Obesity Trial Design - Slideshow",
+      "tags": []
+    },
+    {
+      "id": "b992f618c933",
+      "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979214-eli-lilly-and-company-lly-innovation-day-incretin-pipeline-manufacturing-expansion-and-growth?source=feed_all_articles",
+      "published_at": "2026-12-19T23:10:14+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
+      "tags": []
+    },
+    {
       "id": "90bd430a1813",
       "title": "MP Materials: Priced At The Floor, With Little Paid For The Upside",
       "source": "All Articles on Seeking Alpha",
@@ -503,90 +563,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "The More Gold And Silver Crash, The More I Buy",
-      "tags": []
-    },
-    {
-      "id": "6d78da76d7be",
-      "title": "UPS: Half The Pricing Power Is Fuel",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979212-ups-half-the-pricing-power-is-fuel?source=feed_all_articles",
-      "published_at": "2026-12-19T17:45:27+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "UPS: Half The Pricing Power Is Fuel",
-      "tags": []
-    },
-    {
-      "id": "bae1552a9bb8",
-      "title": "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979211-metas-ai-business-is-taking-shape-im-still-waiting-for-a-better-price?source=feed_all_articles",
-      "published_at": "2026-12-19T17:37:15+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price",
-      "tags": []
-    },
-    {
-      "id": "8e4dc365e52d",
-      "title": "First Internet Bancorp: Profit Acceleration Makes High-Yield Baby Bonds Attractive",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978736-first-internet-bancorp-profit-acceleration-makes-high-yield-baby-bonds-attractive?source=feed_all_articles",
-      "published_at": "2026-12-19T16:35:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "First Internet Bancorp: Profit Acceleration Makes High-Yield Baby Bonds Attractive",
-      "tags": []
-    },
-    {
-      "id": "5efe2a9e7439",
-      "title": "Virtus Seix High Yield Fund Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979210-virtus-seix-high-yield-fund-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-12-19T16:30:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Virtus Seix High Yield Fund Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "ba91b11ce3c2",
-      "title": "Invesco Rochester AMT-Free New York Municipal Fund Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979209-invesco-rochester-amt-free-new-york-municipal-fund-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-12-19T16:20:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Invesco Rochester AMT-Free New York Municipal Fund Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "236fb17b1d59",
-      "title": "BlackRock Mid-Cap Value Fund Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979208-blackrock-mid-cap-value-fund-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-12-19T16:10:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "BlackRock Mid-Cap Value Fund Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "cd7e447feb9e",
-      "title": "Shell: Falling Oil Prices Are Masking A Stronger Business (Rating Upgrade)",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979203-shell-falling-oil-prices-are-masking-a-stronger-business-rating-upgrade?source=feed_all_articles",
-      "published_at": "2026-12-19T16:07:04+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Shell: Falling Oil Prices Are Masking A Stronger Business (Rating Upgrade)",
       "tags": []
     }
   ]
