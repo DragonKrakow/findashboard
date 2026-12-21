@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T05:05:38Z",
+  "generated_at": "2026-12-21T05:04:22Z",
   "totals": {
-    "instruments": 13298,
-    "stocks": 7412,
-    "etfs": 5886
+    "instruments": 13290,
+    "stocks": 7399,
+    "etfs": 5891
   },
   "completeness": {
     "with_isin": 20,
-    "missing_isin": 13278
+    "missing_isin": 13270
   },
   "markets": [
     {
@@ -42,9 +42,9 @@
     },
     {
       "market": "New York",
-      "stocks": 7403,
-      "etfs": 5877,
-      "total": 13280
+      "stocks": 7390,
+      "etfs": 5882,
+      "total": 13272
     },
     {
       "market": "Paris",
@@ -117,23 +117,23 @@
     {
       "exchange": "NASDAQ",
       "market": "New York",
-      "stocks": 4283,
-      "etfs": 1300,
-      "total": 5583
+      "stocks": 4280,
+      "etfs": 1298,
+      "total": 5578
     },
     {
       "exchange": "NYSE",
       "market": "New York",
-      "stocks": 2792,
-      "etfs": 94,
-      "total": 2886
+      "stocks": 2786,
+      "etfs": 90,
+      "total": 2876
     },
     {
       "exchange": "NYSEARCA",
       "market": "New York",
-      "stocks": 17,
-      "etfs": 2777,
-      "total": 2794
+      "stocks": 13,
+      "etfs": 2788,
+      "total": 2801
     },
     {
       "exchange": "NYSEMKT",
