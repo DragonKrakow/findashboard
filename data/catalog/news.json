@@ -1,14 +1,44 @@
 {
-  "generated_at": "2026-12-22T05:33:27Z",
-  "snapshot_date": "2026-12-22",
+  "generated_at": "2026-12-23T05:33:28Z",
+  "snapshot_date": "2026-12-23",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-23T00:16:00+00:00",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "sentiment": "bullish",
+      "sentiment_score": 0.6597,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-22T22:45:00+00:00",
+      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-21T23:30:00+00:00",
+      "published_at": "2026-12-22T21:30:00+00:00",
       "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
       "sentiment": "bullish",
       "sentiment_score": 0.3182,
@@ -20,14 +50,15 @@
       "source_repo": "financenews"
     },
     {
-      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-21T23:25:00+00:00",
-      "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+      "published_at": "2026-12-22T21:00:00+00:00",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
       "sentiment": "bullish",
-      "sentiment_score": 0.7506,
+      "sentiment_score": 0.7269,
       "tags": [
+        "Defense",
         "AI"
       ],
       "signal": "watch",
@@ -35,29 +66,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+      "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+      "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-21T22:07:00+00:00",
-      "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.694,
-      "tags": [
-        "Chips",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-21T21:30:00+00:00",
-      "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+      "published_at": "2026-12-22T21:00:00+00:00",
+      "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
       "sentiment": "neutral",
-      "sentiment_score": -0.128,
+      "sentiment_score": 0.1027,
       "tags": [
         "AI"
       ],
@@ -66,13 +81,77 @@
       "source_repo": "financenews"
     },
     {
-      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-21T20:00:00+00:00",
-      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+      "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-22T18:25:10+00:00",
+      "summary": "<p>The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington</p><p>Has Donald Trump’s <a href=\"https://buenosairesherald.com/world/international-relations/trump-calls-argentinas-milei-his-favorite-president\">favourite president</a> just slashed his way into recession? It seems so. Argentina’s <a href=\"https://www.theguardian.com/world/2025/oct/27/javier-milei-president-far-right-party-wins-argentina-midterm-elections\">far‑right</a> leader, Javier Milei, had promised to make his country the “<a href=\"https://www.argentina.gob.ar/node/430394\">freest and richest</a>” in the world. <a href=\"https://www.youtube.com/shorts/Url6lntk_Xg\">Inflation</a>, he said, would be eliminated by mid-2026. Yet figures out last week show that South America’s second-largest economy <a href=\"https://www.telegraph.co.uk/us/news/2026/12/16/argentina-enters-recession-after-mileis-austerity-push/\">contracted</a> for a second consecutive quarter, with inflation at <a href=\"https://www.argusmedia.com/en/news-and-insights/latest-market-news/2917532-argentina-s-inflation-eases-but-still-tops-30pc\">around 30%</a>. Mr Trump has not forgotten his friend: a $20bn currency swap line was quietly <a href=\"https://apnews.com/article/argentina-milei-bessent-trump-g20-currency-swap-505ec57703a9aa1d2c2bafaa361a46d8\">extended</a> to next year’s Argentinian presidential election. Mr Milei has spent three years demonstrating the supposed economic virtues of shrinking the Argentinian state, only to discover that his political survival may depend on the US one.</p><p>Mr Milei’s free-market <a href=\"https://www.piie.com/blogs/realtime-economics/2024/mileis-shock-therapy-faces-uphill-battle-argentina\">shock therapy</a> has taken a familiar toll. Half of Argentina’s <a href=\"https://www.batimes.com.ar/news/argentina/more-than-50-of-children-in-argentina-are-poor-says-uca-report.phtml\">children</a> live in <a href=\"https://apnews.com/article/argentina-poverty-milei-economy-crisis-f766deb9302aa4ddde1bb9ae26aaf7af\">poverty</a>. Unemployment is at its <a href=\"https://www.batimes.com.ar/news/economy/unemployment-in-argentina-reaches-79-highest-level-since-2021.phtml\">highest level</a> since 2021. Pensioners and public employees have also been hit hard. It’s a similar story in neighbouring <a href=\"https://x.com/BenjaminNorton/status/2134457346361569554\">Chile</a> under its far-right president, <a href=\"https://www.theguardian.com/world/2025/dec/19/chile-jose-antonio-kast-pinochet\">José Antonio Kast</a>. Two of Mr&nbsp;Trump’s closest ideological allies in South America, elected on promises that liberating private enterprise would unleash prosperity, are presiding over <a href=\"https://www.dw.com/es/kast-reforma-su-gabinete-en-medio-de-estancamiento-econ%C3%B3mico-en-chile/a-80265012\">shrinking economies and record unemployment</a>.</p><p><em><strong>Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our<a href=\"https://www.theguardian.com/tone/letters\"> letters</a> section, please <a href=\"mailto:guardian.letters@theguardian.com?body=Please%20include%20your%20name,%20full%20postal%20address%20and%20phone%20number%20with%20your%20letter%20below.%20Letters%20are%20usually%20published%20with%20the%20author%27s%20name%20and%20city/town/village.%20The%20rest%20of%20the%20information%20is%20for%20verification%20only%20and%20to%20contact%20you%20where%20necessary.\">click here</a>.</strong></em></p> <a href=\"https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism\">Continue reading...</a>",
       "sentiment": "bullish",
-      "sentiment_score": 0.5106,
+      "sentiment_score": 0.3134,
+      "tags": [
+        "Election",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Oil price jumps over 3% after latest Middle East tanker attacks – as it happened",
+      "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-22T15:00:20+00:00",
+      "summary": "<p>Real household disposable income per head growth was flat in July-September 2026, new data shows</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons?googsrc=ai-uk\">UK borrowed less than expected last month as debt interest rates fall</a></p></li></ul><p><a href=\"https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live?page=with%3Ablock-6b2a1a7f8f08f9c1db722630#block-6b2a1a7f8f08f9c1db722630\">Today’s downward revision to UK growth in the last quarter to 0.6%</a> takes a little of the shine off the economic good news story.</p><p>So says <strong>Danni Hewson, </strong>head of financial analysis at <strong>AJ</strong> <strong>Bell</strong>, who explains:</p><p>“While the headline figure suggests the economy was still moving in the right direction between July and September, the picture for households is considerably less rosy.</p><p>“Real disposable income per head flatlined in the third quarter, suggesting that despite economic growth, many families weren’t feeling any better off as cost-of-living pressures continued to bite.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.7163,
+      "tags": [
+        "Interest Rates",
+        "Oil",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-22T15:00:06+00:00",
+      "summary": "<p>Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people</p><p>Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands.</p><p>The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president Javier Milei to back down on recent threats.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.4215,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "UK borrows less than expected in November as debt interest rates fall",
+      "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-22T11:53:39+00:00",
+      "summary": "<p>ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists</p><p>The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme.</p><p>The Office for National Statistics (ONS) said this was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts.</p> <a href=\"https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.7003,
+      "tags": [
+        "Interest Rates",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-22T01:08:17+00:00",
+      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.7845,
       "tags": [
         "AI"
       ],
@@ -348,21 +427,6 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-17T05:07:40+00:00",
-      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.7845,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
       "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
       "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
       "source": "The Guardian Economics",
@@ -402,70 +466,6 @@
       "sentiment_score": -0.4588,
       "tags": [
         "Interest Rates",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
-      "url": "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-16T14:00:42+00:00",
-      "summary": "<p>The past 12 months were prosperous and highly profitable – if you’re a fossil fuel company</p><p>As we leave 2026 behind us, let us look back at the economic stories of the year.</p><p>Aside from causing human destruction and tragedy, the Israel and US attack on Iran sent oil prices soaring 60% in less than a month:</p> <a href=\"https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.9393,
-      "tags": [
-        "Oil",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
-      "url": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-16T10:06:32+00:00",
-      "summary": "<p>Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending</p><p>Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion.</p><p>As the prime minister prepares to set out his 10-year plan on Thursday, <a href=\"https://www.theguardian.com/business/2022/may/21/natwests-sir-howard-davies-im-quite-pessimistic-brexit-was-a-significant-mistake\">Sir Howard Davies</a> urged him to back the construction of a third runway at the UK’s biggest airport.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee\">Continue reading...</a>",
-      "sentiment": "neutral",
-      "sentiment_score": -0.0258,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-16T08:27:48+00:00",
-      "summary": "<p>Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates</p><p>Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year.</p><p>The annual rate of prices growth as measured by the consumer prices index (CPI) was in line with <a href=\"https://www.theguardian.com/business/2026/nov/18/uk-inflation-rises-energy-prices-iran-war-oil\">October’s reading</a>, and was below the expectations of City economists, who had forecast a rise to 3.7%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.8904,
-      "tags": [
-        "Interest Rates",
-        "Oil",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-16T03:48:29+00:00",
-      "summary": "<p>While dozens of Australian companies have suffered cyber-attacks, developing threats to encryption technology could pose an even bigger risk</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The unprecedented scale of cyber breaches in the last fortnight has left the data of millions of people exposed, with Woolworths’ online services still down a week after its second reported hack this month.</p><p>As disruptive as the incidents have been, industry and experts are warning the current outages may pale in comparison with the security turmoil posed by developing threats to encryption technology, which could unlock previously inaccessible data, such as credit card details.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.9654,
-      "tags": [
-        "Oil",
         "AI"
       ],
       "signal": "watch",
