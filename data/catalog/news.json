@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T05:33:28Z",
-  "snapshot_date": "2026-12-23",
+  "generated_at": "2026-12-24T05:33:28Z",
+  "snapshot_date": "2026-12-24",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+      "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-23T00:16:00+00:00",
-      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "published_at": "2026-12-23T22:13:00+00:00",
+      "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
       "sentiment": "bullish",
       "sentiment_score": 0.6597,
       "tags": [
@@ -20,28 +20,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-22T22:45:00+00:00",
-      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-22T21:30:00+00:00",
-      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "published_at": "2026-12-23T21:44:00+00:00",
+      "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
       "sentiment": "bullish",
-      "sentiment_score": 0.3182,
+      "sentiment_score": 0.4005,
       "tags": [
         "AI"
       ],
@@ -53,7 +38,7 @@
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-22T21:00:00+00:00",
+      "published_at": "2026-12-23T21:30:00+00:00",
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
       "sentiment": "bullish",
       "sentiment_score": 0.7269,
@@ -66,13 +51,88 @@
       "source_repo": "financenews"
     },
     {
-      "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-      "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-22T21:00:00+00:00",
-      "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
+      "published_at": "2026-12-23T21:22:00+00:00",
+      "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.2406,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+      "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-23T20:54:00+00:00",
+      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.5267,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+      "url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-23T20:21:00+00:00",
+      "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
       "sentiment": "neutral",
-      "sentiment_score": 0.1027,
+      "sentiment_score": 0.0,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "FTSE 100 jumps 1% in Santa rally, as Imperial Brands receives ‘best and final’ takeover offer – as it happened",
+      "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-23T16:48:28+00:00",
+      "summary": "<p>Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London</p><p><strong>Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%.</strong></p><p>The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.296,
+      "tags": [
+        "Oil"
+      ],
+      "signal": "watch",
+      "category": "energy",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-23T15:55:45+00:00",
+      "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.6369,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+      "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-23T11:00:31+00:00",
+      "summary": "<p>The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit</p><p>In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an <a href=\"https://www.nytimes.com/2016/09/21/business/immigration-reform-disparate-ideas-disparate-futures.html\">interesting prediction</a>: were Trump to win, by 2024 the population of the United States would probably have shrunk by about 1 million people, to 323 million.</p><p>Trump missed the target, failing to deliver on his promise to cut the immigrant population. He is now, however, set to prove Chamie right.</p> <a href=\"https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.8765,
       "tags": [
         "AI"
       ],
@@ -396,21 +456,6 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-17T13:51:23+00:00",
-      "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.6369,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
       "title": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
       "url": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
       "source": "The Guardian Economics",
@@ -420,52 +465,6 @@
       "sentiment_score": -0.9144,
       "tags": [
         "Election",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-      "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-17T04:29:22+00:00",
-      "summary": "<p>Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The unemployment rate has dropped to 4.8% in November from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year.</p><p>The number of employed Australians climbed by 17,900 people in the month, after two consecutive declines and amid a series of high-profile layoffs by major Australian companies.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.6662,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "source": "CNBC Finance",
-      "published_at": "2026-12-16T22:44:02+00:00",
-      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.624,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
-      "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-16T17:28:12+00:00",
-      "summary": "<p>NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ </p><p>US homebuilder sentiment reached a 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home ‌Builders/Wells Fargo Housing Market Index released on Wednesday showed builder confidence falling one point to 24 this month, the lowest level since December 2011.</p><p>Analysts had forecast the index would remain unchanged ​at 25. The scale runs from 0 to 100, with 50 as the neutral threshold that signals negative conditions. A year ago, in December 2025, the index stood at 39.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.4588,
-      "tags": [
-        "Interest Rates",
         "AI"
       ],
       "signal": "watch",
