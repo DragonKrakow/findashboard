@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-24T20:06:02.785215+00:00",
+  "generated_at": "2026-12-25T00:15:14.655013+00:00",
   "articles": [
+    {
+      "id": "7c151a688f84",
+      "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+      "published_at": "2026-12-24T23:31:33+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+      "tags": []
+    },
+    {
+      "id": "f42689ce5d7d",
+      "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+      "published_at": "2026-12-24T22:48:39+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generatio",
+      "tags": []
+    },
+    {
+      "id": "3767843a4797",
+      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+      "published_at": "2026-12-24T10:31:09+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier asse",
+      "tags": []
+    },
     {
       "id": "c4455271e3d4",
       "title": "Bloomberg News Now",
@@ -86,42 +122,6 @@
       "tags": []
     },
     {
-      "id": "3767843a4797",
-      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-      "published_at": "2026-12-24T10:31:09+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier asse",
-      "tags": []
-    },
-    {
-      "id": "0360dc9ccca3",
-      "title": "‘Dunesday’ Boosts Holiday Box Office",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
-      "published_at": "2026-12-24T17:54:07+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossi",
-      "tags": []
-    },
-    {
-      "id": "82533f69a065",
-      "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-      "published_at": "2026-12-24T13:04:22+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
-      "tags": []
-    },
-    {
       "id": "088753ca3261",
       "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
       "source": "International homepage",
@@ -134,15 +134,15 @@
       "tags": []
     },
     {
-      "id": "92efcde429d0",
-      "title": "The SpaceX moonshot | FT Film",
+      "id": "62bd950a4194",
+      "title": "Inside Moderna’s cancer vaccine factory",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
-      "published_at": "2026-12-24T05:01:35+00:00",
+      "url": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
+      "published_at": "2026-12-24T05:00:09+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+      "summary": "The US drugmaker’s oncology ambitions are sky-high. Can it pull them off?",
       "tags": []
     },
     {
@@ -170,15 +170,27 @@
       "tags": []
     },
     {
-      "id": "9a65571e753a",
-      "title": "Trump family crypto ventures hard hit in digital assets slump",
+      "id": "abec0beacfcc",
+      "title": "Trump set to impose export controls on AI chips to China",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
-      "published_at": "2026-12-24T05:00:18+00:00",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "published_at": "2026-12-24T22:09:34+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "tags": []
+    },
+    {
+      "id": "e40526da1630",
+      "title": "Is this the end for Nvidia in China?",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+      "published_at": "2026-12-24T01:04:15+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
       "tags": []
     },
     {
@@ -194,51 +206,27 @@
       "tags": []
     },
     {
-      "id": "0dac52ff6579",
-      "title": "Russia and Ukraine largely observe holiday ceasefire",
+      "id": "9a65571e753a",
+      "title": "Trump family crypto ventures hard hit in digital assets slump",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-      "published_at": "2026-12-24T14:02:45+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
-      "tags": []
-    },
-    {
-      "id": "c12d86033cd5",
-      "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
-      "published_at": "2026-12-23T23:40:38+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
-      "tags": []
-    },
-    {
-      "id": "bc24b1c766c4",
-      "title": "Embattled asset managers notch up record dealmaking streak",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
-      "published_at": "2026-12-24T13:00:08+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
-      "tags": []
-    },
-    {
-      "id": "bb94c8fe95c6",
-      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
       "published_at": "2026-12-24T05:00:18+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+      "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+      "tags": []
+    },
+    {
+      "id": "ee87b7312dfe",
+      "title": "Former BP boss lined up as chair of trading house Mercuria",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+      "published_at": "2026-12-24T16:27:17+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
       "tags": []
     },
     {
@@ -363,14 +351,14 @@
     },
     {
       "id": "7dc8da9a3545",
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "published_at": "2026-12-24T13:17:43+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "summary": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "tags": []
     },
     {
@@ -482,6 +470,114 @@
       "tags": []
     },
     {
+      "id": "c7b3ae61da96",
+      "title": "MHP SE 2026 Q3 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980265-mhp-se-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-24T23:03:34+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "MHP SE 2026 Q3 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "fb2606bc751b",
+      "title": "GENDA Inc. 2027 Q3 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980264-genda-inc-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-24T23:03:01+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "GENDA Inc. 2027 Q3 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "e729bf1da302",
+      "title": "ASKUL Corporation 2027 Q2 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980263-askul-corporation-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-24T23:01:22+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "ASKUL Corporation 2027 Q2 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "7cb6688e2525",
+      "title": "Worthington Enterprises, Inc. 2027 Q2 - Results - Earnings Call Presentation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980262-worthington-enterprises-inc-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "published_at": "2026-12-24T23:00:54+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Worthington Enterprises, Inc. 2027 Q2 - Results - Earnings Call Presentation",
+      "tags": []
+    },
+    {
+      "id": "1bdda9deb0cc",
+      "title": "SoundHound Bought Growth, But Shareholders Got The Bill",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980257-soundhound-bought-growth-but-shareholders-got-the-bill?source=feed_all_articles",
+      "published_at": "2026-12-24T21:58:28+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "SoundHound Bought Growth, But Shareholders Got The Bill",
+      "tags": []
+    },
+    {
+      "id": "58f7fad26174",
+      "title": "BlackBerry: Reality Check",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980256-blackberry-reality-check?source=feed_all_articles",
+      "published_at": "2026-12-24T21:27:19+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "BlackBerry: Reality Check",
+      "tags": []
+    },
+    {
+      "id": "44d85a273fa5",
+      "title": "3 Top Stocks For Low Volatility Outside The AI Trade",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980255-3-top-stocks-for-low-volatility-outside-the-ai-trade?source=feed_all_articles",
+      "published_at": "2026-12-24T21:01:40+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "3 Top Stocks For Low Volatility Outside The AI Trade",
+      "tags": []
+    },
+    {
+      "id": "02c883dd2cf8",
+      "title": "CrowdStrike Stock: Priced For Perfection And Positioned For It",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980254-crowdstrike-stock-priced-for-perfection-and-positioned-for-it?source=feed_all_articles",
+      "published_at": "2026-12-24T20:47:42+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "CrowdStrike Stock: Priced For Perfection And Positioned For It",
+      "tags": []
+    },
+    {
+      "id": "7602d846ea82",
+      "title": "Arbutus Biopharma: The $67 Million Dividend That Changed The Buyback Math",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980253-arbutus-biopharma-the-67-million-dividend-that-changed-the-buyback-math?source=feed_all_articles",
+      "published_at": "2026-12-24T20:12:01+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Arbutus Biopharma: The $67 Million Dividend That Changed The Buyback Math",
+      "tags": []
+    },
+    {
       "id": "d2574dd3ed8d",
       "title": "Global Leading Indicators, November 2026 - Downturn Underway",
       "source": "All Articles on Seeking Alpha",
@@ -491,114 +587,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Global Leading Indicators, November 2026 - Downturn Underway",
-      "tags": []
-    },
-    {
-      "id": "954cae2fc861",
-      "title": "For 2027, RSPU Is The Hedge I Want To Have In The Satellite Of My Model Portfolio",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980249-for-2027-rspu-is-hedge-i-want-to-have-in-satellite-of-my-model-portfolio?source=feed_all_articles",
-      "published_at": "2026-12-24T19:40:24+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "For 2027, RSPU Is The Hedge I Want To Have In The Satellite Of My Model Portfolio",
-      "tags": []
-    },
-    {
-      "id": "203a54843df6",
-      "title": "XPLR Infrastructure Just Doubled, But Unitholders Aren't The Biggest Winners (Rating Downgrade)",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980245-xplr-infrastructure-just-doubled-but-unitholders-arent-the-biggest-winners?source=feed_all_articles",
-      "published_at": "2026-12-24T18:59:54+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "XPLR Infrastructure Just Doubled, But Unitholders Aren't The Biggest Winners (Rating Downgrade)",
-      "tags": []
-    },
-    {
-      "id": "13b7d43abb81",
-      "title": "New Home Sales Are Flashing A Recession Warning: What It Means For The S&P 500",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980244-new-home-sales-are-flashing-recession-warning-what-it-means-for-sp500?source=feed_all_articles",
-      "published_at": "2026-12-24T18:54:09+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "New Home Sales Are Flashing A Recession Warning: What It Means For The S&P 500",
-      "tags": []
-    },
-    {
-      "id": "8fb7351559da",
-      "title": "Industrial's AI Drag",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980247-industrials-ai-drag?source=feed_all_articles",
-      "published_at": "2026-12-24T18:45:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Industrial's AI Drag",
-      "tags": []
-    },
-    {
-      "id": "b1af70c84757",
-      "title": "BST: Get Paid A 6.8% Yield By Betting On An AI Recovery In 2027",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980242-bst-get-paid-a-6-8-percent-yield-by-betting-on-an-ai-recovery-in-2027?source=feed_all_articles",
-      "published_at": "2026-12-24T18:42:29+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "BST: Get Paid A 6.8% Yield By Betting On An AI Recovery In 2027",
-      "tags": []
-    },
-    {
-      "id": "9caeb2e451f2",
-      "title": "Ford Otomotiv Sanayi A.S. 2026 Q3 - Results - Earnings Call Presentation",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980250-ford-otomotiv-sanayi-a-s-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
-      "published_at": "2026-12-24T18:40:31+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Ford Otomotiv Sanayi A.S. 2026 Q3 - Results - Earnings Call Presentation",
-      "tags": []
-    },
-    {
-      "id": "29bce5dce5f3",
-      "title": "Ponce Financial Group's Run Is Over (Rating Downgrade)",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980240-ponce-financial-group-run-is-over-downgrade?source=feed_all_articles",
-      "published_at": "2026-12-24T18:26:20+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Ponce Financial Group's Run Is Over (Rating Downgrade)",
-      "tags": []
-    },
-    {
-      "id": "713c5a73240e",
-      "title": "5 Eerie Similarities Between 2007 And 2026",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980239-five-eerie-similarities-between-2007-and-2026?source=feed_all_articles",
-      "published_at": "2026-12-24T18:20:53+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "5 Eerie Similarities Between 2007 And 2026",
-      "tags": []
-    },
-    {
-      "id": "2ac79d77fa60",
-      "title": "GUG: Discount Widens To A More Tempting Level",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980237-gug-discount-widens-to-a-more-tempting-level?source=feed_all_articles",
-      "published_at": "2026-12-24T18:16:24+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "GUG: Discount Widens To A More Tempting Level",
       "tags": []
     }
   ]
