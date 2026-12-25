@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T05:33:28Z",
-  "snapshot_date": "2026-12-24",
+  "generated_at": "2026-12-25T05:33:35Z",
+  "snapshot_date": "2026-12-25",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-      "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-23T22:13:00+00:00",
-      "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+      "published_at": "2026-12-24T21:03:00+00:00",
+      "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
       "sentiment": "bullish",
-      "sentiment_score": 0.6597,
+      "sentiment_score": 0.4588,
       "tags": [
         "AI"
       ],
@@ -20,59 +20,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-23T21:44:00+00:00",
-      "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
-      "sentiment": "bullish",
-      "sentiment_score": 0.4005,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-23T21:30:00+00:00",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.7269,
-      "tags": [
-        "Defense",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
       "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-23T21:22:00+00:00",
-      "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.2406,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-      "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-23T20:54:00+00:00",
-      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+      "published_at": "2026-12-24T21:00:00+00:00",
+      "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
       "sentiment": "bullish",
-      "sentiment_score": 0.5267,
+      "sentiment_score": 0.3527,
       "tags": [
         "AI"
       ],
@@ -81,13 +35,73 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
-      "url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-23T20:21:00+00:00",
-      "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "published_at": "2026-12-24T19:08:00+00:00",
+      "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.4588,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "published_at": "2026-12-24T18:24:00+00:00",
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.8571,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-24T16:34:28+00:00",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "sentiment": "bearish",
+      "sentiment_score": -0.25,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-24T15:44:59+00:00",
+      "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets\"><strong>What is a Santa rally and why does it happen?</strong></a></p></li><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce\"><strong>US and China agree to extend trade truce for another six months</strong></a></p></li></ul><p><br /></p><p>Today’s Santa rally means the <strong>FTSE</strong> <strong>100</strong> is heading towards a sixth consecutive year of gains – something it has only managed once before, between 1984 and 1989.</p><p>So reports <strong>Susannah Streeter, </strong>chief investment strategist at <strong>Wealth Club:</strong></p><p>The Santa rally has gathered pace on Christmas Eve, with the Footsie edging higher and adding fresh sparkle to a remarkable year for the blue-chip index.</p><p>Investors have been unwrapping a little more good news, with the extension of the US-China trade truce lifting spirits. There are hopes it will help underpin global growth next year. There’s also been a lull in the tech sell-off. Although the FTSE is relatively tech-lite in nature, it’s not immune to sentiment towards AI. So much money is tied up in AI hopes that sharp corrections in technology shares can knock wealth perceptions in the US, the world’s largest economy. Investors will be hoping that the recent volatility begins to subside.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.9854,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-24T06:00:54+00:00",
+      "summary": "<p>Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt</p><p>The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.</p><p>Lars Aagaard, the former climate minister who helped devise a <a href=\"https://www.theguardian.com/environment/2025/jan/31/more-carrot-less-stick-how-meat-loving-danes-were-sold-a-plant-led-world-first\">world-first levy on livestock emissions</a>, said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.</p> <a href=\"https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.3828,
       "tags": [
         "AI"
       ],
@@ -449,22 +463,6 @@
       "sentiment": "bullish",
       "sentiment_score": 0.875,
       "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
-      "url": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-17T06:42:20+00:00",
-      "summary": "<p>In today’s newsletter: Long-term plans have often been derided as political vanity projects, but with public services under pressure and voters weary of short-termism, Burnham hopes to prove his blueprint is different</p><p>Good morning. In a few hours, prime minister Andy Burnham will publish his much anticipated 10-year plan laying out his future vision for the country.</p><p>Yesterday evening, Burnham said the plan would radically redraw the UK’s energy system and essential services, warning it would also set out “tough decisions”. The breadcrumbs trailed over the past week include a youth centre, library and quality green space for every postcode, new powers for councils to raise rates on empty shops, and embedding AI across every public service.</p><p><em><strong>US news </strong></em>| Donald Trump <a href=\"https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto\">vetoed a bill </a>that would have accelerated the release of additional files held by his administration related to the late convicted sex offender Jeffrey Epstein.</p><p><em><strong>UK </strong></em>| The BBC <a href=\"https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee\">has been scrambling to work out </a>whether it will be better off under the government’s plan to force every household to fund the broadcaster, as ministers unveiled the first cut to its licence fee in history.</p><p><em><strong>Spain </strong></em>| A damning, high-level <a href=\"https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot\">corruption case has resurfaced</a> to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election.</p><p><em><strong>Tech </strong></em>| The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been <a href=\"https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident\">accessed by hackers</a> after a “cybersecurity incident”.</p><p><em><strong>Israel </strong></em>| The Israeli military has<a href=\"https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria\"> killed four Nepalese peacekeepers</a> and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother\">Continue reading...</a>",
-      "sentiment": "bearish",
-      "sentiment_score": -0.9144,
-      "tags": [
-        "Election",
         "AI"
       ],
       "signal": "watch",
