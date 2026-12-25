@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-25T00:15:14.655013+00:00",
+  "generated_at": "2026-12-25T04:07:39.281029+00:00",
   "articles": [
+    {
+      "id": "da01839c47ea",
+      "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+      "published_at": "2026-12-25T00:22:02+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.",
+      "tags": []
+    },
     {
       "id": "7c151a688f84",
       "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
@@ -110,18 +122,6 @@
       "tags": []
     },
     {
-      "id": "4390eb51c82e",
-      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-      "published_at": "2026-12-24T18:14:50+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations.",
-      "tags": []
-    },
-    {
       "id": "088753ca3261",
       "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
       "source": "International homepage",
@@ -158,18 +158,6 @@
       "tags": []
     },
     {
-      "id": "a285941d48e8",
-      "title": "Tokyo’s dying nightlife",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
-      "published_at": "2026-12-24T01:00:07+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
-      "tags": []
-    },
-    {
       "id": "abec0beacfcc",
       "title": "Trump set to impose export controls on AI chips to China",
       "source": "International homepage",
@@ -179,18 +167,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-      "tags": []
-    },
-    {
-      "id": "e40526da1630",
-      "title": "Is this the end for Nvidia in China?",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-      "published_at": "2026-12-24T01:04:15+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
       "tags": []
     },
     {
@@ -227,6 +203,18 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+      "tags": []
+    },
+    {
+      "id": "c6bf0785fa2a",
+      "title": "6 of the biggest crypto security questions this year",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-25T01:49:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"6 of the biggest crypto security questions this year\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-",
       "tags": []
     },
     {
@@ -335,18 +323,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Singapore police, Tether recover $3.8M in stolen crypto in 6 hours\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/",
-      "tags": []
-    },
-    {
-      "id": "739ce612cce6",
-      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-24T01:28:26+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Evernode to shut down and relaunch after hack, warns against buying EVR\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedi",
       "tags": []
     },
     {
@@ -470,6 +446,90 @@
       "tags": []
     },
     {
+      "id": "7d0a4e0d31e7",
+      "title": "Gamco Natural Resources, Gold & Income Trust Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980275-gamco-natural-resources-gold-and-income-trust-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-25T04:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Gamco Natural Resources, Gold & Income Trust Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "8d121c4756c8",
+      "title": "Invesco Global Real Estate Income Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980274-invesco-global-real-estate-income-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-25T03:45:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Invesco Global Real Estate Income Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "df8f0bd30946",
+      "title": "BlackRock Basic Value V.I. Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980272-blackrock-basic-value-vi-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-25T03:35:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "BlackRock Basic Value V.I. Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "42ed9c6f21e4",
+      "title": "Fidelity Small Cap Growth Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980270-fidelity-small-cap-growth-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-25T02:55:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Fidelity Small Cap Growth Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "6e0bedb3a6d0",
+      "title": "The Impending Fed Pivot",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980269-the-impending-fed-pivot?source=feed_all_articles",
+      "published_at": "2026-12-25T02:45:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "The Impending Fed Pivot",
+      "tags": []
+    },
+    {
+      "id": "a084bdf9b4f1",
+      "title": "25 Cheapest REITs: Landmines And Opportunities",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980268-25-cheapest-reits-landmines-and-opportunities?source=feed_all_articles",
+      "published_at": "2026-12-25T02:44:09+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "25 Cheapest REITs: Landmines And Opportunities",
+      "tags": []
+    },
+    {
+      "id": "4df144325db0",
+      "title": "Tracking Robert Vinall's RV Capital 13F Portfolio - Q3 2026 Update",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980267-tracking-robert-vinalls-rv-capital-13f-portfolio-q3-2026-update?source=feed_all_articles",
+      "published_at": "2026-12-25T02:31:56+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Tracking Robert Vinall's RV Capital 13F Portfolio - Q3 2026 Update",
+      "tags": []
+    },
+    {
       "id": "c7b3ae61da96",
       "title": "MHP SE 2026 Q3 - Results - Earnings Call Presentation",
       "source": "All Articles on Seeking Alpha",
@@ -503,90 +563,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "ASKUL Corporation 2027 Q2 - Results - Earnings Call Presentation",
-      "tags": []
-    },
-    {
-      "id": "7cb6688e2525",
-      "title": "Worthington Enterprises, Inc. 2027 Q2 - Results - Earnings Call Presentation",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980262-worthington-enterprises-inc-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
-      "published_at": "2026-12-24T23:00:54+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Worthington Enterprises, Inc. 2027 Q2 - Results - Earnings Call Presentation",
-      "tags": []
-    },
-    {
-      "id": "1bdda9deb0cc",
-      "title": "SoundHound Bought Growth, But Shareholders Got The Bill",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980257-soundhound-bought-growth-but-shareholders-got-the-bill?source=feed_all_articles",
-      "published_at": "2026-12-24T21:58:28+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "SoundHound Bought Growth, But Shareholders Got The Bill",
-      "tags": []
-    },
-    {
-      "id": "58f7fad26174",
-      "title": "BlackBerry: Reality Check",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980256-blackberry-reality-check?source=feed_all_articles",
-      "published_at": "2026-12-24T21:27:19+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "BlackBerry: Reality Check",
-      "tags": []
-    },
-    {
-      "id": "44d85a273fa5",
-      "title": "3 Top Stocks For Low Volatility Outside The AI Trade",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980255-3-top-stocks-for-low-volatility-outside-the-ai-trade?source=feed_all_articles",
-      "published_at": "2026-12-24T21:01:40+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "3 Top Stocks For Low Volatility Outside The AI Trade",
-      "tags": []
-    },
-    {
-      "id": "02c883dd2cf8",
-      "title": "CrowdStrike Stock: Priced For Perfection And Positioned For It",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980254-crowdstrike-stock-priced-for-perfection-and-positioned-for-it?source=feed_all_articles",
-      "published_at": "2026-12-24T20:47:42+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "CrowdStrike Stock: Priced For Perfection And Positioned For It",
-      "tags": []
-    },
-    {
-      "id": "7602d846ea82",
-      "title": "Arbutus Biopharma: The $67 Million Dividend That Changed The Buyback Math",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980253-arbutus-biopharma-the-67-million-dividend-that-changed-the-buyback-math?source=feed_all_articles",
-      "published_at": "2026-12-24T20:12:01+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Arbutus Biopharma: The $67 Million Dividend That Changed The Buyback Math",
-      "tags": []
-    },
-    {
-      "id": "d2574dd3ed8d",
-      "title": "Global Leading Indicators, November 2026 - Downturn Underway",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980252-global-leading-indicators-november-2026-downturn-underway?source=feed_all_articles",
-      "published_at": "2026-12-24T20:02:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Global Leading Indicators, November 2026 - Downturn Underway",
       "tags": []
     }
   ]
