@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:15:09.533971+00:00",
+  "generated_at": "2026-12-26T04:06:39.834893+00:00",
   "portfolio_summary": {
     "total_assets": 10,
     "buy_count": 3,
@@ -117,8 +117,8 @@
       "name": "Bitcoin",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 49699.4609,
-      "change_pct": 1.0408,
+      "price": 48881.8711,
+      "change_pct": -0.6213,
       "signal": "watch",
       "note": "Above $90k resistance; ETF inflows strong",
       "sparkline": [
@@ -135,7 +135,7 @@
         47983.5195,
         46998.7852,
         49187.4961,
-        49699.4609
+        48881.8711
       ]
     },
     {
@@ -143,8 +143,8 @@
       "name": "Ethereum",
       "sector": "Crypto",
       "type": "crypto",
-      "price": 1581.46,
-      "change_pct": 1.3759,
+      "price": 1558.36,
+      "change_pct": -0.1049,
       "signal": "hold",
       "note": "ETF decision in Q3; staking yield at 4.2%",
       "sparkline": [
@@ -161,7 +161,7 @@
         1545.0103,
         1524.1122,
         1559.9957,
-        1581.46
+        1558.36
       ]
     },
     {
