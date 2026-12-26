@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-26T16:05:50.967680+00:00",
+  "generated_at": "2026-12-26T20:05:18.771944+00:00",
   "articles": [
+    {
+      "id": "55f8f8304de2",
+      "title": "Christmas Saturday Special",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+      "published_at": "2026-12-26T17:51:31+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by",
+      "tags": []
+    },
+    {
+      "id": "a3caa91dacbc",
+      "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+      "published_at": "2026-12-26T15:56:42+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data.",
+      "tags": []
+    },
     {
       "id": "f794fc6d2e3b",
       "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
@@ -146,18 +170,6 @@
       "tags": []
     },
     {
-      "id": "c08a0ac25d72",
-      "title": "Finland says downed object was probably a Russian cruise missile",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-      "published_at": "2026-12-25T23:29:11+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-      "tags": []
-    },
-    {
       "id": "27c03bf88a1c",
       "title": "Amazon falls further behind Starlink in satellite internet race",
       "source": "International homepage",
@@ -203,6 +215,18 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+      "tags": []
+    },
+    {
+      "id": "aa7f2c28dad2",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-26T18:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US crypto regulation: The year in review and what’s at stake in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.i",
       "tags": []
     },
     {
@@ -314,15 +338,15 @@
       "tags": []
     },
     {
-      "id": "f653f91d669b",
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-24T18:00:00+00:00",
+      "id": "ac5019ef0176",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "published_at": "2026-12-26T17:30:00+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan\" class=\"type:primaryImage\" src=\"https://s3-images",
+      "summary": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
       "tags": []
     },
     {
@@ -434,15 +458,75 @@
       "tags": []
     },
     {
-      "id": "e7f11fdcd2ca",
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "published_at": "2026-12-25T06:45:19+00:00",
+      "id": "9c75e22478c1",
+      "title": "Fidelity Emerging Markets Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980404-fidelity-emerging-markets-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-26T17:20:00+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "summary": "Fidelity Emerging Markets Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "8be5b2a91041",
+      "title": "Franklin High Income Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980403-franklin-high-income-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-26T17:15:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Franklin High Income Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "c4fa0a601edc",
+      "title": "Janus Henderson Global Multi-Asset Capital Preservation Managed Account Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980402-janus-henderson-global-multi-asset-capital-preservation-managed-account-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-26T17:05:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Janus Henderson Global Multi-Asset Capital Preservation Managed Account Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "24f6ed62121a",
+      "title": "Columbia Small Cap Growth Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980401-columbia-small-cap-growth-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-26T17:00:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Columbia Small Cap Growth Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "601dda2f7bde",
+      "title": "Banc of California: Expect The High-Yield Preferred Shares To Be Called In 2027",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979963-banc-of-california-expect-the-high-yield-preferred-shares-to-be-called-in-2027?source=feed_all_articles",
+      "published_at": "2026-12-26T16:35:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Banc of California: Expect The High-Yield Preferred Shares To Be Called In 2027",
+      "tags": []
+    },
+    {
+      "id": "8ba6d23adad1",
+      "title": "FDHY: Factor Screening Beats HYG And Peers",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980398-fdhy-factor-screening-beats-hyg-and-peers?source=feed_all_articles",
+      "published_at": "2026-12-26T16:17:22+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "FDHY: Factor Screening Beats HYG And Peers",
       "tags": []
     },
     {
@@ -491,78 +575,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Northern Small Cap Index Fund Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "a3ed7bb98857",
-      "title": "Lumentum: With Or Without Marvell, This Is Not The End",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980396-lumentum-with-or-without-marvell-this-is-not-end?source=feed_all_articles",
-      "published_at": "2026-12-26T14:31:40+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Lumentum: With Or Without Marvell, This Is Not The End",
-      "tags": []
-    },
-    {
-      "id": "148cf58a08dd",
-      "title": "Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980395-sangdong-goes-24-7-almonty-strong-buy-reaffirmed-after-40-percent-drop?source=feed_all_articles",
-      "published_at": "2026-12-26T14:26:42+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop",
-      "tags": []
-    },
-    {
-      "id": "b3eea3e74a84",
-      "title": "Calix: Software Is Delivering; Now Earnings Need To Catch Up",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980394-calix-software-is-delivering-now-earnings-need-to-catch-up?source=feed_all_articles",
-      "published_at": "2026-12-26T14:25:49+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Calix: Software Is Delivering; Now Earnings Need To Catch Up",
-      "tags": []
-    },
-    {
-      "id": "d19f1e031096",
-      "title": "SpaceX: Scarcity Premium Is Fading; CapEx Risks Heighten Amid Tight Funding",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980366-spacex-scarcity-premium-is-fading-capex-risks-heighten-amid-tight-funding?source=feed_all_articles",
-      "published_at": "2026-12-26T14:20:02+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "SpaceX: Scarcity Premium Is Fading; CapEx Risks Heighten Amid Tight Funding",
-      "tags": []
-    },
-    {
-      "id": "8066bcb42494",
-      "title": "VIG: Superior To SCHD In Terms Of Dividend Growth",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980393-vig-superior-to-schd-in-terms-of-dividend-growth?source=feed_all_articles",
-      "published_at": "2026-12-26T14:17:49+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "VIG: Superior To SCHD In Terms Of Dividend Growth",
-      "tags": []
-    },
-    {
-      "id": "1b1b80234b35",
-      "title": "One Detail Made Me Rethink Every BDC I Own",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980397-one-detail-made-me-rethink-every-bdc-i-own?source=feed_all_articles",
-      "published_at": "2026-12-26T14:15:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "One Detail Made Me Rethink Every BDC I Own",
       "tags": []
     }
   ]
