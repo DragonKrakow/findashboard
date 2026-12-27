@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-26T20:05:18.771944+00:00",
+  "generated_at": "2026-12-27T00:16:33.401984+00:00",
   "articles": [
+    {
+      "id": "3409043a7fb8",
+      "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+      "published_at": "2026-12-26T23:56:56+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
+      "tags": []
+    },
     {
       "id": "55f8f8304de2",
       "title": "Christmas Saturday Special",
@@ -83,30 +95,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
-      "tags": []
-    },
-    {
-      "id": "6e07a3e0c70c",
-      "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-      "published_at": "2026-12-25T22:13:06+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates  and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They disc",
-      "tags": []
-    },
-    {
-      "id": "09f72389619d",
-      "title": "Charley Ellis on the Power of Compounding",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-      "published_at": "2026-12-25T22:01:32+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates  and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They disc",
       "tags": []
     },
     {
@@ -458,6 +446,66 @@
       "tags": []
     },
     {
+      "id": "c85dfd58e6cc",
+      "title": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980411-western-asset-diversified-income-fund-inc-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-27T00:10:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "f0e3c229076a",
+      "title": "Invesco Balanced-Risk Allocation Fund Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980410-invesco-balanced-risk-allocation-fund-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-27T00:05:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Invesco Balanced-Risk Allocation Fund Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "5e44f5836cac",
+      "title": "BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980409-blackrock-multi-asset-income-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "published_at": "2026-12-26T23:55:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary",
+      "tags": []
+    },
+    {
+      "id": "9b77f644c88a",
+      "title": "Ford: Cutting Costs With Earnings Stuck In Neutral",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral?source=feed_all_articles",
+      "published_at": "2026-12-26T21:16:15+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Ford: Cutting Costs With Earnings Stuck In Neutral",
+      "tags": []
+    },
+    {
+      "id": "8c44d57d0250",
+      "title": "Weekly Indicators: Little Change On The Surface",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980405-weekly-indicators-little-change-on-the-surface?source=feed_all_articles",
+      "published_at": "2026-12-26T21:08:31+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Weekly Indicators: Little Change On The Surface",
+      "tags": []
+    },
+    {
       "id": "9c75e22478c1",
       "title": "Fidelity Emerging Markets Fund Q3 2026 Commentary",
       "source": "All Articles on Seeking Alpha",
@@ -515,66 +563,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Banc of California: Expect The High-Yield Preferred Shares To Be Called In 2027",
-      "tags": []
-    },
-    {
-      "id": "8ba6d23adad1",
-      "title": "FDHY: Factor Screening Beats HYG And Peers",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980398-fdhy-factor-screening-beats-hyg-and-peers?source=feed_all_articles",
-      "published_at": "2026-12-26T16:17:22+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "FDHY: Factor Screening Beats HYG And Peers",
-      "tags": []
-    },
-    {
-      "id": "ff160aff94aa",
-      "title": "A Quiet Close To The Year On Wall Street",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980258-a-quiet-close-to-the-year-on-wall-street?source=feed_all_articles",
-      "published_at": "2026-12-26T16:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "A Quiet Close To The Year On Wall Street",
-      "tags": []
-    },
-    {
-      "id": "db6bb42d2c1c",
-      "title": "ClearBridge Small Cap Fund Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980400-clearbridge-small-cap-fund-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-12-26T16:00:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "ClearBridge Small Cap Fund Q3 2026 Commentary",
-      "tags": []
-    },
-    {
-      "id": "06d0aec90e30",
-      "title": "Two Hot +12% Yields To Heat Up Your Portfolio",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980346-two-hot-plus-12-percent-yields-to-heat-up-your-portfolio?source=feed_all_articles",
-      "published_at": "2026-12-26T15:30:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Two Hot +12% Yields To Heat Up Your Portfolio",
-      "tags": []
-    },
-    {
-      "id": "0616f11ebd8a",
-      "title": "Northern Small Cap Index Fund Q3 2026 Commentary",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980399-northern-small-cap-index-fund-q3-2026-commentary?source=feed_all_articles",
-      "published_at": "2026-12-26T15:30:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Northern Small Cap Index Fund Q3 2026 Commentary",
       "tags": []
     }
   ]
