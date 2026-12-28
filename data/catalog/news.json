@@ -1,14 +1,29 @@
 {
-  "generated_at": "2026-12-27T05:33:13Z",
-  "snapshot_date": "2026-12-27",
+  "generated_at": "2026-12-28T05:33:55Z",
+  "snapshot_date": "2026-12-28",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
+      "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-28T00:01:05+00:00",
+      "summary": "<p>Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns</p><p>Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned.</p><p>TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts\">Continue reading...</a>",
+      "sentiment": "bullish",
+      "sentiment_score": 0.2978,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-26T18:45:00+00:00",
+      "published_at": "2026-12-27T15:30:00+00:00",
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
       "sentiment": "bullish",
       "sentiment_score": 0.7269,
@@ -21,13 +36,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-      "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-26T18:38:00+00:00",
-      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-      "sentiment": "bullish",
-      "sentiment_score": 0.5267,
+      "published_at": "2026-12-27T15:25:00+00:00",
+      "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+      "sentiment": "neutral",
+      "sentiment_score": -0.1027,
       "tags": [
         "AI"
       ],
@@ -36,13 +51,13 @@
       "source_repo": "financenews"
     },
     {
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-26T18:30:00+00:00",
-      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+      "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-27T12:00:52+00:00",
+      "summary": "<p>Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces</p><p>The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and – in a festive spirit – here are a few reasons to be (cautiously) cheerful.</p> <a href=\"https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists\">Continue reading...</a>",
       "sentiment": "bullish",
-      "sentiment_score": 0.6597,
+      "sentiment_score": 0.3182,
       "tags": [
         "AI"
       ],
@@ -55,9 +70,9 @@
       "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
       "source": "The Guardian Economics",
       "published_at": "2026-12-26T13:00:23+00:00",
-      "summary": "<p>Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people</p><p>Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI <a href=\"https://download.ssrn.com/2026/5/27/5162111.pdf?response-content-disposition=inline&amp;response-content-type=application%2Fpdf&amp;X-Amz-Security-Token=IQoJb3JpZ2luX2VjEBoaCXVzLWVhc3QtMSJHMEUCIQDsGMs%2FFrzcfqf9zW27vLs0wA4k4%2BnJN0IbhxajhDEqtgIgXyKiWk3HgUJ9MKRHiuy3d%2FX%2BQADcQBPFVs%2BG7Ai1vvUqxgUI4%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwODAyMDE5NDg3MjYiDOxb4xVDOt8OfRdyDSqaBVQNES5BEtacKC3vtpb6pqmibYvFVscLOFK2%2BUROOMrvaCoX81i3Ddzrw23yNjaRpx1mr92kUDRDMDoeLu3icOC6Fa95zsS8ANLt2cZLo8ZdYyXBI5jdapirjLCT59SaAhkBlCmRTIjDMakru7o8Mk3Yyl6AKW0qEjqv27gl9GAgDzB66%2FMUvw%2FfcsJn7i7YH%2FIFiR2gNn%2FfxkhWRe0q8vEYPQ6XzwTyLPgzFqXPB1pSgh6o0FtPb7b2kSCl0991fhnmRq%2BlcSgovxfmP9CLqFspbeH34DVZg%2BCudvn4rsQB1OBs6IxCF6ZpgCOfuV8Abd7dGlsoCfK%2Biy1aoXbeWppRMv%2F%2BlVYWQkrCrKA5RY9dmQrhjk4yetIFrKF9xUTokr%2BzpPP%2FluRoRMxm7UT1tukfJdM%2BHQzliL2UbnzwAad8LTAN3GFpgL8Tf%2BB5MOn3JA1P518DPu%2BZhXcMmaqC5EtL%2BUKmJFFEIpzlfVse73vIOKf94sPg3Z%2FoL7HQiTb%2FUk10MwqCYS%2FEBrQgL6X2YZai5qEupnXmfTvKqc4zuEhDA1yXve4Nk9jroANY3vKKSSXF6QCGkIxfUwIFCgBh%2F9bAGFS7vmQhP3EM7bfqAOuDny8yS%2FnWWHfLq19Hx48oi4sqVoRuFWZ3F4uSYxvGGq5Ni3rixunuDKKrx0k9rhOCwkPBLfFt0uPJhjtkRF4LB0VbWOF5dNRTKaDpajINh%2BLu%2B10%2B0yXvcZU5kdg3uTgxD%2Fc84l60oA45INdAQMOhePohj1vXDJxAacFADI8FFhe%2F1gk%2BGSXtiKylZ4rWNfB4hpyXuh9VKNLLB5xFZ5N48WQmXAh0Lc1HI07ALfvFuP1b%2FgfJqgzwHACAD4MeMZaYi666Zkhs1Z1d3jD9%2BeDYBjqxATbjRBowigwTEjONzc8IWkiid2kmcVVO1mjijD4DFvSxKYoN4L65f%2BiT5smLt6g5DjLLQsU%2FyAE5JkPTW9kV3%2BDuW4gfaSG3tpFitI4lT82SJTzElIMvNj2GapDsoXEE0OUMMXrXYcs5IyLtKw5szFkKBeo%2FgTsnvl1Dy6uKGkLf3KCyfkNVU4V9AQ5TPuDN8%2BEtGpuxB%2BGIsdhSTIdAhefMUsS4d3Qb2IoxTjVCs6%2BO0A%3D%3D&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261208T181517Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Expires=300&amp;X-Amz-Credential=ASIARFLDITY3N6KMI4XR%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Signature=a9347aae4349b3a72bae4a417831ce56414d97d9b3c8f68a0f7144a77529aad7&amp;abstractId=5162111\">has been found</a> to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code.</p><p>AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be <a href=\"https://www.philadelphiafed.org/-/media/FRBP/Assets/Community-Development/Reports/report-Oct2025-occupational-exposure-to-generative-ai-in-the-third-federal-reserve-district.pdf\">performed faster and often better</a> by large language models. Almost 60% of computer and mathematical occupations are exposed.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy\">Continue reading...</a>",
+      "summary": "<p>Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people</p><p>Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code.</p><p>AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be <a href=\"https://www.philadelphiafed.org/-/media/FRBP/Assets/Community-Development/Reports/report-Oct2025-occupational-exposure-to-generative-ai-in-the-third-federal-reserve-district.pdf\">performed faster and often better</a> by large language models. Almost 60% of computer and mathematical occupations are exposed.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy\">Continue reading...</a>",
       "sentiment": "bullish",
-      "sentiment_score": 0.9274,
+      "sentiment_score": 0.9223,
       "tags": [
         "Fed",
         "AI",
@@ -441,31 +456,14 @@
       "source_repo": "financenews"
     },
     {
-      "title": "Bank of England leaves interest rates on hold at 4%",
-      "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-17T16:19:44+00:00",
-      "summary": "<p>MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy</p><p>The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in the Middle East.</p><p>In a decision wrongfooting City predictions for a rise, the Bank’s monetary policy committee (MPC) voted by a narrow majority of five to four to hold its critical base rate unchanged, with the governor, Andrew Bailey, casting the deciding vote.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Continue reading...</a>",
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-17T14:30:01+00:00",
+      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
       "sentiment": "bullish",
-      "sentiment_score": 0.7964,
+      "sentiment_score": 0.875,
       "tags": [
-        "Interest Rates",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-17T15:46:03+00:00",
-      "summary": "<p>Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Bank of England leaves interest rates on hold at 4%</a></p></li></ul><p><strong>Andy Burnham’s pledge to cap train ticket prices has hit the share price of booking site Trainline hard.</strong></p><p><strong>Trainline</strong> are down 15% this morning, after the PM pledged to bring in a 60p-a-mile cap for long-distance “anytime” train tickets, even if booked at the last minute – a move that would hit its revenues.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.8176,
-      "tags": [
-        "Interest Rates",
         "AI"
       ],
       "signal": "watch",
