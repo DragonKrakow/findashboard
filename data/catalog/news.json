@@ -1,66 +1,99 @@
 {
-  "generated_at": "2026-12-29T05:38:32Z",
-  "snapshot_date": "2026-12-29",
+  "generated_at": "2026-12-30T05:33:30Z",
+  "snapshot_date": "2026-12-30",
   "source": "financenews",
   "count": 30,
   "articles": [
     {
-      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-28T20:59:00+00:00",
-      "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.9144,
+      "published_at": "2026-12-29T23:11:00+00:00",
+      "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.908,
       "tags": [
-        "Fed"
+        "Regulation",
+        "AI"
       ],
       "signal": "watch",
-      "category": "macro",
+      "category": "technology",
       "source_repo": "financenews"
     },
     {
-      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+      "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
       "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-28T20:55:00+00:00",
-      "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
+      "published_at": "2026-12-29T18:05:00+00:00",
+      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+      "sentiment": "bearish",
+      "sentiment_score": -0.8591,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+      "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-29T15:00:02+00:00",
+      "summary": "<p>Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities</p><p>The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right into local or national government in Germany, France and most recently Spain.</p><p>Research has identified links between cheap Chinese imports and rightward voting patterns in several countries, including France, Germany, Italy and the UK.</p> <a href=\"https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right\">Continue reading...</a>",
+      "sentiment": "bearish",
+      "sentiment_score": -0.8074,
+      "tags": [
+        "Mining",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+      "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+      "source": "CNBC Finance",
+      "published_at": "2026-12-29T14:51:07+00:00",
+      "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+      "sentiment": "bullish",
+      "sentiment_score": 0.4404,
+      "tags": [
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+      "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-29T11:00:50+00:00",
+      "summary": "<p>Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year</p><p>It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history riding off a boom in AI spending and a sweeping midterm election.</p><p>Investors on Wall Street have experienced <a href=\"https://www.theguardian.com/business/2026/aug/04/stock-market-records-ai-profits-oil-prices-ease\">ecstatic highs</a> and <a href=\"https://www.theguardian.com/business/2026/nov/24/nvidia-stock-falls-jensen-huang\">anxious lows</a>, while everyday Americans have faced higher prices at the gas pump and grocery stores. Corporate executives are <a href=\"https://www.theguardian.com/us-news/2026/aug/27/ceo-worker-pay-ratio-us-analysis\">making more</a> than ever, while working Americans have yet to see their wages keep up with prices.</p> <a href=\"https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026\">Continue reading...</a>",
       "sentiment": "bearish",
       "sentiment_score": -0.6369,
       "tags": [
+        "Election",
+        "Oil",
+        "AI"
+      ],
+      "signal": "watch",
+      "category": "technology",
+      "source_repo": "financenews"
+    },
+    {
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "source": "The Guardian Economics",
+      "published_at": "2026-12-29T10:09:46+00:00",
+      "summary": "<p>Company reports near 80% drop in number of graduate jobs advertised on its website over past four years</p><p>Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said.</p><p><a href=\"https://www.theguardian.com/business/2021/dec/11/james-reed-recruitment-boss-cleaning-up-in-great-resignation\">James Reed</a>, the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed\">Continue reading...</a>",
+      "sentiment": "neutral",
+      "sentiment_score": 0.128,
+      "tags": [
         "AI",
-        "Shipping"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-28T19:15:00+00:00",
-      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-      "sentiment": "bullish",
-      "sentiment_score": 0.6705,
-      "tags": [
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-      "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-28T18:13:00+00:00",
-      "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
-      "sentiment": "bearish",
-      "sentiment_score": -0.3182,
-      "tags": [
-        "Chips",
-        "AI"
+        "Artificial Intelligence"
       ],
       "signal": "watch",
       "category": "technology",
@@ -76,21 +109,6 @@
       "sentiment_score": -0.7269,
       "tags": [
         "Oil",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-      "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "published_at": "2026-12-28T17:06:00+00:00",
-      "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0567,
-      "tags": [
         "AI"
       ],
       "signal": "watch",
@@ -446,23 +464,6 @@
       "tags": [
         "Interest Rates",
         "Fed",
-        "AI"
-      ],
-      "signal": "watch",
-      "category": "technology",
-      "source_repo": "financenews"
-    },
-    {
-      "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
-      "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-      "source": "The Guardian Economics",
-      "published_at": "2026-12-18T16:42:48+00:00",
-      "summary": "<p>Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and November</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work\">Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free</a></p></li></ul><p><br /></p><p><strong>UK fixed-rate mortgage costs have dipped a little today, after the Bank of England surprised the City by not raising interest rates yesterday.</strong></p><p><strong>MoneyFacts</strong> reports:</p><p>The average 2-year fixed residential mortgage rate today is 5.93%. This is down from 5.95% the previous working day.</p><p>The average 5-year fixed residential mortgage rate today is 5.92%. This is down from 5.94% the previous working day.</p><p>“The rise in retail sales in November provides much needed momentum for retailers as the Golden Quarter enters its final stretch.</p><p>A sustained period of heavy discounting around Black Friday appears to have encouraged consumers to loosen their purse strings, especially across discretionary categories, with shoppers taking advantage of promotional offers to make their money go further and tick presents off their Christmas wish lists.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates\">Continue reading...</a>",
-      "sentiment": "bullish",
-      "sentiment_score": 0.2778,
-      "tags": [
-        "Interest Rates",
-        "Gold",
         "AI"
       ],
       "signal": "watch",
