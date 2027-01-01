@@ -1,6 +1,30 @@
 {
-  "generated_at": "2027-01-01T00:17:04.656152+00:00",
+  "generated_at": "2027-01-01T04:07:15.876649+00:00",
   "articles": [
+    {
+      "id": "b65ca47af0f5",
+      "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
+      "published_at": "2027-01-01T03:11:59+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "India’s economy is strong enough to withstand December’s jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown.",
+      "tags": []
+    },
+    {
+      "id": "cc033bff6478",
+      "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+      "published_at": "2027-01-01T01:23:40+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odeb",
+      "tags": []
+    },
     {
       "id": "9d62b55ee99a",
       "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
@@ -98,35 +122,11 @@
       "tags": []
     },
     {
-      "id": "44a055a859f9",
-      "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-      "published_at": "2026-12-30T23:01:59+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Oil is closing out 2026 with another jolt as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market bracing for more geopolitical tumult e",
-      "tags": []
-    },
-    {
-      "id": "fa83fc2aeb52",
-      "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
-      "published_at": "2026-12-31T15:57:01+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "The drop in stocks Thursday took the S&amp;P 500 down to a large options position that expires at the end of the session, potentially adding volatility to already-thin year-end trading.",
-      "tags": []
-    },
-    {
       "id": "ee444050d556",
       "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
       "source": "International homepage",
       "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-      "published_at": "2026-12-31T23:41:46+00:00",
+      "published_at": "2027-01-01T03:19:36+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
@@ -134,15 +134,15 @@
       "tags": []
     },
     {
-      "id": "5ad1ce9a8d8b",
-      "title": "US stocks post slim gains in worst year since 2022",
+      "id": "a91c7e1a0304",
+      "title": "Why China is worried about AI’s encryption threat",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
-      "published_at": "2026-12-31T21:03:17+00:00",
+      "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "published_at": "2027-01-01T01:00:17+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
+      "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
       "tags": []
     },
     {
@@ -170,6 +170,18 @@
       "tags": []
     },
     {
+      "id": "8e89950abf57",
+      "title": "Trump says ‘nothing imminent’ on Iran",
+      "source": "International homepage",
+      "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+      "published_at": "2027-01-01T02:55:23+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes",
+      "tags": []
+    },
+    {
       "id": "804bb56dea81",
       "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
       "source": "International homepage",
@@ -182,27 +194,15 @@
       "tags": []
     },
     {
-      "id": "7cbedd310f01",
-      "title": "Activist short sellers enjoy revival as AI trade unravels",
+      "id": "5ad1ce9a8d8b",
+      "title": "US stocks post slim gains in worst year since 2022",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-      "published_at": "2026-12-31T05:00:09+00:00",
+      "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+      "published_at": "2026-12-31T21:03:17+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Biggest fall since 2022 in shares of companies targeted by campaigners",
-      "tags": []
-    },
-    {
-      "id": "0e8674c5a542",
-      "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-      "published_at": "2026-12-31T05:00:27+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Managers are on track for their worst year since 2022 tech stock sell-off",
+      "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
       "tags": []
     },
     {
@@ -470,6 +470,102 @@
       "tags": []
     },
     {
+      "id": "011049582b51",
+      "title": "QQMG: GARP Tilt, Yet Risk Profile Remains Unappealing, Hold Maintained",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981401-qqmg-garp-tilt-yet-risk-profile-remains-unappealing-hold-maintained?source=feed_all_articles",
+      "published_at": "2027-01-01T03:47:18+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "QQMG: GARP Tilt, Yet Risk Profile Remains Unappealing, Hold Maintained",
+      "tags": []
+    },
+    {
+      "id": "af29b03bf6fe",
+      "title": "Dividend Champion, Contender, And Challenger Highlights: Week Of January 3",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981400-dividend-champion-contender-and-challenger-highlights-week-of-january-3?source=feed_all_articles",
+      "published_at": "2027-01-01T03:43:27+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Dividend Champion, Contender, And Challenger Highlights: Week Of January 3",
+      "tags": []
+    },
+    {
+      "id": "344b1051aa34",
+      "title": "MaxLinear: Priced For Unlikely Optical Networking Disaster In 2027",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981399-maxlinear-priced-for-unlikely-optical-networking-disaster-in-2027?source=feed_all_articles",
+      "published_at": "2027-01-01T03:31:17+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "MaxLinear: Priced For Unlikely Optical Networking Disaster In 2027",
+      "tags": []
+    },
+    {
+      "id": "16d074a6ea2f",
+      "title": "Crescent Energy: Deleveraging And Royalty IPO Should Lift This Stock",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981398-crescent-energy-deleveraging-and-royalty-ipo-should-lift-this-stock?source=feed_all_articles",
+      "published_at": "2027-01-01T03:27:18+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Crescent Energy: Deleveraging And Royalty IPO Should Lift This Stock",
+      "tags": []
+    },
+    {
+      "id": "881e322ec2d1",
+      "title": "Tracking Christopher Bloomstran's Semper Augustus 13F Portfolio - Q3 2026 Update",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981397-tracking-christopher-bloomstrans-semper-augustus-13f-portfolio-q3-2026-update?source=feed_all_articles",
+      "published_at": "2027-01-01T03:19:05+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Tracking Christopher Bloomstran's Semper Augustus 13F Portfolio - Q3 2026 Update",
+      "tags": []
+    },
+    {
+      "id": "715bb5e0b5cc",
+      "title": "PodcastOne, Inc. (PODC) Discusses B2B Expansion, Debt Reduction and Strategic Initiatives Prepared Remarks Transcript",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981375-podcastone-inc-podc-discusses-b2b-expansion-debt-reduction-and-strategic-initiatives-prepared?source=feed_all_articles",
+      "published_at": "2027-01-01T00:48:19+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "PodcastOne, Inc. (PODC) Discusses B2B Expansion, Debt Reduction and Strategic Initiatives Prepared Remarks Transcript",
+      "tags": []
+    },
+    {
+      "id": "42a41d75f653",
+      "title": "Alliance Laundry Holdings Is Growing Nicely, But Not Enough To Justify An Upgrade",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981396-alliance-laundry-holdings-is-growing-nicely-but-not-enough-to-justify-an-upgrade?source=feed_all_articles",
+      "published_at": "2027-01-01T00:25:45+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Alliance Laundry Holdings Is Growing Nicely, But Not Enough To Justify An Upgrade",
+      "tags": []
+    },
+    {
+      "id": "6671b1afdfb4",
+      "title": "Tilray Brands Hasn't Earned An Upgrade Yet",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981395-tilray-brands-hasnt-earned-an-upgrade-yet?source=feed_all_articles",
+      "published_at": "2027-01-01T00:19:13+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Tilray Brands Hasn't Earned An Upgrade Yet",
+      "tags": []
+    },
+    {
       "id": "23f479ab5868",
       "title": "General Motors Strengthens New Identity As Formerly Metal Bending High Tech Stock",
       "source": "All Articles on Seeking Alpha",
@@ -491,102 +587,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Genuine Parts: The Dividend Reset Changes Things, I'm Cutting My Price Target",
-      "tags": []
-    },
-    {
-      "id": "8c4d358a9408",
-      "title": "The PNC Financial Services Group Has Finally Grown Into Its Valuation (Upgrade)",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981389-the-pnc-financial-services-group-has-finally-grown-into-its-valuation-upgrade?source=feed_all_articles",
-      "published_at": "2026-12-31T22:47:31+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "The PNC Financial Services Group Has Finally Grown Into Its Valuation (Upgrade)",
-      "tags": []
-    },
-    {
-      "id": "fb55c72ff6f2",
-      "title": "Graham Holdings Needs A Divorce",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981387-graham-holdings-needs-a-divorce?source=feed_all_articles",
-      "published_at": "2026-12-31T22:21:54+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Graham Holdings Needs A Divorce",
-      "tags": []
-    },
-    {
-      "id": "592fb8036d2e",
-      "title": "Kering: The De Meo Backlash Puts Gucci's Top-Client Strategy To The Test",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981385-kering-the-de-meo-backlash-puts-guccis-top-client-strategy-to-the-test?source=feed_all_articles",
-      "published_at": "2026-12-31T22:12:42+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Kering: The De Meo Backlash Puts Gucci's Top-Client Strategy To The Test",
-      "tags": []
-    },
-    {
-      "id": "a8438eceb148",
-      "title": "Onto Innovation: Packaging Surge Could Fuel Another Big Year",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981384-onto-innovation-packaging-surge-could-fuel-another-big-year?source=feed_all_articles",
-      "published_at": "2026-12-31T21:50:23+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Onto Innovation: Packaging Surge Could Fuel Another Big Year",
-      "tags": []
-    },
-    {
-      "id": "b5272aab9d35",
-      "title": "Rigetti: Why I'm Still Not Buying",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981383-rigetti-why-im-still-not-buying?source=feed_all_articles",
-      "published_at": "2026-12-31T21:26:09+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Rigetti: Why I'm Still Not Buying",
-      "tags": []
-    },
-    {
-      "id": "d0469007cb68",
-      "title": "The Cybersecurity Rally Can Go A Lot Further In 2027",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981382-the-cybersecurity-rally-can-go-a-lot-further-in-2027?source=feed_all_articles",
-      "published_at": "2026-12-31T21:15:27+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "The Cybersecurity Rally Can Go A Lot Further In 2027",
-      "tags": []
-    },
-    {
-      "id": "4a631bd829bd",
-      "title": "Columbia Banking System: A 5.9% Forward Yield Keeps The Stock As A Strong Buy",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981381-columbia-banking-system-a-5-9-percent-forward-yield-keeps-the-stock-as-a-strong-buy?source=feed_all_articles",
-      "published_at": "2026-12-31T21:09:44+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Columbia Banking System: A 5.9% Forward Yield Keeps The Stock As A Strong Buy",
-      "tags": []
-    },
-    {
-      "id": "5083536ad231",
-      "title": "Unit Corporation: I Am Very Unsatisfied With Their Communication (Downgrade)",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981380-unit-corporation-i-am-very-unsatisfied-with-their-communication-downgrade?source=feed_all_articles",
-      "published_at": "2026-12-31T21:03:18+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Unit Corporation: I Am Very Unsatisfied With Their Communication (Downgrade)",
       "tags": []
     }
   ]
