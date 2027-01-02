@@ -1,6 +1,18 @@
 {
-  "generated_at": "2027-01-02T00:14:26.571129+00:00",
+  "generated_at": "2027-01-02T04:06:31.583613+00:00",
   "articles": [
+    {
+      "id": "b4d042a2b21f",
+      "title": "US and Israel Reignite Iran Conflict",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+      "published_at": "2027-01-02T02:18:57+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (",
+      "tags": []
+    },
     {
       "id": "73376f89ab20",
       "title": "Odd Lots: The Story of the Year That Was Overblown",
@@ -110,39 +122,27 @@
       "tags": []
     },
     {
-      "id": "947d6be431fb",
-      "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
-      "published_at": "2027-01-01T04:35:14+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real estate developers.",
-      "tags": []
-    },
-    {
       "id": "2067cebb8715",
-      "title": "US launches new strikes on Iran",
+      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
       "source": "International homepage",
       "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
       "published_at": "2027-01-01T23:14:46+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Donald Trump says Washington has launched missile, aerial and drone attacks",
+      "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
       "tags": []
     },
     {
-      "id": "e70c5606729d",
-      "title": "The world in business for 2027",
+      "id": "045b86d15f13",
+      "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
-      "published_at": "2027-01-01T05:00:09+00:00",
+      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+      "published_at": "2027-01-02T02:14:41+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
+      "summary": "US president accuses Tehran of planning ‘assassination campaign’ against top officials",
       "tags": []
     },
     {
@@ -350,6 +350,18 @@
       "tags": []
     },
     {
+      "id": "51b32a1a3b0c",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "published_at": "2027-01-02T02:25:08+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "tags": []
+    },
+    {
       "id": "a3890da44cd1",
       "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -458,15 +470,87 @@
       "tags": []
     },
     {
-      "id": "02c245e4c3cf",
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-      "published_at": "2026-12-30T16:47:55+00:00",
+      "id": "aed79de80176",
+      "title": "Meta Platforms: Muse Opportunity Is Exiting, Valuation Less So (Downgrade)",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981462-meta-platforms-muse-opportunity-is-exiting-valuation-less-so?source=feed_all_articles",
+      "published_at": "2027-01-02T03:56:00+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "New York says new stablecoin regime meets GENIUS Act standards",
+      "summary": "Meta Platforms: Muse Opportunity Is Exiting, Valuation Less So (Downgrade)",
+      "tags": []
+    },
+    {
+      "id": "732896d652f2",
+      "title": "Gibraltar Industries: Trough Multiple On Trough Earnings, I See A Double (Or Better)",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981461-gibraltar-industries-trough-multiple-on-trough-earnings-i-see-a-double-or-better?source=feed_all_articles",
+      "published_at": "2027-01-02T03:41:00+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Gibraltar Industries: Trough Multiple On Trough Earnings, I See A Double (Or Better)",
+      "tags": []
+    },
+    {
+      "id": "fc4d74862745",
+      "title": "2026 Portfolio Review: Benefitting From The Great Rotation",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981460-2026-portfolio-review-benefitting-from-the-great-rotation?source=feed_all_articles",
+      "published_at": "2027-01-02T03:31:02+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "2026 Portfolio Review: Benefitting From The Great Rotation",
+      "tags": []
+    },
+    {
+      "id": "de88394b3be8",
+      "title": "Castle Biosciences Is Getting Paid For Years Of Patient Follow-Up",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981459-castle-biosciences-is-getting-paid-for-years-of-patient-follow-up?source=feed_all_articles",
+      "published_at": "2027-01-02T03:26:56+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Castle Biosciences Is Getting Paid For Years Of Patient Follow-Up",
+      "tags": []
+    },
+    {
+      "id": "3883de209437",
+      "title": "PFO: Rising Interest Rates Will Weigh On The Fund's Performance In 2027",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981458-pfo-rising-interest-rates-will-weigh-on-the-funds-performance-in-2027?source=feed_all_articles",
+      "published_at": "2027-01-02T03:21:50+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "PFO: Rising Interest Rates Will Weigh On The Fund's Performance In 2027",
+      "tags": []
+    },
+    {
+      "id": "a2cd15e6375b",
+      "title": "Ares Commercial: Material Dividend Risk In 2027 (Rating Downgrade)",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981457-ares-commercial-material-dividend-risk-in-2027-rating-downgrade?source=feed_all_articles",
+      "published_at": "2027-01-02T03:17:54+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Ares Commercial: Material Dividend Risk In 2027 (Rating Downgrade)",
+      "tags": []
+    },
+    {
+      "id": "c1e40f065776",
+      "title": "Eagle Materials Remains Compelling Heading Into Q3 Earnings",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981456-eagle-materials-remains-compelling-heading-into-q3-earnings?source=feed_all_articles",
+      "published_at": "2027-01-02T03:12:41+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Eagle Materials Remains Compelling Heading Into Q3 Earnings",
       "tags": []
     },
     {
@@ -503,90 +587,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "H.B. Fuller Company Is Being Underestimated",
-      "tags": []
-    },
-    {
-      "id": "e4d747d39816",
-      "title": "Seagate: Storage Super Cycle Beneficiary - Hefty Growth Premium Baked-In",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981452-seagate-storage-super-cycle-beneficiary-hefty-growth-premium-baked-in?source=feed_all_articles",
-      "published_at": "2027-01-01T19:10:31+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Seagate: Storage Super Cycle Beneficiary - Hefty Growth Premium Baked-In",
-      "tags": []
-    },
-    {
-      "id": "d57d69a175ef",
-      "title": "Ameren: An Affordable Way To Play The Data Center Boom",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981451-ameren-an-affordable-way-to-play-the-data-center-boom?source=feed_all_articles",
-      "published_at": "2027-01-01T19:03:36+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Ameren: An Affordable Way To Play The Data Center Boom",
-      "tags": []
-    },
-    {
-      "id": "ec29ca209244",
-      "title": "Quality Cash Flow Formula - A Promising Start",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981450-quality-cash-flow-formula-a-promising-start?source=feed_all_articles",
-      "published_at": "2027-01-01T18:51:15+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Quality Cash Flow Formula - A Promising Start",
-      "tags": []
-    },
-    {
-      "id": "4a890d8a4b16",
-      "title": "Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981446-year-ahead-2027-upgrading-spy-to-buy-lower-rates-and-3-top-picks?source=feed_all_articles",
-      "published_at": "2027-01-01T18:22:22+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks",
-      "tags": []
-    },
-    {
-      "id": "92bf817ca1f1",
-      "title": "Comex Update: Silver Is Flashing Early Warning Signs Of A Big Move Up",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981449-comex-update-silver-is-flashing-early-warning-signs-of-big-move-up?source=feed_all_articles",
-      "published_at": "2027-01-01T18:05:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Comex Update: Silver Is Flashing Early Warning Signs Of A Big Move Up",
-      "tags": []
-    },
-    {
-      "id": "85148ac76d59",
-      "title": "CFTC CoTs: Managed Money Is Short Silver For The First Time Since February 2024",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981448-cftc-cots-managed-money-short-silver-for-first-time-since-february-2024?source=feed_all_articles",
-      "published_at": "2027-01-01T17:20:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "CFTC CoTs: Managed Money Is Short Silver For The First Time Since February 2024",
-      "tags": []
-    },
-    {
-      "id": "162a961138da",
-      "title": "Memory Demand Still Points To A Strong 2027 For Chips",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981447-memory-demand-still-points-to-a-strong-2027-for-chips?source=feed_all_articles",
-      "published_at": "2027-01-01T16:41:38+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Memory Demand Still Points To A Strong 2027 For Chips",
       "tags": []
     }
   ]
