@@ -1,6 +1,18 @@
 {
-  "generated_at": "2027-01-01T20:05:51.770834+00:00",
+  "generated_at": "2027-01-02T00:14:26.571129+00:00",
   "articles": [
+    {
+      "id": "73376f89ab20",
+      "title": "Odd Lots: The Story of the Year That Was Overblown",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+      "published_at": "2027-01-01T20:30:26+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get y",
+      "tags": []
+    },
     {
       "id": "50a5d5efca39",
       "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
@@ -110,39 +122,15 @@
       "tags": []
     },
     {
-      "id": "9d62b55ee99a",
-      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
-      "published_at": "2026-12-31T23:00:05+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy A",
-      "tags": []
-    },
-    {
-      "id": "8f6d090f2641",
-      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "id": "2067cebb8715",
+      "title": "US launches new strikes on Iran",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-      "published_at": "2027-01-01T15:45:08+00:00",
+      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "published_at": "2027-01-01T23:14:46+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
-      "tags": []
-    },
-    {
-      "id": "65b889efe97d",
-      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-      "source": "International homepage",
-      "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-      "published_at": "2027-01-01T11:17:08+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+      "summary": "Donald Trump says Washington has launched missile, aerial and drone attacks",
       "tags": []
     },
     {
@@ -159,14 +147,14 @@
     },
     {
       "id": "ccace83cd275",
-      "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+      "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
       "source": "International homepage",
       "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
       "published_at": "2027-01-01T05:00:19+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+      "summary": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
       "tags": []
     },
     {
@@ -182,15 +170,15 @@
       "tags": []
     },
     {
-      "id": "d8b7a5bd36c8",
-      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+      "id": "8f6d090f2641",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
       "source": "International homepage",
-      "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-      "published_at": "2027-01-01T18:47:19+00:00",
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "published_at": "2027-01-01T15:45:08+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
-      "summary": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+      "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
       "tags": []
     },
     {
@@ -210,7 +198,7 @@
       "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
       "source": "International homepage",
       "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-      "published_at": "2027-01-01T18:31:22+00:00",
+      "published_at": "2027-01-01T21:57:45+00:00",
       "category": "other",
       "sentiment": "neutral",
       "signal": "watch",
@@ -482,6 +470,42 @@
       "tags": []
     },
     {
+      "id": "5654df30ced3",
+      "title": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981455-motorola-solutions-up-49-percent-and-im-holding-not-buying?source=feed_all_articles",
+      "published_at": "2027-01-01T21:43:54+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
+      "tags": []
+    },
+    {
+      "id": "d781939b2928",
+      "title": "Abivax: Too Much Is Priced In Here, Without Proving Standard-Of-Care Status",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981454-abivax-too-much-is-priced-in-here-without-proving-standard-of-care-status?source=feed_all_articles",
+      "published_at": "2027-01-01T21:17:18+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "Abivax: Too Much Is Priced In Here, Without Proving Standard-Of-Care Status",
+      "tags": []
+    },
+    {
+      "id": "3bb09131880b",
+      "title": "H.B. Fuller Company Is Being Underestimated",
+      "source": "All Articles on Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated?source=feed_all_articles",
+      "published_at": "2027-01-01T20:57:59+00:00",
+      "category": "other",
+      "sentiment": "neutral",
+      "signal": "watch",
+      "summary": "H.B. Fuller Company Is Being Underestimated",
+      "tags": []
+    },
+    {
       "id": "e4d747d39816",
       "title": "Seagate: Storage Super Cycle Beneficiary - Hefty Growth Premium Baked-In",
       "source": "All Articles on Seeking Alpha",
@@ -563,42 +587,6 @@
       "sentiment": "neutral",
       "signal": "watch",
       "summary": "Memory Demand Still Points To A Strong 2027 For Chips",
-      "tags": []
-    },
-    {
-      "id": "361fc94558a6",
-      "title": "Rogers Communications: Selling A Portion Of Toronto Sports Empire A Big Catalyst",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981182-rogers-communications-selling-a-portion-of-toronto-sports-empire-a-big-catalyst?source=feed_all_articles",
-      "published_at": "2027-01-01T15:35:00+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Rogers Communications: Selling A Portion Of Toronto Sports Empire A Big Catalyst",
-      "tags": []
-    },
-    {
-      "id": "93ec58217e95",
-      "title": "Thomson Reuters: AI Disruption Fears Cut The Stock In Half, But It's Still Expensive",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981445-thomson-reuters-ai-disruption-fears-cut-stock-in-half-but-its-still-expensive?source=feed_all_articles",
-      "published_at": "2027-01-01T15:14:10+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "Thomson Reuters: AI Disruption Fears Cut The Stock In Half, But It's Still Expensive",
-      "tags": []
-    },
-    {
-      "id": "73c674d175b1",
-      "title": "My Top Three Software Stocks In 2027",
-      "source": "All Articles on Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4981443-my-top-three-software-stocks-in-2027?source=feed_all_articles",
-      "published_at": "2027-01-01T14:53:57+00:00",
-      "category": "other",
-      "sentiment": "neutral",
-      "signal": "watch",
-      "summary": "My Top Three Software Stocks In 2027",
       "tags": []
     }
   ]
